@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Minik Oyunlar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="2–3 yaş için sesli İngilizce oyunlar: kelimeler, çiftlik, şarkılar, fiiller ve kısa cümleler.">
+<meta name="theme-color" content="#fff4e2">
+<link rel="icon" href="ingilizce2/simge/favicon-64.png">
+<link rel="apple-touch-icon" href="ingilizce2/simge/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  /* Ebeveyn için giriş sayfası: dört oyuna bağlantı, iPad/telefona ekleme adımları, lisans notları. */
+  :root { --bg:#fff4e2; --ink:#22305e; --soft:#5b6690; --card:#fffdf8; --line:#f0dcc0; --accent:#ff8a3d; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 Andika, system-ui, sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:clamp(20px, 5vw, 48px) max(5vw, 16px) 40px; }
+  h1, h2, .name { font-family:'Baloo 2', system-ui, sans-serif; line-height:1.1; }
+  h1 { font-size:clamp(34px, 7vw, 50px); font-weight:800; margin:0 0 6px; }
+  h1 span { color:var(--accent); }
+  .lead { color:var(--soft); margin:0 0 28px; font-size:18px; }
+  .apps { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; margin:0 0 36px; }
+  .app { display:flex; gap:16px; align-items:center; padding:16px; background:var(--card); border:2px solid var(--line);
+         border-radius:22px; color:inherit; text-decoration:none; box-shadow:0 4px 0 var(--line); transition:transform .15s; }
+  .app:hover { transform:translateY(-2px); }
+  .app:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .app img { width:76px; height:76px; border-radius:18px; flex:none; box-shadow:0 2px 6px rgba(34,48,94,.15); }
+  .name { font-size:24px; font-weight:800; display:block; }
+  .what { color:var(--soft); font-size:15px; display:block; }
+  h2 { font-size:26px; font-weight:800; margin:0 0 10px; }
+  .box { background:var(--card); border:2px solid var(--line); border-radius:22px; padding:20px 22px; margin:0 0 20px; }
+  ol { margin:0; padding-left:1.3em; }
+  li { margin:6px 0; }
+  .note { color:var(--soft); font-size:15px; margin:12px 0 0; }
+  .lic { font-size:14px; color:var(--soft); }
+  .lic p { margin:6px 0; }
+  a { color:#2f5fd0; }
+  @media (max-width:600px) { .apps { grid-template-columns:minmax(0, 1fr); } }
+  @media (prefers-reduced-motion:reduce) { .app { transition:none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Minik <span>Oyunlar</span></h1>
+  <p class="lead">2–3 yaş için sesli İngilizce oyunlar. Reklam yok, hesap yok. Sesi açmayı unutmayın.</p>
+
+  <nav class="apps" aria-label="Oyunlar">
+    <a class="app" href="ingilizce/"><img src="ingilizce/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce</span><span class="what">Hayvanlar, renkler, yiyecekler, sayılar, şekiller: ilk kelimeler</span></span></a>
+    <a class="app" href="ingilizce2/"><img src="ingilizce2/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce 2</span><span class="what">Ayıcıkla fiiller, günlük işler, eşyalar ve kısa cümleler</span></span></a>
+    <a class="app" href="ciftlik/"><img src="ciftlik/simge/simge-192.png" alt=""><span><span class="name">Minik Çiftlik</span><span class="what">Hayvanları besle, saklambaç, traktör, bahçe ve sayma</span></span></a>
+    <a class="app" href="sarkilar/"><img src="sarkilar/simge/simge-192.png" alt=""><span><span class="name">Minik Şarkılar</span><span class="what">Hareketli İngilizce çocuk şarkıları</span></span></a>
+  </nav>
+
+  <section class="box">
+    <h2>iPad ya da iPhone'a eklemek</h2>
+    <ol>
+      <li>Bu sayfayı <b>Safari</b>'de açın ve bir oyuna dokunun.</li>
+      <li>Oyun açılınca <b>Paylaş</b> düğmesine (yukarı oklu kare) dokunun.</li>
+      <li><b>Ana Ekrana Ekle</b>'yi seçip <b>Ekle</b>'ye dokunun.</li>
+      <li>Oyun ana ekranda kendi simgesiyle, tam ekran açılır. Her oyunu ayrı ayrı ekleyin.</li>
+    </ol>
+    <p class="note">İlk açılışta internet gerekir; oyun bir kez açılıp sesleri yüklendikten sonra internetsiz de çalışır.</p>
+  </section>
+
+  <section class="box">
+    <h2>Android telefon ya da tablet</h2>
+    <ol>
+      <li>Oyunu <b>Chrome</b>'da açın.</li>
+      <li>Sağ üstteki <b>⋮</b> menüsünden <b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>'yi seçin.</li>
+    </ol>
+  </section>
+
+  <section class="box">
+    <h2>Ebeveyn alanı</h2>
+    <p style="margin:0">Her oyunda sağ üstteki kilide <b>2 saniye</b> basılı tutunca ayarlar açılır: günlük süre sınırı, ses ve ilerleme.</p>
+  </section>
+
+  <footer class="lic">
+    <h2 style="font-size:20px">Lisanslar</h2>
+    <p>İngilizce sesler yerel olarak <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache-2.0) ile üretildi.</p>
+    <p>Minik İngilizce'deki Türkçe sesler <a href="https://huggingface.co/coqui/XTTS-v2">XTTS-v2</a> ile üretildi ve <a href="https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt">Coqui Public Model License</a> kapsamındadır: yalnızca ticari olmayan kullanım içindir.</p>
+    <p>Yazı tipleri Andika ve Baloo 2, <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a> ile Google Fonts üzerinden yüklenir.</p>
+    <p>Çizimler, müzikler ve ses efektleri bu oyunlar için hazırlandı.</p>
+  </footer>
+</main>
+</body>
+</html>

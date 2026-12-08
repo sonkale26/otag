@@ -1,0 +1,19 @@
+{
+  "name": "Minik Çiftlik",
+  "short_name": "Minik Çiftlik",
+  "description": "2–3 yaş için dokunup oynanan sesli İngilizce çiftlik oyunu",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e3f2fb",
+  "theme_color": "#e3f2fb",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "simge/simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

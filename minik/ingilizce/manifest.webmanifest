@@ -1,0 +1,19 @@
+{
+  "name": "Minik İngilizce",
+  "short_name": "Minik İngilizce",
+  "description": "2–3 yaş için sesli İngilizce kelime oyunu",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e3f2fb",
+  "theme_color": "#e3f2fb",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "simge/simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

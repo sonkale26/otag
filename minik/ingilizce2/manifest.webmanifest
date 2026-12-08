@@ -1,0 +1,19 @@
+{
+  "name": "Minik İngilizce 2",
+  "short_name": "İngilizce 2",
+  "description": "2–3 yaş için fiiller, eşyalar ve kısa İngilizce cümleler",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff4e2",
+  "theme_color": "#fff4e2",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "simge/simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "simge/simge-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
