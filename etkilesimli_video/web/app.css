@@ -221,6 +221,8 @@ fieldset { border: none; margin: 0; padding: 0; }
 .big-play:hover { transform: scale(1.05); }
 /* İlk oynatmaya kadar YouTube'un kendi kapağı ve düğmesi görünür ve tıklanır (H5P gibi); sonra kendi katmanlarımız. */
 .video-frame:not(.has-played) .video-shield, .video-frame:not(.has-played) .video-paused, .video-frame:not(.has-played) .video-poster { display: none; }
+/* 0.6.7 · Kendi kontrollerimiz ilk oynatmadan sonra gelir; yerleri korunur ki video boyu değişmesin. */
+.stage:not(.has-played) .controls, .stage:not(.has-played) .transport, .stage:not(.has-played) .side-seek, .stage:not(.has-played) .menu-button { visibility: hidden; }
 /* İlk oynatmaya kadar videonun kapak görseli; YouTube'un açılış ekranını örter. */
 .video-poster { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .video-frame.has-played .video-poster { display: none; }

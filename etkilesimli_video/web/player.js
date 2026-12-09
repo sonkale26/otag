@@ -1,4 +1,4 @@
-/* haluku oynatıcısı 0.6.6
+/* haluku oynatıcısı 0.6.7
  * Derleme gerektirmeyen tek dosya. Yerel önizlemede (/oynat/<id>) projeyi haluku sunucusundan
  * okur; SCORM/web paketinde window.HALUKU_PROJE verisini kullanır ve bir LMS bulursa
  * SCORM 1.2 ile ilerleme, puan ve tamamlanma bilgisini gönderir. */
@@ -571,6 +571,7 @@
         return;
       }
       if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (!everPlayed) return; // ilk oynatma yalnız YouTube'un düğmesiyle
       const tag = event.target?.tagName;
       if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
       const key = event.key.toLowerCase();
@@ -725,6 +726,7 @@
         clearTimeout(tapTimer);
         frame.classList.remove("needs-tap");
         frame.classList.add("has-played");
+        stage.classList.add("has-played");
       }
       if (state === YT_STATE.ENDED) showEnd();
       if (wasPlaying && state === YT_STATE.PAUSED) saveProgress();
@@ -805,8 +807,6 @@
       renderTime();
     }
 
-    // Tarayıcı sesli oynatmayı engellerse (iOS vb.) video sessiz başlar ve "Sesi aç" düğmesi çıkar;
-    // o da olmazsa YouTube'un kendi oynat düğmesi açığa çıkarılır.
     // İlk oynatma H5P'deki gibi YouTube'un kendi kapağı ve düğmesiyle başlar (app.css: :not(.has-played)).
     // Sayfa LMS'in iframe'i içindeyken ya da telefonda tarayıcı, düğmemizden gönderilen "oynat" komutunu
     // engelleyebilir; videonun içine dokunmak ise her zaman çalışır. Komut tutmazsa ipucu gösterilir.
@@ -1278,6 +1278,12 @@
         h("div", { class: "actions" }, again)), again);
     }
 
+    // İlk oynatmadan önce: oynat komutu gönderilmez, öğrenci YouTube'un düğmesine yönlendirilir.
+    function startAfterChoice() {
+      if (everPlayed) { player.play(); return; }
+      frame.classList.add("needs-tap");
+    }
+
     function showResume(at) {
       const resume = h("button", { type: "button", class: "primary" }, `${clock(at)} noktasından devam et`);
       const restart = h("button", { type: "button" }, "Baştan başla");
@@ -1286,14 +1292,12 @@
         engine.last = at;
         lastTracked = null;
         seekPlayer(at);
-        player.play();
-        armTapFallback();
+        startAfterChoice();
       });
       restart.addEventListener("click", () => {
         setOverlay(null);
         seekPlayer(0);
-        player.play();
-        armTapFallback();
+        startAfterChoice();
       });
       setOverlay({ kind: "resume" }, h("section", { class: "card overlay-card resume-card" },
         h("h2", { tabindex: "-1" }, "Kaldığınız yerden devam edin"),
