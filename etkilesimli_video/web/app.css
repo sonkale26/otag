@@ -219,14 +219,15 @@ fieldset { border: none; margin: 0; padding: 0; }
 .video-frame.is-paused .video-paused { display: grid; }
 .big-play { pointer-events: auto; width: 4.6rem; height: 4.6rem; justify-content: center; padding: 0 0 0 0.3rem; border: none; border-radius: 50%; background: rgba(255, 255, 255, 0.95); color: var(--text); font-size: 1.8rem; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); }
 .big-play:hover { transform: scale(1.05); }
-.video-frame.needs-tap .video-shield, .video-frame.needs-tap .video-paused, .video-frame.needs-tap .video-poster { display: none; }
+/* İlk oynatmaya kadar YouTube'un kendi kapağı ve düğmesi görünür ve tıklanır (H5P gibi); sonra kendi katmanlarımız. */
+.video-frame:not(.has-played) .video-shield, .video-frame:not(.has-played) .video-paused, .video-frame:not(.has-played) .video-poster { display: none; }
 /* İlk oynatmaya kadar videonun kapak görseli; YouTube'un açılış ekranını örter. */
 .video-poster { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .video-frame.has-played .video-poster { display: none; }
 .unmute-button { display: none; position: absolute; left: 0.8rem; bottom: 0.8rem; z-index: 6; padding: 0.4rem 0.85rem; border: none; border-radius: 999px; background: rgba(15, 20, 30, 0.85); color: #fff; font-weight: 600; }
 .video-frame.is-muted-start.is-playing .unmute-button { display: inline-flex; }
 .video-frame.has-overlay .unmute-button { display: none; }
-.tap-hint { display: none; position: absolute; left: 50%; bottom: 0.8rem; z-index: 6; transform: translateX(-50%); margin: 0; padding: 0.4rem 0.85rem; border-radius: 999px; background: rgba(15, 20, 30, 0.85); color: #fff; font-size: 0.88rem; white-space: nowrap; pointer-events: none; }
+.tap-hint { display: none; position: absolute; left: 50%; bottom: 0.8rem; z-index: 6; transform: translateX(-50%); margin: 0; padding: 0.4rem 0.85rem; border-radius: 999px; background: rgba(15, 20, 30, 0.85); color: #fff; font-size: 0.88rem; width: max-content; max-width: calc(100% - 1.6rem); text-align: center; pointer-events: none; }
 .video-frame.needs-tap:not(.is-playing) .tap-hint { display: block; }
 
 .hotspots { position: absolute; top: 0.8rem; left: 0.8rem; z-index: 4; display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; max-width: calc(100% - 1.6rem); pointer-events: none; }

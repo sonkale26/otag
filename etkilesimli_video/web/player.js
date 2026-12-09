@@ -1,4 +1,4 @@
-/* haluku oynatıcısı 0.6.5
+/* haluku oynatıcısı 0.6.6
  * Derleme gerektirmeyen tek dosya. Yerel önizlemede (/oynat/<id>) projeyi haluku sunucusundan
  * okur; SCORM/web paketinde window.HALUKU_PROJE verisini kullanır ve bir LMS bulursa
  * SCORM 1.2 ile ilerleme, puan ve tamamlanma bilgisini gönderir. */
@@ -435,7 +435,7 @@
     const toast = h("div", { class: "video-toast", role: "status", hidden: true });
     const unmuteButton = h("button", { type: "button", class: "unmute-button" }, "🔇 Sesi aç");
     const overlayLayer = h("div", { class: "video-overlay", hidden: true });
-    const tapHint = h("p", { class: "tap-hint" }, "▶ Başlatmak için videoya dokunun");
+    const tapHint = h("p", { class: "tap-hint" }, "Başlatmak için videodaki ▶ düğmesine dokunun");
     const seekFlash = h("div", { class: "seek-flash", "aria-hidden": "true" });
     const frame = h("div", { class: `video-frame${ccOn ? "" : " is-cropped"}` },
       h("p", { class: "video-placeholder" }, "Video yükleniyor…"),
@@ -807,17 +807,14 @@
 
     // Tarayıcı sesli oynatmayı engellerse (iOS vb.) video sessiz başlar ve "Sesi aç" düğmesi çıkar;
     // o da olmazsa YouTube'un kendi oynat düğmesi açığa çıkarılır.
+    // İlk oynatma H5P'deki gibi YouTube'un kendi kapağı ve düğmesiyle başlar (app.css: :not(.has-played)).
+    // Sayfa LMS'in iframe'i içindeyken ya da telefonda tarayıcı, düğmemizden gönderilen "oynat" komutunu
+    // engelleyebilir; videonun içine dokunmak ise her zaman çalışır. Komut tutmazsa ipucu gösterilir.
     function armTapFallback() {
       if (everPlayed) return;
       clearTimeout(tapTimer);
       tapTimer = setTimeout(() => {
-        if (everPlayed || overlay) return;
-        setMuted(true);
-        player.play();
-        frame.classList.add("is-muted-start");
-        tapTimer = setTimeout(() => {
-          if (!everPlayed && !overlay) frame.classList.add("needs-tap");
-        }, 2500);
+        if (!everPlayed && !overlay) frame.classList.add("needs-tap");
       }, 2000);
     }
 
