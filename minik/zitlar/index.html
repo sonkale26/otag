@@ -1,0 +1,1261 @@
+<title>Minik Zıtlar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#fff4e2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Minik Zıtlar">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="simge/favicon-64.png">
+<link rel="apple-touch-icon" href="simge/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* Minik Zıtlar: 2–3 yaş için İngilizce zıt kavramlar (big/small, hot/cold, on/off …).
+   Altı etkinlik: Puzzle (iki parçalı yapboz), Show me (iki karttan doğrusu), Switch it! (dokun, durum değişsin),
+   Big or small? (büyük kutu / küçük kutu), Find pairs (kart çevirip zıt çifti bulma), Move with me (ayıyla zıt hareketler).
+   Minik İngilizce 2'nin iskeleti ve ayısı (ayi.js); kart resimleri zit-ciz.js, cümleler zitlar.js.
+   Sakin: yanlışta ceza yok, kelime sorulmadan önce söylenir, sıradaki şey parlar.
+   Her sahne tek bir SVG'dir (viewBox 300×420, alta yaslı). */
+:root{
+  --gl:max(16px,env(safe-area-inset-left,0px));
+  --gr:max(16px,env(safe-area-inset-right,0px));
+  --sky:#fff4e2;
+  --ink:#22305e;
+  --ink-soft:#56628a;
+  --paper:#fffdf6;
+  --sun:#ffc93c;
+  --tomato:#ff6b57;
+  --ok:#2fbf71;
+  --night:#1c2550;
+  --shadow:rgba(34,48,94,.2);
+  --display:'Baloo 2','Arial Rounded MT Bold','Trebuchet MS',system-ui,sans-serif;
+  --body:'Andika','Trebuchet MS',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+html{background:var(--sky)}
+body{
+  background:var(--sky);color:var(--ink);font-family:var(--body);font-size:16px;
+  max-width:600px;margin-inline:auto;
+  padding-left:var(--gl);padding-right:var(--gr);display:flex;flex-direction:column;position:relative;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+}
+button{font-family:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+
+/* Üst çubuk */
+.bar{position:relative;z-index:5;display:flex;align-items:center;gap:12px;padding-block:10px;min-height:72px}
+.round{width:56px;height:56px;flex:none;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 5px 0 var(--shadow);transition:transform .15s}
+.round:active{transform:translateY(3px);box-shadow:0 2px 0 var(--shadow)}
+.round svg{width:30px;height:30px}
+.prog{flex:1;display:flex;justify-content:center;gap:6px;min-width:0}
+.prog svg{width:clamp(20px,6.4vw,32px);height:clamp(20px,6.4vw,32px)}
+.prog-spacer{flex:1}
+.lock{position:relative;width:46px;height:46px;flex:none;border-radius:50%;background:rgba(255,255,255,.5);display:grid;place-items:center;touch-action:none}
+.lock svg.ic{width:20px;height:20px;opacity:.55}
+.lock .ring{position:absolute;inset:0;width:46px;height:46px;transform:rotate(-90deg)}
+.lock .ring circle{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-dasharray:132;stroke-dashoffset:132;opacity:0}
+.lock.holding .ring circle{transition:stroke-dashoffset 1.8s linear;stroke-dashoffset:0;opacity:.8}
+.tip{position:absolute;right:0;top:54px;white-space:nowrap;background:var(--ink);color:var(--paper);font-size:.8rem;padding:6px 10px;border-radius:10px;pointer-events:none}
+
+main{position:relative;z-index:1;flex:1;min-height:0;display:flex;flex-direction:column;padding-bottom:16px}
+.screen{flex:1;min-height:0;display:flex;flex-direction:column}
+
+/* Başlangıç */
+#scr-start{align-items:center;justify-content:center;gap:clamp(10px,2.4vh,24px);text-align:center}
+.logo{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,10vw,4.2rem);line-height:.95;margin:0;text-wrap:balance}
+.logo .l1{color:var(--tomato)} .logo .l2{color:#2f7cf6}
+.startpz{width:min(76vw,30vh,330px)}
+.startpz svg{width:100%;height:auto}
+.sub{margin:0;font-size:1.05rem;color:var(--ink-soft);max-width:30ch}
+.play{width:clamp(110px,32vw,160px);height:clamp(110px,32vw,160px);border-radius:50%;background:var(--sun);box-shadow:0 8px 0 #e0a516;display:grid;place-items:center}
+.play svg{width:46%;height:46%;margin-left:8%}
+.small{font-size:.85rem;color:var(--ink-soft);margin:0;max-width:34ch}
+.small svg{width:1em;height:1em;vertical-align:-.15em}
+
+/* Ana sayfa: altı etkinlik kartı (2 sütun) */
+#scr-hub{gap:10px}
+.hubtop{display:flex;align-items:center;gap:10px;padding:0 4px}
+.minilogo{font-family:var(--display);font-weight:800;font-size:clamp(1.3rem,5.6vw,1.9rem);line-height:.95;flex:1}
+.minilogo .l1{color:var(--tomato)} .minilogo .l2{color:#2f7cf6}
+.hubbear{width:min(18vw,9vh,82px);flex:none}
+.hubbear svg{width:100%;height:auto}
+.cards{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:12px}
+.card{position:relative;border-radius:22px;background:var(--paper);box-shadow:0 5px 0 var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px;min-height:0;overflow:hidden;transition:transform .15s}
+.card::before{content:"";position:absolute;inset:0;background:var(--c);opacity:.16}
+.card:active,.card.bounce{transform:scale(.96)}
+.card .ic{position:relative;flex:1;min-height:0;width:100%;display:grid;place-items:center}
+.card .ic svg{max-width:92%;max-height:100%;width:auto;height:100%;min-width:0;min-height:0}
+.card .nm{position:relative;font-family:var(--display);font-weight:800;font-size:clamp(.9rem,4vw,1.2rem);line-height:1;color:var(--ink);text-align:center}
+body.nolabels .card .nm{opacity:.0001}
+
+/* Oyun */
+.bubble{display:flex;align-items:center;gap:12px;align-self:center;max-width:100%;background:var(--paper);border-radius:22px;padding:8px 18px 8px 8px;box-shadow:0 5px 0 var(--shadow);position:relative;margin-bottom:12px;min-height:64px}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-10px;width:20px;height:20px;background:var(--paper);transform:translateX(-50%) rotate(45deg);border-radius:4px}
+.spk{width:50px;height:50px;flex:none;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.spk svg{width:28px;height:28px}
+.bubble p{margin:0;font-weight:700;font-size:clamp(1.1rem,4.4vw,1.5rem);line-height:1.15;min-width:0;text-wrap:balance}
+.bubble p:empty{display:none}
+.bubble:has(p:empty){padding-right:8px}
+.stage{flex:1;min-height:0;position:relative;border-radius:24px;overflow:hidden;background:#fff4e2;box-shadow:0 5px 0 var(--shadow)}
+.enter{animation:fadeIn .25s ease-out}
+
+/* Kart ve yapboz yazısı */
+.zlbl text{font-family:var(--display);font-weight:800}
+body.nolabels .zlbl{display:none}
+
+/* Sahne SVG'si */
+.gsvg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.gsvg *{transform-box:view-box}
+.gsvg .tap{cursor:pointer}
+.gsvg .hl{opacity:0;transition:opacity .3s}
+.gsvg .hint>.hl{opacity:1}
+.gsvg .mv{transition:transform .6s cubic-bezier(.4,1.3,.5,1),opacity .35s}
+.gsvg .gone .mv{opacity:0}
+.gsvg .hide{display:none}
+.gsvg .bump{animation:press .35s}
+.gsvg .shake{animation:shake .4s}
+.gsvg .bump,.gsvg .shake,.gsvg .pop,.gsvg .ff,.gsvg .fb{transform-box:fill-box;transform-origin:center}
+.gsvg .pop{animation:pop .45s ease-out}
+.gsvg .lift{transition:transform 1s cubic-bezier(.3,1.2,.5,1)}
+.gsvg .fade{transition:opacity .6s}
+.gsvg .night{opacity:0;transition:opacity 1.2s;pointer-events:none}
+.gsvg.dark .night{opacity:.45}
+.gsvg .curtL,.gsvg .curtR{transition:transform .9s ease-in-out}
+.gsvg.awake .curtL{transform:translateX(-34px) scaleX(.35)} .gsvg.awake .curtR{transform:translateX(34px) scaleX(.35)}
+.gsvg .wsky{transition:opacity .9s} .gsvg:not(.awake) .wsky{opacity:.25}
+.gsvg .dleaf{transition:transform .7s ease-in-out} .gsvg .dopen .dleaf{transform:scaleX(.16)}
+.gsvg .lightglow,.gsvg .shade-on{opacity:0;transition:opacity .4s}
+.gsvg .lampon .lightglow,.gsvg .lampon .shade-on{opacity:1}
+.gsvg .dim{opacity:0;transition:opacity .5s;pointer-events:none} .gsvg.lampoff .dim{opacity:.4}
+.gsvg .gw{transform:scaleY(.02);transition:transform 1.4s ease-in-out} .gsvg .gfull .gw{transform:scaleY(1)}
+.gsvg .jug{transition:transform .5s ease-in-out} .gsvg .pour .jug{transform:translate(-24px,-80px) rotate(-38deg)}
+.gsvg .stream{opacity:0;transition:opacity .25s} .gsvg .pour .stream{opacity:1}
+.gsvg .sunG,.gsvg .moonG{transition:transform 1.2s ease-in-out,opacity 1s}
+.gsvg.isnight .sunG{transform:translateY(220px);opacity:0} .gsvg:not(.isnight) .moonG{transform:translateY(220px);opacity:0}
+.gsvg .nsky{opacity:0;transition:opacity 1.2s} .gsvg.isnight .nsky{opacity:1}
+.gsvg .lit{opacity:0;transition:opacity .8s} .gsvg.isnight .lit{opacity:1}
+.gsvg .grow{transition:transform .7s cubic-bezier(.3,1.4,.5,1)}
+/* Kart çevirme (Find pairs): önce arka yüz daralır, sonra ön yüz açılır. */
+.gsvg .ff,.gsvg .fb{transition:transform .17s ease-in}
+.gsvg .ff{transform:scaleX(0)} .gsvg .fb{transition-delay:.17s}
+.gsvg .up .ff{transform:scaleX(1);transition-delay:.17s} .gsvg .up .fb{transform:scaleX(0);transition-delay:0s}
+.gsvg .got>.hl{opacity:1}
+/* Ayının koşu hızı (Move with me) */
+.bearsvg.spd-fast.go .legL,.bearsvg.spd-fast.go .legR,.bearsvg.spd-fast.go .uaL,.bearsvg.spd-fast.go .uaR{animation-duration:.26s!important;animation-iteration-count:9!important}
+.bearsvg.spd-fast.go .bbody{animation-duration:.13s!important;animation-iteration-count:18!important}
+.bearsvg.spd-slow.go .legL,.bearsvg.spd-slow.go .legR,.bearsvg.spd-slow.go .uaL,.bearsvg.spd-slow.go .uaR{animation-duration:1.3s!important;animation-iteration-count:2!important}
+.bearsvg.spd-slow.go .bbody{animation-duration:.65s!important;animation-iteration-count:4!important}
+.bearsvg.soft.go .uaL,.bearsvg.soft.go .uaR,.bearsvg.soft.go .faL,.bearsvg.soft.go .faR{animation-duration:.8s!important}
+
+/* Ödül */
+#scr-reward{align-items:center;justify-content:center;gap:clamp(12px,3vh,26px)}
+.reward-wrap{position:relative;display:grid;place-items:center;width:min(76vw,44vh,340px);aspect-ratio:1;max-width:100%}
+.sticker{--s:min(64vw,36vh,290px);position:relative;width:var(--s);height:var(--s);border-radius:50%;background:var(--paper);border:8px solid var(--paper);box-shadow:0 0 0 6px var(--sun),0 10px 0 6px var(--shadow);display:grid;place-items:center;animation:fadeIn .35s ease-out}
+.sticker svg{width:76%;height:76%}
+.reward-btns{display:flex;gap:24px}
+.reward-btns .round{width:84px;height:84px}
+.reward-btns .round svg{width:44px;height:44px}
+
+/* Çıkartma albümü */
+#scr-book{overflow-y:auto;overscroll-behavior:contain;gap:14px;padding-bottom:16px;-webkit-overflow-scrolling:touch}
+#scr-book h2{font-family:var(--display);font-weight:800;margin:0;text-align:center;font-size:clamp(1.5rem,6vw,2.1rem)}
+.shelf{background:rgba(255,255,255,.6);border-radius:22px;padding:12px}
+.shelf h3{margin:0 0 8px;font-family:var(--display);font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:8px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:10px}
+.slot{aspect-ratio:1;max-width:100%;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 4px 0 var(--shadow);overflow:hidden}
+.slot svg{width:80%;height:80%}
+.slot svg.pzs{width:96%}
+.sticker svg.pzs{width:92%}
+.slot.empty{background:rgba(255,255,255,.4);box-shadow:none}
+.slot.empty svg{filter:brightness(0);opacity:.12}
+.slot.bounce{animation:press .3s}
+
+/* Dinlenme */
+#scr-rest{position:fixed;inset:0;z-index:3;background:var(--night);color:var(--paper);align-items:center;justify-content:center;gap:16px;text-align:center;padding:max(16px,env(safe-area-inset-top,0px)) var(--gr) max(16px,env(safe-area-inset-bottom,0px)) var(--gl)}
+#scr-rest .restbear{width:min(50vw,30vh,220px)}
+#scr-rest h2{font-family:var(--display);font-weight:800;font-size:clamp(2rem,9vw,3.2rem);margin:0;line-height:1}
+#scr-rest p{margin:0;opacity:.8;max-width:32ch}
+body[data-screen="rest"] .lock{background:rgba(255,255,255,.15)}
+body[data-screen="rest"] .lock svg.ic{filter:invert(1)}
+body[data-screen="rest"] .lock .ring circle{stroke:var(--paper)}
+
+/* Ebeveyn alanı */
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(34,48,94,.5);display:flex;justify-content:center;padding:max(12px,env(safe-area-inset-top,0px)) var(--gr) max(12px,env(safe-area-inset-bottom,0px)) var(--gl);-webkit-user-select:text;user-select:text}
+.sheet-in{width:100%;max-width:660px;background:var(--paper);border-radius:22px;overflow-y:auto;overscroll-behavior:contain;padding:0 20px 24px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.sheet-head{position:sticky;top:0;background:var(--paper);display:flex;align-items:center;gap:12px;padding-block:16px 12px;border-bottom:2px solid color-mix(in srgb,var(--ink) 10%,transparent);z-index:1}
+.sheet-head h2{flex:1;margin:0;font-family:var(--display);font-weight:800;font-size:1.5rem}
+.btn{font:700 1rem/1 var(--body);padding:12px 16px;border-radius:14px;background:#3f9e39;color:#fff;box-shadow:0 4px 0 #2b7428}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #2b7428}
+.btn.ghost{background:color-mix(in srgb,var(--ink) 8%,var(--paper));color:var(--ink);box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 18%,var(--paper))}
+.btn.warn{background:var(--tomato);box-shadow:0 4px 0 #c94634}
+.sheet section{padding-block:16px;border-bottom:2px solid color-mix(in srgb,var(--ink) 8%,transparent)}
+.sheet section:last-child{border-bottom:0}
+.sheet h3{margin:0 0 12px;font-family:var(--display);font-weight:800;font-size:1.15rem}
+.row2{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:12px}
+.row2 label.k{min-width:140px;font-weight:700}
+.row2 select,.row2 input[type=range]{flex:1;min-width:0;max-width:100%}
+select{font:inherit;padding:10px 12px;border-radius:12px;border:2px solid color-mix(in srgb,var(--ink) 18%,transparent);background:var(--paper);color:var(--ink)}
+input[type=range]{accent-color:#3f9e39}
+.val{font-variant-numeric:tabular-nums;min-width:3.5em;font-weight:700}
+.check{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;cursor:pointer}
+.check input{width:24px;height:24px;flex:none;accent-color:#3f9e39;margin:0}
+.check small{display:block;color:var(--ink-soft);font-size:.85rem;margin-top:2px}
+.note{background:color-mix(in srgb,var(--sun) 30%,var(--paper));border-radius:14px;padding:12px 14px;margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.warnmsg{color:#b2341f;font-size:.9rem;margin:6px 0 0}
+.sum{margin:0 0 12px;font-size:1.05rem}
+.pcat{margin-bottom:14px}
+.pcat h4{margin:0 0 6px;font-size:1rem;display:flex;gap:8px;align-items:baseline}
+.pcat h4 span{font-weight:400;color:var(--ink-soft);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.85rem;padding:4px 10px;border-radius:999px;border:2px solid color-mix(in srgb,var(--ink) 14%,transparent);color:var(--ink-soft);white-space:nowrap}
+.chip.seen{border-color:#2f7cf6;color:var(--ink)}
+.chip.learned{background:var(--ok);border-color:var(--ok);color:#fff}
+.clips summary{cursor:pointer;font-weight:700;padding:6px 0}
+.cliplist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.cliplist button{font:inherit;font-size:.85rem;padding:6px 10px;border-radius:999px;border:2px solid color-mix(in srgb,var(--ink) 14%,transparent);background:var(--paper);color:var(--ink)}
+.cliplist button.none{border-style:dashed;opacity:.55}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.tips{margin:0;padding-left:1.2em;display:grid;gap:8px;max-width:65ch}
+.tips li{line-height:1.45}
+.danger{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes shake{0%,100%{transform:translateX(0)}30%{transform:translateX(-7px)}70%{transform:translateX(7px)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.1)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+
+<header class="bar" id="bar">
+  <button class="round" id="homeBtn" aria-label="Ana sayfaya dön" hidden>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 5l11 10" fill="none" stroke="#22305e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v13h6v-7h4v7h6V13" fill="#ff6b57" stroke="#22305e" stroke-width="2.6" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="round" id="bookBtn" aria-label="My stickers" hidden>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3.5 20,12 29,13 22.5,19.2 24.3,28.5 16,24 7.7,28.5 9.5,19.2 3,13 12,12" fill="#ffc93c" stroke="#22305e" stroke-width="2.4" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="prog" id="prog" aria-label="Tur ilerlemesi"></div>
+  <div class="prog-spacer" id="progSpacer"></div>
+  <button class="lock" id="lock" aria-label="Ebeveyn alanı (2 saniye basılı tutun)">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="#22305e"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#22305e" stroke-width="2.4"/></svg>
+    <svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21"/></svg>
+    <span class="tip" id="lockTip" hidden>Ebeveyn: 2 sn basılı tutun</span>
+  </button>
+</header>
+
+<main>
+  <section class="screen" id="scr-start">
+    <h1 class="logo"><span class="l1">Minik</span> <span class="l2">Zıtlar</span></h1>
+    <div class="startpz" id="startPz" aria-hidden="true"></div>
+    <button class="play" id="playBtn" aria-label="Oyunu başlat">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 6 34 20 10 34Z" fill="#22305e" stroke="#22305e" stroke-width="4" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="sub">2–3 yaş için İngilizce zıt kavramlar: yapboz, kartlar ve oyunlar</p>
+    <p class="small"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Sesi açın. Ayarlar için sağ üstteki kilide 2 saniye basılı tutun.</p>
+  </section>
+
+  <section class="screen" id="scr-hub" hidden>
+    <div class="hubtop"><div class="minilogo" aria-hidden="true"><span class="l1">Minik</span> <span class="l2">Zıtlar</span></div><button class="hubbear" id="hubBear" aria-label="Bear"></button></div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="screen" id="scr-play" hidden>
+    <div class="bubble">
+      <button class="spk" id="spk" aria-label="Tekrar dinle">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#22305e" stroke="#22305e" stroke-width="2" stroke-linejoin="round"/><path d="M21 11a6 6 0 0 1 0 10M24.5 7.5a11 11 0 0 1 0 17" fill="none" stroke="#22305e" stroke-width="2.6" stroke-linecap="round"/></svg>
+      </button>
+      <p id="sayTxt" aria-live="polite"></p>
+    </div>
+    <div class="stage" id="stage"></div>
+  </section>
+
+  <section class="screen" id="scr-reward" hidden>
+    <div class="reward-wrap"><button class="sticker" id="sticker" aria-label="Çıkartmayı dinle"></button></div>
+    <div class="reward-btns">
+      <button class="round" id="againBtn" aria-label="Yeniden oyna"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 16a9 9 0 1 1-3-6.7" fill="none" stroke="#22305e" stroke-width="3.4" stroke-linecap="round"/><path d="M23.5 3.5v7h-7" fill="none" stroke="#22305e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="round home" id="homeBtn2" aria-label="Ana sayfaya dön"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 5l11 10" fill="none" stroke="#22305e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v13h6v-7h4v7h6V13" fill="#ff6b57" stroke="#22305e" stroke-width="2.6" stroke-linejoin="round"/></svg></button>
+    </div>
+  </section>
+
+  <section class="screen" id="scr-book" hidden>
+    <h2>My stickers</h2>
+    <div id="shelves" style="display:grid;gap:12px"></div>
+  </section>
+
+  <section class="screen" id="scr-rest" hidden>
+    <div class="restbear" id="restBear" aria-hidden="true"></div>
+    <h2>Bye-bye!</h2>
+    <p>Bugünlük oyun süresi doldu. Ebeveyn, sağ üstteki kilide basılı tutarak süreyi uzatabilir.</p>
+  </section>
+</main>
+
+<section class="sheet" id="parent" role="dialog" aria-modal="true" aria-labelledby="pTitle" hidden>
+  <div class="sheet-in">
+    <div class="sheet-head"><h2 id="pTitle">Ebeveyn alanı</h2><button class="btn" id="pClose">Oyuna dön</button></div>
+    <div class="note" id="pLimitNote" hidden><span>Bugünkü oyun süresi doldu.</span><button class="btn" id="pMore">10 dakika daha</button></div>
+
+    <section>
+      <h3>Ses</h3>
+      <label class="check"><input type="checkbox" id="pRec"><span>Kayıtlı öğretmen sesini kullan<small id="pRecInfo"></small></span></label>
+      <div class="row2"><label class="k" for="pVoice">Cihaz sesi (yedek)</label><select id="pVoice"></select></div>
+      <div class="row2"><label class="k" for="pRate">Cihaz sesinin hızı</label><input type="range" id="pRate" min="0.6" max="1.05" step="0.05"><span class="val" id="pRateVal"></span></div>
+      <div class="row2"><button class="btn ghost" id="pTest">Sesi dene</button></div>
+      <details class="clips" id="pClips"><summary>Kayıtlı cümleleri tek tek dinle</summary><div class="cliplist" id="pClipList"></div></details>
+      <p class="warnmsg" id="pVoiceWarn" hidden></p>
+    </section>
+
+    <section>
+      <h3>Oyun</h3>
+      <label class="check"><input type="checkbox" id="pLabels"><span>Cümleleri ve kart adlarını yazıyla da göster<small>Okumayı bilmeyen çocuk için gerekmez; birlikte oynarken size yardımcı olur.</small></span></label>
+      <label class="check"><input type="checkbox" id="pSfx"><span>Efekt sesleri<small>Ding, tık, su ve benzeri kısa sesler.</small></span></label>
+      <div class="row2"><label class="k" for="pLimit">Günlük süre sınırı</label>
+        <select id="pLimit"><option value="0">Kapalı</option><option value="10">10 dakika</option><option value="15">15 dakika</option><option value="20">20 dakika</option><option value="30">30 dakika</option></select>
+        <span class="val" id="pToday"></span></div>
+      <div class="row2"><button class="btn ghost" id="pFull">Tam ekran</button><span class="small" id="pFullMsg"></span></div>
+    </section>
+
+    <section>
+      <h3>İlerleme</h3>
+      <p class="sum" id="pSum"></p>
+      <div id="pProg"></div>
+      <div class="legend"><span class="chip">henüz görmedi</span><span class="chip seen">tanışıyor</span><span class="chip learned">öğrendi</span></div>
+      <p class="small" style="margin-top:8px">"Öğrendi": zıt çiftini Puzzle ve Show me etkinliklerinde en az 3 kez ilk denemede buldu ve hatalarının iki katından fazla doğru yaptı. Diğer etkinliklerde doğru-yanlış olmadığı için yalnızca "tanışıyor" işaretlenir.</p>
+    </section>
+
+    <section>
+      <h3>Birlikte oynarken</h3>
+      <ul class="tips">
+        <li>Yanında oturun, duyduğu kelimeyi siz de söyleyin. Küçük çocuk zıt kavramları en iyi gerçek eşyalarla ve hareketle öğrenir: büyük top / küçük top, lambayı yakıp söndürmek.</li>
+        <li><b>Puzzle:</b> üstte bir yapboz parçası var: "Big! The elephant is big." Altta parçalar tek tek adlandırılır, sonra "Find small!" Doğru parça yerine oturur: "Big and small!" Parçaların girinti ve çıkıntıları da birbirine uyar; kelimeyi henüz bilmiyorsa biçimden de bulabilir.</li>
+        <li><b>Show me:</b> iki kart önce adlandırılır ("Hot!", "Cold!"), sonra biri istenir: "Show me cold!"</li>
+        <li><b>Switch it!:</b> lamba, kapı, balon, kedi ve kutu, bardak, uyuyan ayı, gece ve gündüz. Dokundukça durum değişir ve söylenir: "On! The light is on." Sonra "Turn it off!" Evde aynı cümleleri kullanın.</li>
+        <li><b>Big or small?:</b> bir oyuncak büyük ya da küçük gelir ("A big ball!"), çocuk büyük ya da küçük kutuya koyar. İlk turda doğru kutu parlar.</li>
+        <li><b>Find pairs:</b> kartları çevirip zıt çiftini bulma. Her açılan kartın adı söylenir; eşleşince "Hot and cold!"</li>
+        <li><b>Move with me:</b> ayı iki zıt hareketi gösterir (Hands up / Hands down, Run fast / Run slow, Clap loud / Clap quietly, Open / Close your eyes), sonra sıra çocukta: hareketi yapınca ayıya dokunun.</li>
+        <li>Kısa ve sık oynayın. Günde birkaç kez 5–10 dakika yeterli. Yanlış dokunuşta ceza yok; oyun kelimeyi yeniden söyler ve doğru olanı parlatır.</li>
+      </ul>
+    </section>
+
+    <section class="danger">
+      <button class="btn warn" id="pReset">İlerlemeyi sıfırla</button>
+      <span id="pResetAsk" hidden>Tüm ilerleme ve çıkartmalar silinecek. <button class="btn warn" id="pResetYes">Evet, sıfırla</button> <button class="btn ghost" id="pResetNo">Vazgeç</button></span>
+    </section>
+  </div>
+</section>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="ayi.js"></script>
+<script src="zit-ciz.js"></script>
+<script src="zitlar.js"></script>
+
+<script>
+(() => {
+'use strict';
+
+/* ---------- Veri ---------- */
+const { ACTS, PAIRS, PAIR, WORD, SWITCH, TOYS, MOVES, PRAISE, SHELVES, STICKERS, SAY } = window.MINIKZ;
+const { ART, icon, bearSVG, setBear, replay, ln, K, f1 } = window.AYI;
+const Z = window.ZCIZ;
+AYI.ensureCss(); Z.ensureDefs();
+const ACT = {}; ACTS.forEach(a => { ACT[a.id] = a; });
+const kid = it => it.kind + ':' + it.id;
+
+/* ---------- Yardımcılar ---------- */
+const $ = id => document.getElementById(id);
+const rnd = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let FAST = false;   // yalnızca test kancası: beklemeleri ve sesleri atlar
+const wait = ms => new Promise(r => setTimeout(r, FAST ? 1 : ms));
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- Kayıt ---------- */
+const KEY = 'minik-zitlar-v1';
+const DEF = { rec:true, voice:'', rate:.8, labels:true, sfx:true, limit:20 };
+function load() {
+  let d = {};
+  try { d = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { d = {}; }
+  const stk = (Array.isArray(d.stk) ? d.stk : []).filter(id => STICKERS.some(x => x.id === id));
+  return { set:Object.assign({}, DEF, d.set), st:d.st || {}, stk, day:d.day || null, done:+d.done || 0 };
+}
+let P = load();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
+const stat = it => P.st[kid(it)] || (P.st[kid(it)] = { s:0, ok:0, m:0 });
+const peek = it => P.st[kid(it)] || { s:0, ok:0, m:0 };
+const learned = it => { const s = P.st[kid(it)]; return !!s && s.ok >= 3 && s.ok > 2 * s.m; };
+function record(it, first) { const s = stat(it); if (first) s.ok++; else s.m++; save(); }
+const seen = it => { stat(it).s++; save(); };
+/* En az görülenler öne gelir, aralarında rastgele sıra. */
+const leastSeen = (list, n) => list.map(a => ({ a, k:peek(a).s + Math.random() * 2.5 })).sort((x, y) => x.k - y.k).slice(0, n).map(x => x.a);
+
+function todayKey() { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+function dayRec() { if (!P.day || P.day.d !== todayKey()) P.day = { d:todayKey(), ms:0, bonus:0 }; return P.day; }
+function overLimit() { const L = +P.set.limit; if (!L) return false; const r = dayRec(); return r.ms >= (L + r.bonus) * 60000; }
+
+/* ---------- Ses: konuşma ---------- */
+const TTS = { ok:'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined', en:null, list:[], token:0, unlocked:false };
+function pickVoices() {
+  if (!TTS.ok) return;
+  const vs = speechSynthesis.getVoices() || [];
+  TTS.list = vs.filter(v => /^en([-_]|$)/i.test(v.lang));
+  const bad = /novelty|whisper|zarvox|bells|bubbles|albert|jester|organ|trinoids|superstar|wobble|boing|cellos|deranged|hysterical|bahh|bad news|good news/i;
+  const score = v => (/en[-_]US/i.test(v.lang) ? 3 : /en[-_]GB/i.test(v.lang) ? 2 : 0)
+    + (/samantha|aria|jenny|ava|allison|google us english|natural|zira/i.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0) - (bad.test(v.name) ? 20 : 0);
+  const pref = P.set.voice && TTS.list.find(v => v.voiceURI === P.set.voice);
+  TTS.en = pref || TTS.list.slice().sort((a, b) => score(b) - score(a))[0] || null;
+  if (!$('parent').hidden) renderVoices();
+}
+if (TTS.ok) { pickVoices(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', pickVoices) : (speechSynthesis.onvoiceschanged = pickVoices); }
+
+/* Sessiz/uyku cümleleri daha kısık söylenir. */
+const QUIET_VOL = .5;
+const quiet = t => /night|sleep|asleep|quietly|close your eyes|run slow/i.test(t);
+function utter(text, vol = 1) {
+  return new Promise(res => {
+    const u = new SpeechSynthesisUtterance(text);
+    if (TTS.en) { u.voice = TTS.en; u.lang = TTS.en.lang; } else u.lang = 'en-US';
+    u.rate = +P.set.rate; u.pitch = 1.12; u.volume = vol;
+    let done = false;
+    const fin = () => { if (!done) { done = true; clearTimeout(t); res(); } };
+    u.onend = fin; u.onerror = fin;
+    const t = setTimeout(fin, 1200 + text.length * 90 / u.rate);
+    speechSynthesis.speak(u);
+  });
+}
+/* Kayıtlı sesler: ses/ses.mp3 tek dosyada, ses/ses.json her cümlenin [başlangıç, süre] bilgisi. Yoksa cihaz sesi. */
+const CLIPS = { map:null, buf:null, src:null, state:'loading' };
+(async () => {
+  try {
+    const j = await fetch('ses/ses.json', { cache:'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    const raw = await fetch('ses/ses.mp3?v=' + encodeURIComponent(j.surum || ''), { cache:j.surum ? 'default' : 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); });
+    const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const oac = new OAC(1, 1, 24000);
+    CLIPS.buf = await new Promise((ok, no) => { const p = oac.decodeAudioData(raw, ok, no); if (p && p.catch) p.catch(no); });
+    CLIPS.map = j.klipler; CLIPS.meta = j; CLIPS.state = 'ready';
+  } catch (e) { CLIPS.state = 'none'; }
+  if (!$('parent').hidden) renderVoices();
+})();
+const canSpeak = () => TTS.ok || CLIPS.state === 'ready';
+const clipFor = p => P.set.rec && CLIPS.state === 'ready' && CLIPS.map['en|' + p.t] || null;
+function playClip(seg, vol = 1) {
+  return new Promise(res => {
+    const c = ac(); if (!c) return res();
+    const s = c.createBufferSource();
+    s.buffer = CLIPS.buf;
+    if (vol !== 1) { const g = c.createGain(); g.gain.value = vol; s.connect(g).connect(c.destination); } else s.connect(c.destination);
+    let done = false;
+    const fin = () => { if (done) return; done = true; clearTimeout(t); if (CLIPS.src === s) CLIPS.src = null; res(); };
+    s.onended = fin; CLIPS.src = s;
+    s.start(0, seg[0], seg[1]);
+    const t = setTimeout(fin, seg[1] * 1000 + 500);
+  });
+}
+function stopClip() { const s = CLIPS.src; CLIPS.src = null; if (s) { try { s.stop(); } catch (e) {} } }
+
+/* parts: metin ya da {t}. Yeni bir say() öncekini keser. Tamamlanırsa true döner. lead: konuşmadan önceki nefes payı (ms). */
+const BREATH = 600, BREATH_SHORT = 250;
+async function say(parts, lead = BREATH) {
+  parts = (Array.isArray(parts) ? parts : [parts]).filter(Boolean).map(p => typeof p === 'string' ? { t:p } : p);
+  const my = ++TTS.token;
+  $('sayTxt').textContent = P.set.labels || !canSpeak() ? parts.map(p => p.t).join(' ') : '';
+  stopClip();
+  if (TTS.ok && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel();
+  await wait(Math.max(lead, 60));
+  for (const p of parts) {
+    if (my !== TTS.token) return false;
+    const vol = quiet(p.t) ? QUIET_VOL : 1;
+    const seg = clipFor(p);
+    if (FAST) await wait(1);
+    else if (seg) { await playClip(seg, vol); if (my === TTS.token && p !== parts[parts.length - 1]) await wait(260); }
+    else if (TTS.ok) await utter(p.t, vol);
+    else await wait(500 + p.t.length * 60);
+  }
+  return my === TTS.token;
+}
+function hush() { TTS.token++; stopClip(); if (TTS.ok) speechSynthesis.cancel(); }
+
+/* ---------- Ses: efektler ---------- */
+let AC = null;
+function ac() {
+  if (!AC) {
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+    try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { AC = null; }
+  }
+  if (AC && AC.state !== 'running' && AC.state !== 'closed') AC.resume().catch(() => {});
+  return AC;
+}
+function tone(f, at, dur, type = 'sine', vol = .16, f2) {
+  const c = ac(); if (!c || !P.set.sfx) return;
+  const t0 = c.currentTime + at, o = c.createOscillator(), g = c.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t0);
+  if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + dur);
+  vol *= .5;
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vol, t0 + .015); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  o.connect(g).connect(c.destination); o.start(t0); o.stop(t0 + dur + .05);
+}
+function noise(dur, vol, hz, at = 0) {
+  const c = ac(); if (!c || !P.set.sfx) return;
+  const len = Math.floor(c.sampleRate * dur), b = c.createBuffer(1, len, c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2);
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  f.type = 'lowpass'; f.frequency.value = hz; g.gain.value = vol;
+  s.buffer = b; s.connect(f).connect(g).connect(c.destination); s.start(c.currentTime + at);
+}
+const sfx = {
+  tap: () => tone(700, 0, .08, 'sine', .1),
+  ding: () => { tone(784, 0, .18, 'triangle', .14); tone(1175, .09, .3, 'triangle', .12); },
+  boop: () => tone(330, 0, .22, 'triangle', .13, 200),
+  pop: () => tone(520, 0, .12, 'sine', .14, 880),
+  snap: () => { tone(1500, 0, .05, 'square', .07); tone(900, .04, .08, 'triangle', .1); },
+  flip: () => { noise(.08, .1, 3000); tone(880, 0, .06, 'sine', .06); },
+  whoosh: () => noise(.35, .12, 1400),
+  pour: () => { noise(1.2, .07, 900); noise(1.2, .05, 2400, .1); },
+  gulp: () => { for (let i = 0; i < 3; i++) tone(240, i * .35, .14, 'sine', .14, 150); },
+  boing: () => tone(300, 0, .3, 'sine', .12, 600),
+  click: () => tone(1200, 0, .05, 'square', .06),
+  soft: () => tone(520, 0, .5, 'sine', .08, 380),
+  creak: () => tone(180, 0, .5, 'sawtooth', .035, 260),
+  grow: () => { tone(392, 0, .25, 'triangle', .1); tone(523, .18, .25, 'triangle', .1); tone(659, .36, .4, 'triangle', .1); },
+  shrink: () => { tone(659, 0, .2, 'triangle', .1); tone(523, .15, .2, 'triangle', .1); tone(392, .3, .3, 'triangle', .1); },
+  chime: () => { tone(1046, 0, .4, 'sine', .08); tone(1318, .12, .5, 'sine', .07); },
+  clap: loud => { for (let i = 0; i < 3; i++) noise(.09, loud ? .5 : .05, loud ? 3200 : 1600, i * .5); },
+};
+
+/* ---------- Konfeti ---------- */
+const fx = $('fx'), fctx = fx.getContext('2d');
+let bits = [], fxOn = false;
+function sizeFx() { const d = Math.min(devicePixelRatio || 1, 2); fx.width = innerWidth * d; fx.height = innerHeight * d; fctx.setTransform(d, 0, 0, d, 0, 0); }
+sizeFx();
+function burst(x, y, n = 36) {
+  if (RM) return;
+  const cols = ['#ff6b57', '#ffc93c', '#2f7cf6', '#33b84a', '#ff6fae', '#8e44d8'];
+  for (let i = 0; i < n; i++) bits.push({ x, y, vx:(Math.random() - .5) * 7, vy:-Math.random() * 7 - 2, r:Math.random() * 6 + 4, c:cols[i % cols.length], a:Math.random() * 6, va:(Math.random() - .5) * .35, life:1, sh:i % 3 });
+  if (!fxOn) { fxOn = true; requestAnimationFrame(fxTick); }
+}
+function burstAt(el, n) { if (!el) return; const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, n); }
+function fxTick() {
+  fctx.clearRect(0, 0, innerWidth, innerHeight);
+  bits = bits.filter(p => p.life > 0 && p.y < innerHeight + 40);
+  for (const p of bits) {
+    p.vy += .32; p.x += p.vx; p.y += p.vy; p.vx *= .985; p.a += p.va; p.life -= .011;
+    fctx.save(); fctx.globalAlpha = Math.min(1, p.life * 2); fctx.fillStyle = p.c; fctx.translate(p.x, p.y); fctx.rotate(p.a);
+    if (p.sh === 0) { fctx.beginPath(); fctx.arc(0, 0, p.r * .6, 0, 7); fctx.fill(); }
+    else if (p.sh === 1) fctx.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2);
+    else { fctx.beginPath(); for (let k = 0; k < 5; k++) { const a = k * 1.2566 - 1.5708, b = a + .6283; fctx.lineTo(Math.cos(a) * p.r * .8, Math.sin(a) * p.r * .8); fctx.lineTo(Math.cos(b) * p.r * .35, Math.sin(b) * p.r * .35); } fctx.fill(); }
+    fctx.restore();
+  }
+  if (bits.length) requestAnimationFrame(fxTick); else { fxOn = false; fctx.clearRect(0, 0, innerWidth, innerHeight); }
+}
+
+/* ---------- Sahne parçaları ---------- */
+const VB = '0 0 300 420';
+/* Süs bayrakları: odanın üst kısmı uzun ekranda boş kalmasın. */
+const BUNTING = (() => {
+  const C = ['#ff6b57', '#ffc93c', '#33b84a', '#3d97ec', '#ff6fae', '#8e5bd8'];
+  let x = `<path d="M-20 4Q150 52 320 4" fill="none" stroke="#c9a57a" stroke-width="2.4"/>`;
+  for (let i = 0; i < 11; i++) { const t = (i + .5) / 11, px = -20 + 340 * t, py = 4 + 48 * 4 * t * (1 - t) * .5 + 1; x += `<path d="M${f1(px - 11)} ${f1(py)}L${f1(px + 11)} ${f1(py)}L${f1(px)} ${f1(py + 22)}Z" fill="${C[i % C.length]}" ${K(2)}/>`; }
+  return x;
+})();
+/* Oda (duvar + zemin), alta yaslı; duvar yukarı ve yanlara taşar ki uzun ekranda da boşluk kalmasın. */
+const room = (wall = '#fff1dc', floor = '#efcf9f', fy = 330, flags = true) => `<rect x="-120" y="-400" width="540" height="${fy + 400}" fill="${wall}"/>
+<rect x="-120" y="${fy}" width="540" height="300" fill="${floor}"/>${ln(`M-120 ${fy}H420`, 3, '#d9b17a')}${flags ? BUNTING : ''}`;
+const scene = (inner, cls = '') => `<svg class="gsvg enter ${cls}" viewBox="${VB}" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${inner}</svg>`;
+/* İç içe ayı: x, y sol üst köşe, w genişlik (yükseklik 1,25 w). */
+const bearAt = (x, y, w, id = 'bear') => bearSVG().replace('<svg class="bearsvg"', `<svg class="bearsvg tap" id="${id}" x="${x}" y="${y}" width="${w}" height="${f1(w * 1.25)}"`);
+const at = (x, y, art, s = 1, extra = '') => `<g transform="translate(${x} ${y}) scale(${s})" ${extra}>${art}</g>`;
+/* Dokunulabilir öğe: dış grup yer, iç .mv uçuş, .jig sallanma; .hl ipucu parıltısı; geniş saydam dokunma alanı. */
+const item = (id, x, y, art, r = 34, s = 1, cls = '') => `<g class="it tap ${cls}" id="${id}" data-x="${x}" data-y="${y}" transform="translate(${x} ${y})"><circle class="hl" r="${f1(r * 1.35)}" fill="url(#aGlow)"/><g class="mv"><g class="jig"><g transform="scale(${s})">${art}</g></g></g><circle r="${r}" fill="transparent"/></g>`;
+/* Öğeyi sahnede (x, y) noktasına uçurur; k: varılan yerdeki ölçek çarpanı. */
+function flyTo(el, x, y, k = 1) { if (!el) return; el.querySelector('.mv').style.transform = `translate(${f1(x - +el.dataset.x)}px,${f1(y - +el.dataset.y)}px) scale(${k})`; }
+const RUG = `<ellipse cx="150" cy="384" rx="128" ry="22" fill="#ffd0b8" ${K(2.4)}/><ellipse cx="150" cy="384" rx="104" ry="15" fill="none" stroke="#ffb393" stroke-width="3" stroke-dasharray="7 7"/>`;
+const WINDOW = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-46" y="-40" width="92" height="80" rx="6" fill="url(#aSky)" ${K(3)}/><g class="wsky">${at(20, -12, ART.sun(), .42)}${at(-18, 18, ART.cloud(), .4)}</g>${ln('M0 -40V40M-46 0H46', 4, '#fff')}<rect x="-46" y="-40" width="92" height="80" rx="6" fill="none" ${K(3)}/>
+<g class="curtL" style="transform-origin:-46px 0px"><path d="M-48 -44H2V44Q-14 40 -24 44Q-36 40 -48 44Z" fill="#ff9e8a" ${K(2.6)}/>${ln('M-36 -40V40M-20 -40V40', 2, '#f07e68')}</g>
+<g class="curtR" style="transform-origin:46px 0px"><path d="M-2 -44H48V44Q36 40 24 44Q14 40 -2 44Z" fill="#ff9e8a" ${K(2.6)}/>${ln('M20 -40V40M36 -40V40', 2, '#f07e68')}</g>
+<rect x="-54" y="-50" width="108" height="8" rx="4" fill="url(#aWood)" ${K(2.4)}/></g>`;
+const TABLE_FRONT = (y = 300) => `<path d="M10 ${y}H290V${y + 16}H10Z" fill="url(#aWood)" ${K()}/><rect x="22" y="${y + 16}" width="14" height="${380 - y}" fill="url(#aWood)" ${K(2.4)}/><rect x="264" y="${y + 16}" width="14" height="${380 - y}" fill="url(#aWood)" ${K(2.4)}/>${ln(`M18 ${y + 5}H282`, 2, '#f0c08a')}`;
+
+/* Dokunmatikte anında tepki için pointerdown; klavyeden (Enter/Boşluk) gelen tıklama da aynı işi görür. */
+function onTap(el, fn) {
+  if (!el) return;
+  el.addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); fn(e); });
+  el.addEventListener('click', e => { if (e.detail === 0) fn(e); });
+}
+
+/* ---------- Durum ---------- */
+const S = { screen:'start', sess:null, round:null, busy:false, timers:[], idleT:0, reprompt:null, resume:null, lastAct:null };
+let STEP = 0;
+function clearTimers() { S.timers.forEach(clearTimeout); S.timers = []; clearTimeout(S.idleT); }
+function newStep() { STEP++; clearTimers(); S.busy = false; S.reprompt = null; S.resume = null; return STEP; }
+function later(fn, ms) { const id = setTimeout(fn, FAST ? 1 : ms); S.timers.push(id); return id; }
+function idle(fn, ms) { clearTimeout(S.idleT); S.idleT = setTimeout(fn, ms); }
+/* Kısa bir animasyonu baştan oynatır. SVG'de transform özniteliği olan grubun CSS animasyonu konumunu ezer;
+   bu yüzden öğelerde içteki .jig grubu (özniteliksiz) oynatılır. */
+function nudge(el, cls) {
+  if (!el) return;
+  if (el instanceof SVGElement && el.hasAttribute('transform')) el = el.querySelector('.jig') || el;
+  el.classList.remove(cls); el.getBoundingClientRect(); el.classList.add(cls);
+}
+const hintOn = (...els) => { document.querySelectorAll('#stage .hint').forEach(x => x.classList.remove('hint')); els.flat().forEach(e => e && e.classList.add('hint')); };
+
+function show(id) {
+  S.screen = id;
+  document.body.dataset.screen = id;
+  document.querySelectorAll('.screen').forEach(el => { el.hidden = el.id !== 'scr-' + id; });
+  $('homeBtn').hidden = !['play', 'book', 'reward'].includes(id);
+  $('bookBtn').hidden = id !== 'hub';
+  $('prog').hidden = id !== 'play';
+  $('progSpacer').hidden = id === 'play';
+}
+addEventListener('resize', () => { sizeFx(); });
+
+/* ---------- Ana sayfa ---------- */
+const boxesIcon = () => `<svg class="mini" viewBox="-74 -50 140 90" aria-hidden="true">${at(-22, 0, ART.boxBack() + `<g transform="translate(0 -14) scale(1.2)">${ART.ball()}</g>` + ART.boxFront(), .95)}${at(36, 18, ART.boxBack() + `<g transform="translate(0 -10) scale(.6)">${ART.ball()}</g>` + ART.boxFront(), .5)}</svg>`;
+const CARD_ART = {
+  puzzle:() => Z.pairSVG('big', 'small'),
+  which:() => `<svg class="mini" viewBox="-4 -4 256 142" aria-hidden="true">${Z.card('hot')}<g transform="translate(128 0)">${Z.card('cold')}</g></svg>`,
+  switch:() => `<svg class="mini" viewBox="-4 -4 256 142" aria-hidden="true">${Z.card('on')}<g transform="translate(128 0)">${Z.card('off')}</g></svg>`,
+  sort:boxesIcon,
+  memory:() => `<svg class="mini" viewBox="-4 -4 256 142" aria-hidden="true">${Z.cardBack()}<g transform="translate(128 0)">${Z.card('day')}</g></svg>`,
+  move:() => bearSVG(),
+};
+function renderHub() {
+  $('cards').innerHTML = ACTS.map(a => `<button class="card" data-a="${a.id}" style="--c:${a.c}" aria-label="${a.en}"><span class="ic">${CARD_ART[a.id]()}</span><span class="nm">${a.en}</span></button>`).join('');
+  const mb = $('cards').querySelector('[data-a="move"] .bearsvg'); setBear(mb, { pose:'up', face:'happy' });
+  $('cards').querySelectorAll('.card').forEach(el => el.addEventListener('click', () => {
+    if (S.busy || S.screen !== 'hub') return;
+    S.busy = true; sfx.tap(); nudge(el, 'bounce');
+    const id = el.dataset.a, st = STEP;
+    if (id === 'move') replay(mb);
+    say([SAY.act(ACT[id])], BREATH_SHORT).then(done => {
+      if (st !== STEP) return;
+      if (done) later(() => startAct(id), 200); else S.busy = false;
+    });
+  }));
+}
+function goHub() {
+  newStep(); hush();
+  if (overLimit()) return goRest();
+  show('hub');
+}
+
+/* ---------- Oturum ---------- */
+function startAct(id) {
+  const act = ACT[id];
+  S.lastAct = id;
+  const s = S.sess = { act, i:0, n:act.rounds, used:[] };
+  if (id === 'puzzle') { s.pairs = leastSeen(PAIRS, act.rounds); s.flip = s.pairs.map((_, i) => i > 0 && Math.random() < .4); }
+  if (id === 'which') s.pairs = leastSeen(PAIRS, act.rounds);
+  if (id === 'switch') s.sw = shuffle(leastSeen(SWITCH, act.rounds));
+  if (id === 'sort') {   // her oturumda üç büyük, üç küçük; altı farklı oyuncak
+    const toys = shuffle(TOYS).slice(0, act.rounds);
+    const big = shuffle([true, true, true, false, false, false]);
+    s.sort = toys.map((t, i) => ({ t, big:big[i] }));
+  }
+  if (id === 'memory') { s.sizes = [2, 2, 3]; s.pool = leastSeen(PAIRS, 7); }
+  if (id === 'move') s.moves = leastSeen(MOVES, act.rounds);
+  show('play');
+  renderProg();
+  nextStep();
+}
+function renderProg() {
+  const s = S.sess;
+  const star = (cx, cy, R, r) => { const p = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, d = i % 2 ? r : R; p.push(f1(cx + Math.cos(a) * d) + ',' + f1(cy + Math.sin(a) * d)); } return p.join(' '); };
+  $('prog').innerHTML = Array.from({ length:s.n }, (_, i) => `<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="${star(12, 13, 11, 5)}" fill="${i < s.i ? '#ffc93c' : 'rgba(255,255,255,.7)'}" stroke="${i < s.i ? '#e0a516' : 'rgba(34,48,94,.25)'}" stroke-width="1.5" stroke-linejoin="round"/></svg>`).join('');
+  $('prog').setAttribute('aria-label', `Tur ${Math.min(s.i + 1, s.n)} / ${s.n}`);
+}
+function nextStep() {
+  const s = S.sess;
+  if (s.i >= s.n) return finish();
+  ({ puzzle:showPuzzle, which:showWhich, switch:showSwitch, sort:showSort, memory:showMemory, move:showMove })[s.act.id]();
+}
+/* Tur bitti: yıldız, kısa ara, sonraki tur. */
+function roundDone(st, ms = 500) { if (st !== STEP) return; S.sess.i++; renderProg(); later(nextStep, ms); }
+/* Sahne sessizken tekrar sorma: 9 sn'de bir; 2. tekrardan sonra ipucu. */
+function armIdle(r, hint, ms = 9000) {
+  const arm = () => idle(() => { if (r.done) return; r.idles = (r.idles || 0) + 1; if (r.idles >= 2 && hint) hint(); if (S.reprompt) S.reprompt(); arm(); }, ms);
+  S.resume = () => { if (S.reprompt) S.reprompt(); arm(); };
+  return arm;
+}
+const praise = () => rnd(PRAISE);
+function setStage(html) { const stage = $('stage'); stage.innerHTML = html; return stage.querySelector('.gsvg'); }
+const use = it => { if (!S.sess.used.includes(it)) S.sess.used.push(it); };
+
+/* ================= Puzzle (iki parçalı yapboz) =================
+   Üstte tepside bir parça (çoğunlukla sol: "Big!"), yanında boş yuva. Altta 2–3 parça belirir, her biri adlandırılır,
+   sonra "Find small!" Doğru parça uçup yerine oturur: "Big and small!" Parçaların girinti-çıkıntı biçimleri farklıdır,
+   yalnız doğru parça yuvaya uyar. Bazı turlarda tersi: sağ parça verilir, sol parça aranır. */
+const PW = 120, PY = 76, PX = 30;
+function showPuzzle() {
+  const st = newStep(), s = S.sess, p = s.pairs[s.i], flip = s.flip[s.i];
+  const giveSide = flip ? 'B' : 'A', wantSide = flip ? 'A' : 'B';
+  const give = flip ? p.b : p.a, want = flip ? p.a : p.b;
+  const n = s.i < 2 ? 2 : 3;
+  const shapes = shuffle(Z.SHAPES);
+  const others = shuffle(PAIRS.filter(q => q !== p)).slice(0, n - 1).map(q => flip ? q.a : q.b);
+  const cands = shuffle([want, ...others]).map(w => ({ w, shape:w === want ? shapes[0] : shapes[1 + others.indexOf(w)] }));
+  const r = S.round = { kind:'puzzle', p, miss:0, done:false, idles:0 };
+  use(p); seen(p);
+  const giveX = flip ? PX + PW : PX, slotX = flip ? PX : PX + PW;
+  const k = n === 2 ? .78 : .62, xs = n === 2 ? [86, 214] : [52, 150, 248], cy = 306;
+  const dx = wantSide === 'A' ? 14 : 0;   // A parçasının sağında çıkıntı var: ortalamak için sola kaydır
+  const slotPath = wantSide === 'A' ? Z.pieceA(PW, PW, shapes[0]) : Z.pieceB(PW, PW, shapes[0]);
+  const tray = `<rect x="14" y="${PY - 18}" width="272" height="${PW + 36}" rx="20" fill="url(#aWood)" ${K(3)}/><rect x="24" y="${PY - 8}" width="252" height="${PW + 16}" rx="14" fill="#b97a3f" opacity=".45"/>`
+    + `<path d="${slotPath}" transform="translate(${slotX} ${PY})" fill="#fff" fill-opacity=".55" stroke="#7a4f27" stroke-width="2.6" stroke-dasharray="7 6"/>`;
+  const cand = (c, i) => `<g class="it tap hide" id="c${i}" data-x="${xs[i]}" data-y="${cy}" transform="translate(${xs[i]} ${cy})"><circle class="hl" r="${f1(PW * k * .72)}" fill="url(#aGlow)"/><g class="mv"><g class="jig"><g transform="scale(${k}) translate(${-60 - dx} -60)">${Z.piece(c.w.w, wantSide, c.shape)}</g></g></g><rect x="${f1(-PW * k / 2 - 6)}" y="${f1(-PW * k / 2 - 6)}" width="${f1(PW * k + 12)}" height="${f1(PW * k + 12)}" fill="transparent"/></g>`;
+  const svg = setStage(scene(room() + `<ellipse cx="150" cy="${cy + 60}" rx="140" ry="18" fill="#e9c894"/>` + tray
+    + `<g id="given" class="tap"><g class="jig"><g transform="translate(${giveX} ${PY})">${Z.piece(give.w, giveSide, shapes[0])}</g></g></g>`
+    + cands.map(cand).join('')));
+  const G = $('given'), els = cands.map((_, i) => $('c' + i));
+  const right = els[cands.findIndex(c => c.w === want)];
+  S.busy = true;
+  S.reprompt = () => say([give.name, want.find]);
+  const arm = armIdle(r, () => hintOn(right));
+  (async () => {
+    nudge(G, 'bump');
+    if (!await say([give.name, give.sent], 300) || st !== STEP) return;
+    for (let i = 0; i < els.length; i++) {
+      els[i].classList.remove('hide'); nudge(els[i], 'pop'); sfx.pop();
+      if (!await say([cands[i].w.name], 150) || st !== STEP) return;
+    }
+    if (!await say([want.find], 300) || st !== STEP) return;
+    S.busy = false; arm();
+  })();
+  onTap(G, () => { if (S.busy || r.done) return; sfx.tap(); nudge(G, 'bump'); say([give.name, want.find], 100); arm(); });
+  els.forEach((el, i) => onTap(el, async () => {
+    if (S.busy || r.done || st !== STEP) return;
+    clearTimeout(S.idleT);
+    const c = cands[i];
+    if (c.w === want) {
+      r.done = true; S.busy = true; hintOn();
+      record(p, r.miss === 0);
+      sfx.whoosh(); flyTo(el, slotX + PW / 2 + dx, PY + PW / 2, 1 / k);
+      await wait(650); if (st !== STEP) return;
+      sfx.snap(); nudge(G, 'bump'); burstAt(G, 30);
+      els.forEach(e => { if (e !== el) e.classList.add('gone'); });
+      await Promise.all([say([p.both, praise()], 150), wait(2200)]);
+      return roundDone(st, 600);
+    }
+    r.miss++; sfx.boop(); nudge(el, 'shake');
+    if (r.miss >= 2) hintOn(right);
+    say([c.w.name, want.find], 150); arm();
+  }));
+}
+
+/* ================= Show me (iki karttan doğrusu) =================
+   Bir çiftin iki kartı: önce ikisi de adlandırılır (kart parlar), sonra biri istenir: "Show me cold!" */
+const CW = 136, CH = 168;
+function showWhich() {
+  const st = newStep(), s = S.sess, p = s.pairs[s.i];
+  const left = Math.random() < .5 ? p.a : p.b, rightW = left === p.a ? p.b : p.a;
+  const want = Math.random() < .5 ? p.a : p.b;
+  const r = S.round = { kind:'which', p, want, miss:0, done:false, idles:0 };
+  use(p); seen(p);
+  const xs = [10, 154], y = 150;
+  const cardG = (w, i) => `<g class="it tap" id="k${i}" data-x="${xs[i] + CW / 2}" data-y="${y + CH / 2}" transform="translate(${xs[i] + CW / 2} ${y + CH / 2})"><circle class="hl" r="112" fill="url(#aGlow)"/><g class="mv"><g class="jig"><g transform="translate(${-CW / 2} ${-CH / 2})">${Z.card(w.w, CW, CH)}</g></g></g></g>`;
+  setStage(scene(room() + `<ellipse cx="150" cy="${y + CH + 18}" rx="146" ry="16" fill="#e9c894"/>` + cardG(left, 0) + cardG(rightW, 1)));
+  const A = $('k0'), B = $('k1'), good = want === left ? A : B;
+  S.busy = true;
+  S.reprompt = () => say([want.show]);
+  const arm = armIdle(r, () => hintOn(good));
+  (async () => {
+    hintOn(A); nudge(A, 'bump');
+    if (!await say([left.name], 300) || st !== STEP) return;
+    hintOn(B); nudge(B, 'bump');
+    if (!await say([rightW.name], 250) || st !== STEP) return;
+    hintOn();
+    if (!await say([want.show], 400) || st !== STEP) return;
+    S.busy = false; arm();
+  })();
+  [[A, left], [B, rightW]].forEach(([el, w]) => onTap(el, async () => {
+    if (S.busy || r.done || st !== STEP) return;
+    clearTimeout(S.idleT);
+    if (w === want) {
+      r.done = true; S.busy = true; hintOn(el);
+      record(p, r.miss === 0); sfx.ding(); nudge(el, 'bump'); burstAt(el, 26);
+      await Promise.all([say([praise(), want.sent], 150), wait(2200)]);
+      return roundDone(st);
+    }
+    r.miss++; sfx.boop(); nudge(el, 'shake');
+    if (r.miss >= 2) hintOn(good);
+    say([w.name, want.show], 150); arm();
+  }));
+}
+
+/* ================= Switch it! (dokun, durum değişsin) =================
+   Başlangıçta ikinci durumdadır (off, closed, down …). Her dokunuşta değişir ve söylenir: "On! The light is on."
+   İki dokunuştan sonra istenir: "Turn it off!" */
+const SW_SCENE = {
+  lamp: () => ({
+    html:room('#fff1dc', '#e9c894') + WINDOW(64, 110, .8) + `<rect class="dim" x="-120" y="-400" width="540" height="900" fill="#1c2550"/>` + bearAt(-4, 214, 118)
+      + `<g id="it" class="tap" transform="translate(196 290)"><circle class="hl" r="96" fill="url(#aGlow)"/><g id="lp" transform="scale(2)">${ART.lamp()}</g><circle r="86" fill="transparent"/></g>`,
+    cls:'lampoff awake',
+    apply:(on, svg) => { $('lp').classList.toggle('lampon', on); svg.classList.toggle('lampoff', !on); setBear($('bear'), { face:on ? 'happy' : 'o' }); sfx.click(); },
+  }),
+  door: () => ({
+    html:room('#ffe9c9', '#e7c08f') + `<g id="it" class="tap" transform="translate(150 236) scale(1.7)"><circle class="hl" r="96" fill="url(#aGlow)"/>${
+      ART.door().replace('<rect x="-38" y="-86" width="76" height="140" rx="4" fill="#2b2f4a"/>', `<rect x="-38" y="-86" width="76" height="140" rx="4" fill="url(#zWarm)"/>${bearAt(-30, -26, 60, 'bear')}`)
+    }<rect x="-44" y="-96" width="88" height="152" fill="transparent"/></g>`,
+    apply:(on, svg) => { $('it').classList.toggle('dopen', on); sfx.creak(); if (on) { setBear($('bear'), { pose:'wave', face:'happy' }); later(() => replay($('bear')), 500); } },
+  }),
+  balloon: () => ({
+    html:`<rect x="-120" y="-400" width="540" height="900" fill="url(#zDay)"/>${at(60, 70, ART.cloud(), .7)}${at(236, 120, ART.cloud(), .5)}${at(250, 40, ART.sun(), .45)}`
+      + `<g id="it" class="tap"><circle class="hl" cx="150" cy="200" r="120" fill="url(#aGlow)"/><g id="bl" class="lift"><g transform="translate(150 286) scale(1.35)">${ART.balloon()}</g></g><rect x="70" y="0" width="160" height="350" fill="transparent"/></g>`
+      + `<path d="M-120 330Q150 312 420 330V520H-120Z" fill="#8fd16a" ${K(2.6)}/>` + [30, 90, 200, 262].map(x => ln(`M${x} 334l-3 -9M${x + 5} 334l3 -10`, 2.4, '#4fae3e')).join(''),
+    apply:on => { $('bl').style.transform = on ? 'translateY(-190px)' : ''; (on ? sfx.grow : sfx.shrink)(); },
+  }),
+  cat: () => ({
+    html:room('#fff6ea', '#efcf9f') + RUG + `<g id="it" class="tap"><circle class="hl" cx="150" cy="300" r="130" fill="url(#aGlow)"/>`
+      + `<g transform="translate(196 318) scale(1.5)">${ART.boxBack()}<g id="catIn" class="fade" style="opacity:0"><g transform="translate(0 -6)">${Z.catHead()}</g></g>${ART.boxFront()}<g id="catPaws" class="fade" style="opacity:0"><g transform="translate(0 -15)">${Z.catPaws()}</g></g></g>`
+      + `<g id="catOut" class="fade"><g transform="translate(78 318) scale(1.5)">${Z.cat()}</g></g><rect x="10" y="200" width="280" height="190" fill="transparent"/></g>`,
+    apply:on => { ['catIn', 'catPaws'].forEach(i => { $(i).style.opacity = on ? 1 : 0; }); $('catOut').style.opacity = on ? 0 : 1; sfx.boing(); },
+  }),
+  glass: () => {
+    /* Bardak masada; sürahi masadan kalkıp eğilir ve dökerken su yükselir. İçerken bardak ayının eline geçer. */
+    const body = 'M-24 -40H24L19 36Q18 42 12 42H-12Q-18 42 -19 36Z';
+    return {
+      html:room('#eef8ff', '#e9c894') + TABLE_FRONT(304) + bearAt(-14, 160, 140)
+        + `<g id="jugW" transform="translate(254 274)"><g class="jug" style="transform-origin:-20px 20px"><path d="M-20 -26H16Q22 -26 22 -20V24Q22 30 16 30H-14Q-20 30 -20 24Z" fill="#e8f4ff" ${K()}/><path d="M-20 -6H22V24Q22 30 16 30H-14Q-20 30 -20 24Z" fill="#7cc8ff" opacity=".8"/><path d="M-20 -26L-32 -32L-24 -18" fill="#e8f4ff" ${K(2.4)}/>${ln('M22 -16Q36 -14 34 4Q32 18 22 16', 5)}${ln('M22 -16Q36 -14 34 4Q32 18 22 16', 2.4, '#e8f4ff')}</g></g>`
+        + `<g id="it" class="tap" transform="translate(170 240) scale(1.5)"><circle class="hl" r="62" fill="url(#aGlow)"/><g id="gl" class="fade"><clipPath id="gclip"><path d="${body}"/></clipPath>`
+        + `<path d="${body}" fill="#f3fbff" ${K()}/><g clip-path="url(#gclip)"><g transform="translate(0 42)"><g class="gw"><rect x="-26" y="-70" width="52" height="70" fill="url(#zWater)" opacity=".9"/><ellipse cx="0" cy="-68" rx="24" ry="4.5" fill="#c9ecff"/></g></g></g>`
+        + `<path d="M-1 -40Q-2 -6 0 34" class="stream" fill="none" stroke="#7cc8ff" stroke-width="4.4" stroke-linecap="round"/>`
+        + `<path d="${body}" fill="none" ${K()}/><ellipse cx="0" cy="-40" rx="24" ry="5" fill="none" ${K(2.4)}/>${ln('M-16 -30L-12 30', 3.4, 'rgba(255,255,255,.8)')}</g><rect x="-34" y="-50" width="68" height="100" fill="transparent"/></g>`,
+      apply:(on) => {
+        const g = $('it'), gl = $('gl'), jug = $('jugW'), b = $('bear');
+        if (on) {
+          jug.classList.add('pour'); sfx.pour();
+          later(() => { g.classList.add('pour'); g.classList.add('gfull'); }, 500);
+          later(() => g.classList.remove('pour'), 1700); later(() => jug.classList.remove('pour'), 1900);
+          setBear(b, { pose:null, face:'happy', hold:null });
+        } else {
+          gl.style.opacity = 0; setBear(b, { pose:'drink', face:'happy', hold:'glass' }); replay(b); sfx.gulp();
+          later(() => { g.classList.remove('gfull'); setBear(b, { pose:'tummy', face:'happy', hold:null }); replay(b); gl.style.opacity = 1; }, 1600);
+        }
+      },
+    };
+  },
+  bear: () => ({
+    html:room('#fff1dc', '#e9c894') + WINDOW(222, 100, .9) + `<g transform="translate(118 336)">${at(0, 0, ART.bed(), 1.7)}</g>`
+      + `<g id="it" class="tap"><circle class="hl" cx="118" cy="250" r="100" fill="url(#aGlow)"/>${bearAt(30, 136, 176)}<rect x="20" y="130" width="200" height="230" fill="transparent"/></g>`
+      + `<rect class="night" x="-120" y="-400" width="540" height="900" fill="#1c2550"/>`,
+    cls:'dark',
+    init:() => setBear($('bear'), { pose:'sleep', face:'sleep', hold:['pillow', 'blanket'] }),
+    apply:(on, svg) => {
+      const b = $('bear');
+      svg.classList.toggle('dark', !on); svg.classList.toggle('awake', on);
+      if (on) { setBear(b, { pose:'stretch', face:'happy', hold:null }); replay(b); sfx.chime(); later(() => { setBear(b, { pose:'wave', face:'happy' }); replay(b); }, 1200); }
+      else { setBear(b, { pose:'sleep', face:'sleep', hold:['pillow', 'blanket'] }); sfx.soft(); }
+    },
+  }),
+  sky: () => ({
+    html:`<rect x="-120" y="-400" width="540" height="900" fill="url(#zDay)"/><rect class="nsky" x="-120" y="-400" width="540" height="900" fill="url(#zNight)"/>`
+      + `<g class="lit">${[[40, 60, 6], [92, 30, 4], [130, 80, 3.4], [228, 40, 5], [270, 96, 4]].map(([x, y, rr]) => Z.star(x, y, rr)).join('')}</g>`
+      + `<g id="it" class="tap"><circle class="hl" cx="220" cy="110" r="80" fill="url(#aGlow)"/><g class="sunG">${at(220, 110, ART.sun(), 1.05)}</g><g class="moonG">${at(220, 110, Z.moon(), 1.9)}</g><rect x="140" y="20" width="160" height="180" fill="transparent"/></g>`
+      + `<g transform="translate(120 268) scale(2)">${Z.house(false)}<g class="lit">${Z.house(true)}</g></g>`
+      + `<path d="M-120 344Q150 330 420 344V520H-120Z" fill="#8fd16a" ${K(2.6)}/><path class="nsky" d="M-120 344Q150 330 420 344V520H-120Z" fill="#3f7d4a" opacity=".85"/>`,
+    cls:'isnight',
+    apply:(on, svg) => { svg.classList.toggle('isnight', !on); (on ? sfx.chime : sfx.soft)(); },
+  }),
+};
+function showSwitch() {
+  const st = newStep(), s = S.sess, w = s.sw[s.i], p = PAIR[w.pair];
+  const r = S.round = { kind:'switch', w, p, state:false, taps:0, phase:'free', done:false, idles:0 };
+  use(p); seen(w);
+  const sc = SW_SCENE[w.id]();
+  const svg = setStage(scene(sc.html, sc.cls || ''));
+  if (sc.init) sc.init();
+  const it = $('it');
+  const cur = () => r.state ? p.a : p.b;
+  const ask = () => r.state ? w.askB : w.askA;
+  S.reprompt = () => say(r.phase === 'ask' ? [ask()] : [w.intro]);
+  const arm = armIdle(r, () => hintOn(it));
+  S.busy = true;
+  (async () => {
+    if (!await say([w.intro, cur().name], 300) || st !== STEP) return;
+    S.busy = false; arm();   // parıltı yalnız beklerken: lambada "yanıyor" gibi görünmesin
+  })();
+  onTap(it, async () => {
+    if (S.busy || r.done || st !== STEP) return;
+    clearTimeout(S.idleT); S.busy = true; hintOn();
+    r.state = !r.state; r.taps++;
+    sc.apply(r.state, svg, st);
+    if (r.phase === 'ask') {
+      r.done = true; sfx.ding(); burstAt(it, 22);
+      await Promise.all([say([praise(), cur().sent], 400), wait(2400)]);
+      return roundDone(st, 700);
+    }
+    if (!await say([cur().name, cur().sent], 300) || st !== STEP) return;
+    if (r.taps >= 2) { r.phase = 'ask'; if (!await say([ask()], 400) || st !== STEP) return; }
+    S.busy = false; arm();
+  });
+}
+
+/* ================= Big or small? (büyük kutu, küçük kutu) =================
+   Bir oyuncak büyük ya da küçük gelir: "A big ball!" Çocuk büyük ya da küçük kutuya koyar. İlk turda doğru kutu parlar. */
+const BOX = { big:{ x:84, y:322, s:1.55, top:274 }, small:{ x:226, y:350, s:.78, top:326 } };
+function showSort() {
+  const st = newStep(), s = S.sess, { t, big } = s.sort[s.i];
+  const r = S.round = { kind:'sort', t, miss:0, done:false, idles:0 };
+  use(t); seen(t);
+  const box = (k, id) => { const b = BOX[k]; return `<g class="it tap" id="${id}" data-x="${b.x}" data-y="${b.y}" transform="translate(${b.x} ${b.y})"><circle class="hl" r="${f1(70 * b.s)}" fill="url(#aGlow)"/><g class="jig"><g transform="scale(${b.s})">${ART.boxBack()}${ART.boxFront()}</g></g><rect x="${f1(-44 * b.s)}" y="${f1(-40 * b.s)}" width="${f1(88 * b.s)}" height="${f1(80 * b.s)}" fill="transparent"/></g>`; };
+  const size = big ? 2.3 : .95;
+  const svg = setStage(scene(room() + `<ellipse cx="150" cy="380" rx="146" ry="18" fill="#e9c894"/>` + box('big', 'bBig') + box('small', 'bSmall')
+    + `<g id="toy" class="it" data-x="150" data-y="168" transform="translate(150 168)"><g class="mv"><g class="jig"><g transform="scale(${size})">${ART[t.art]()}</g></g></g></g>`));
+  const toy = $('toy'), Bb = $('bBig'), Bs = $('bSmall'), good = big ? Bb : Bs;
+  nudge(toy, 'pop'); sfx.pop();
+  S.busy = true;
+  S.reprompt = () => say([big ? t.big : t.small, SAY.where]);
+  const arm = armIdle(r, () => hintOn(good));
+  (async () => {
+    if (s.i === 0) hintOn(good);
+    if (!await say([big ? t.big : t.small, SAY.where], 300) || st !== STEP) return;
+    S.busy = false; arm();
+  })();
+  onTap(toy, () => { if (S.busy || r.done) return; sfx.tap(); nudge(toy, 'bump'); say([big ? t.big : t.small], 100); arm(); });
+  [[Bb, true], [Bs, false]].forEach(([el, isBig]) => onTap(el, async () => {
+    if (S.busy || r.done || st !== STEP) return;
+    clearTimeout(S.idleT);
+    if (isBig === big) {
+      r.done = true; S.busy = true; hintOn();
+      const b = BOX[big ? 'big' : 'small'];
+      sfx.whoosh(); flyTo(toy, b.x, b.top, big ? .5 : .55);
+      await wait(600); if (st !== STEP) return;
+      toy.classList.add('gone'); sfx.snap(); nudge(el, 'bump'); burstAt(el, 22);
+      await Promise.all([say([big ? SAY.inBig : SAY.inSmall, praise()], 100), wait(2000)]);
+      return roundDone(st);
+    }
+    r.miss++; sfx.boop(); nudge(el, 'shake'); hintOn(good);
+    say([SAY.boxIs(isBig), big ? t.big : t.small, big ? SAY.bigBox : SAY.smallBox], 150); arm();
+  }));
+}
+
+/* ================= Find pairs (zıt çiftini bulma) =================
+   Kartlar kapalı; açılan kartın adı söylenir. İki açık kart zıt çiftse kalır: "Hot and cold!" Değilse kapanır.
+   Turlar: 4, 4, 6 kart. */
+function showMemory() {
+  const st = newStep(), s = S.sess, np = s.sizes[s.i];
+  const pairs = shuffle(s.pool).slice(0, np);
+  pairs.forEach(p => { use(p); seen(p); });
+  const words = shuffle(pairs.flatMap(p => [p.a, p.b]));
+  const r = S.round = { kind:'memory', open:[], got:0, done:false, idles:0 };
+  const cols = np === 2 ? 2 : 3, W = np === 2 ? 124 : 92, H = np === 2 ? 140 : 116, gx = np === 2 ? 22 : 8, gy = 14;
+  const x0 = (300 - cols * W - (cols - 1) * gx) / 2, y0 = 392 - 2 * H - gy;
+  const cardG = (w, i) => { const cx = x0 + (i % cols) * (W + gx) + W / 2, cy = y0 + Math.floor(i / cols) * (H + gy) + H / 2;
+    return `<g class="it tap" id="m${i}" data-x="${f1(cx)}" data-y="${f1(cy)}" transform="translate(${f1(cx)} ${f1(cy)})"><circle class="hl" r="${f1(W * .72)}" fill="url(#aGlow)"/><g class="jig"><g class="fb"><g transform="translate(${-W / 2} ${-H / 2})">${Z.cardBack(W, H)}</g></g><g class="ff"><g transform="translate(${-W / 2} ${-H / 2})">${Z.card(w.w, W, H)}</g></g></g></g>`; };
+  setStage(scene(room() + words.map(cardG).join('')));
+  const els = words.map((_, i) => $('m' + i));
+  S.reprompt = () => say([SAY.tapCard]);
+  const arm = armIdle(r, () => { const k = els.findIndex(e => !e.classList.contains('got') && !e.classList.contains('up')); if (k >= 0) hintOn(els[k]); });
+  S.busy = true;
+  (async () => {
+    if (!await say([SAY.tapCard], 300) || st !== STEP) return;
+    S.busy = false; arm();
+  })();
+  els.forEach((el, i) => onTap(el, async () => {
+    if (S.busy || r.done || st !== STEP || el.classList.contains('up') || el.classList.contains('got')) return;
+    clearTimeout(S.idleT); hintOn();
+    el.classList.add('up'); sfx.flip(); r.open.push(i);
+    const w = words[i];
+    if (r.open.length === 1) { say([w.name], 150); arm(); return; }
+    S.busy = true;
+    const [a, b] = r.open.map(k => words[k]); r.open = [];
+    const ok = WORD[a.w].o === b;
+    await say([w.name], 150); if (st !== STEP) return;
+    const pair = [els[words.indexOf(a)], els[words.indexOf(b)]];
+    if (ok) {
+      pair.forEach(e => { e.classList.add('got'); nudge(e, 'bump'); });
+      sfx.ding(); burstAt(pair[1], 18); r.got++;
+      await say([WORD[a.w].p.both], 200); if (st !== STEP) return;
+      if (r.got === np) { r.done = true; await Promise.all([say([praise()], 200), wait(1400)]); return roundDone(st, 700); }
+    } else {
+      await wait(900); if (st !== STEP) return;
+      pair.forEach(e => e.classList.remove('up')); sfx.boop();
+    }
+    S.busy = false; arm();
+  }));
+}
+
+/* ================= Move with me (ayıyla zıt hareketler) =================
+   Ayı iki zıt hareketi gösterir ("Hands up!", "Hands down!"), sonra sıra çocukta: komutu duyunca hareketi yapar,
+   ayıya dokununca ayı da yapar. İkisi de yapılınca "Up and down!" */
+function showMove() {
+  const st = newStep(), s = S.sess, m = s.moves[s.i];
+  const r = S.round = { kind:'move', m, step:0, done:false, idles:0 };
+  use(m); seen(m);
+  setStage(scene(room() + RUG + `<g id="bw"><circle class="hl" cx="150" cy="240" r="120" fill="url(#aGlow)"/><g id="grow" class="grow">${bearAt(40, 96, 220)}</g></g>`));
+  const b = $('bear'), bw = $('bw'), gr = $('grow');
+  const base = { pose:null, face:'happy', hold:null };
+  setBear(b, base);
+  const doIt = side => {
+    const x = m[side];
+    b.classList.remove('spd-fast', 'spd-slow', 'soft');
+    setBear(b, Object.assign({}, base, x.set));
+    if (x.spd) b.classList.add('spd-' + x.spd);
+    if (m.id === 'clap' && !x.loud) b.classList.add('soft');
+    gr.style.transform = x.grow === true ? 'translate(150px,370px) scale(1.14) translate(-150px,-370px)' : x.grow === false ? 'translate(150px,370px) scale(.82) translate(-150px,-370px)' : '';
+    replay(b);
+    if (m.id === 'clap') sfx.clap(x.loud);
+    else if (m.id === 'run') sfx.whoosh();
+    else if (x.grow !== undefined) (x.grow ? sfx.grow : sfx.shrink)();
+    else sfx.pop();
+  };
+  const sideAt = () => r.step === 0 ? 'a' : 'b';
+  S.reprompt = () => say([m[sideAt()].say]);
+  const arm = armIdle(r, () => hintOn(bw));
+  S.busy = true;
+  (async () => {
+    doIt('a'); if (!await say([m.a.say], 300) || st !== STEP) return;
+    await wait(m.id === 'run' ? 1400 : 900); if (st !== STEP) return;
+    doIt('b'); if (!await say([m.b.say], 200) || st !== STEP) return;
+    await wait(m.id === 'run' ? 1600 : 900); if (st !== STEP) return;
+    setBear(b, base); gr.style.transform = ''; b.classList.remove('spd-fast', 'spd-slow', 'soft');
+    if (!await say([SAY.yourTurn, m.a.say], 300) || st !== STEP) return;
+    hintOn(bw); S.busy = false; arm();
+  })();
+  onTap(bw, async () => {
+    if (S.busy || r.done || st !== STEP) return;
+    clearTimeout(S.idleT); S.busy = true; hintOn();
+    const side = sideAt(); doIt(side);
+    if (r.step === 0) {
+      r.step = 1;
+      await wait(m.id === 'run' ? 1400 : 900); if (st !== STEP) return;
+      if (!await say([m.b.say], 200) || st !== STEP) return;
+      hintOn(bw); S.busy = false; arm(); return;
+    }
+    r.done = true;
+    await wait(700); if (st !== STEP) return;
+    burstAt(b, 24); sfx.ding();
+    await Promise.all([say([m.both, praise()], 150), wait(2200)]);
+    roundDone(st);
+  });
+}
+
+/* ---------- Ödül ve çıkartmalar ---------- */
+function bearMini(set, cls = '') { const d = document.createElement('div'); d.innerHTML = bearSVG(); const svg = d.firstElementChild; setBear(svg, set); if (cls) svg.classList.add(cls); svg.removeAttribute('id'); return svg.outerHTML; }
+function stickerArt(x) {
+  if (x.pair) { const p = PAIR[x.pair]; return Z.pairSVG(p.a.w, p.b.w, 'mini pzs'); }
+  if (x.toy) return icon(TOYS.find(t => t.id === x.toy).art);
+  const m = MOVES.find(v => v.id === x.move);
+  return bearMini(Object.assign({ face:'happy' }, m.a.set));
+}
+const SHELF_OF = { puzzle:'pairs', which:'pairs', switch:'pairs', memory:'pairs', sort:'toys', move:'moves' };
+function chooseSticker(s) {
+  const pool = STICKERS.filter(x => x.shelf === SHELF_OF[s.act.id]);
+  const ids = new Set(s.used.map(u => u.kind === 'switch' ? u.pair : u.id));
+  const mine = pool.filter(x => ids.has(x.pair) || ids.has(x.toy) || ids.has(x.move));
+  const fresh = (mine.length ? mine : pool).filter(x => !P.stk.includes(x.id));
+  if (fresh.length) return rnd(fresh);
+  const more = pool.filter(x => !P.stk.includes(x.id));
+  return more.length ? rnd(more) : rnd(pool);
+}
+function finish() {
+  const st = newStep();
+  const it = chooseSticker(S.sess);
+  if (!P.stk.includes(it.id)) P.stk.push(it.id);
+  P.done++; save();
+  show('reward');
+  const stk = $('sticker');
+  stk.innerHTML = stickerArt(it);
+  stk.style.animation = 'none'; stk.getBoundingClientRect(); stk.style.animation = '';
+  stk.onclick = () => { sfx.tap(); const b = stk.querySelector('.bearsvg'); if (b) replay(b); say([it.say], BREATH_SHORT); };
+  sfx.ding();
+  later(() => burstAt(stk, 24), 300);
+  S.resume = () => say([SAY.hereSticker, it.say]);
+  say([SAY.didIt, SAY.hereSticker, it.say]).then(done => { if (done && st === STEP && overLimit()) later(goRest, 2500); });
+}
+function openBook() {
+  newStep(); show('book');
+  $('shelves').innerHTML = SHELVES.map(sh => {
+    const items = STICKERS.filter(x => x.shelf === sh.id);
+    const got = items.filter(x => P.stk.includes(x.id)).length;
+    return `<div class="shelf"><h3>${sh.en} <span class="small">${got} / ${items.length}</span></h3><div class="slots">${
+      items.map(x => `<button class="slot${P.stk.includes(x.id) ? '' : ' empty'}" data-id="${x.id}" aria-label="${P.stk.includes(x.id) ? x.say : 'boş'}">${stickerArt(x)}</button>`).join('')}</div></div>`;
+  }).join('');
+  $('shelves').querySelectorAll('.slot').forEach(el => el.addEventListener('click', () => {
+    const it = STICKERS.find(x => x.id === el.dataset.id);
+    nudge(el, 'bounce');
+    if (el.classList.contains('empty')) { sfx.boop(); return; }
+    sfx.tap(); const b = el.querySelector('.bearsvg'); if (b) replay(b); say([it.say], BREATH_SHORT);
+  }));
+  say([SAY.myStickers]);
+}
+function goRest() { newStep(); show('rest'); say([SAY.bye]); }
+
+/* ---------- Süre sayacı ---------- */
+let tick = 0;
+setInterval(() => {
+  if (document.hidden || S.screen === 'start' || S.screen === 'rest' || !$('parent').hidden) return;
+  dayRec().ms += 1000;
+  if (++tick % 10 === 0) save();
+  if (S.screen === 'hub' && overLimit()) goRest();
+}, 1000);
+
+/* ---------- Ebeveyn kilidi (2 sn basılı tut) ---------- */
+(() => {
+  const lock = $('lock');
+  let t = 0, tipT = 0;
+  const cancel = () => { clearTimeout(t); lock.classList.remove('holding'); };
+  lock.addEventListener('pointerdown', e => { e.preventDefault(); lock.classList.add('holding'); t = setTimeout(() => { cancel(); openParent(); }, 1800); });
+  ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => lock.addEventListener(ev, () => {
+    if (lock.classList.contains('holding')) { $('lockTip').hidden = false; clearTimeout(tipT); tipT = setTimeout(() => { $('lockTip').hidden = true; }, 1600); }
+    cancel();
+  }));
+  lock.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openParent(); } });
+  lock.addEventListener('contextmenu', e => e.preventDefault());
+})();
+function openParent() {
+  hush(); clearTimeout(S.idleT);
+  $('parent').hidden = false;
+  $('pResetAsk').hidden = true; $('pReset').hidden = false;
+  renderParent();
+  $('pClose').focus();
+}
+function closeParent() {
+  $('parent').hidden = true;
+  save();
+  if (S.screen === 'rest') { if (!overLimit()) goHub(); return; }
+  if (S.screen === 'hub') { if (overLimit()) goRest(); else goHub(); return; }
+  if (S.screen === 'play' && S.resume && !S.busy) S.resume();
+}
+function renderVoices() {
+  const sel = $('pVoice');
+  $('pRec').checked = P.set.rec;
+  $('pRecInfo').textContent = CLIPS.state === 'ready' ? `${Object.keys(CLIPS.map).length} cümlenin kaydı hazır. Kaydı olmayan cümleler cihaz sesiyle okunur.`
+    : CLIPS.state === 'loading' ? 'Kayıtlar yükleniyor…' : 'Kayıtlar yüklenemedi; cihaz sesi kullanılıyor.';
+  if (!TTS.ok) {
+    sel.innerHTML = '<option>Desteklenmiyor</option>'; sel.disabled = true;
+    $('pVoiceWarn').hidden = false;
+    $('pVoiceWarn').textContent = 'Bu tarayıcı sesli okumayı desteklemiyor. Cümleler yalnızca yazıyla gösterilir. Chrome, Safari ya da Edge ile açmayı deneyin.';
+    return;
+  }
+  sel.disabled = false;
+  sel.innerHTML = TTS.list.length ? TTS.list.map(v => `<option value="${v.voiceURI.replace(/"/g, '&quot;')}">${v.name} (${v.lang})</option>`).join('') : '<option value="">Cihazın varsayılan sesi</option>';
+  if (TTS.en) sel.value = TTS.en.voiceURI;
+  const w = [];
+  if (!TTS.list.length && !(P.set.rec && CLIPS.state === 'ready')) w.push('Bu cihazda İngilizce ses bulunamadı. Telefonun ayarlarında "Metin okuma" bölümünden İngilizce ses paketi yükleyin.');
+  $('pVoiceWarn').hidden = !w.length; $('pVoiceWarn').textContent = w.join(' ');
+}
+const WORDS = [
+  { t:'Zıt çiftleri (Puzzle, Show me, Find pairs)', items:PAIRS, lab:p => p.en },
+  { t:'Değiştirme sahneleri (Switch it!)', items:SWITCH, lab:w => PAIR[w.pair].en },
+  { t:'Oyuncaklar (Big or small?)', items:TOYS },
+  { t:'Hareketler (Move with me)', items:MOVES, lab:m => m.a.say.replace(/[!.]$/, '') + ' / ' + m.b.say.replace(/[!.]$/, '') },
+];
+function renderParent() {
+  const s = P.set;
+  renderVoices();
+  $('pRate').value = s.rate; $('pRateVal').textContent = Math.round(s.rate * 100) + '%';
+  $('pLabels').checked = s.labels; $('pSfx').checked = s.sfx;
+  $('pLimit').value = String(s.limit);
+  const r = dayRec();
+  $('pToday').textContent = `Bugün: ${Math.floor(r.ms / 60000)} dk`;
+  $('pLimitNote').hidden = !overLimit();
+  const ln_ = PAIRS.filter(learned).length, sn = PAIRS.filter(it => P.st[kid(it)] && P.st[kid(it)].s > 0).length;
+  $('pSum').innerHTML = `Öğrendiği çift: <b>${ln_}</b> · Tanıştığı: <b>${sn}</b> / ${PAIRS.length} · Tamamlanan etkinlik: <b>${P.done}</b> · Çıkartma: <b>${P.stk.length}</b> / ${STICKERS.length}`;
+  $('pProg').innerHTML = WORDS.map(g => {
+    const l = g.items.filter(learned).length;
+    return `<div class="pcat"><h4>${g.t} <span>${g.items === PAIRS ? `${l} / ${g.items.length} öğrendi` : `${g.items.filter(it => peek(it).s > 0).length} / ${g.items.length} gördü`}</span></h4><div class="chips">${
+      g.items.map(it => { const st = P.st[kid(it)]; const cls = learned(it) ? 'learned' : st && st.s > 0 ? 'seen' : ''; return `<span class="chip ${cls}" title="${st ? `${st.ok} doğru, ${st.m} yardımla` : 'henüz görmedi'}">${g.lab ? g.lab(it) : it.en}</span>`; }).join('')
+    }</div></div>`;
+  }).join('');
+}
+$('pClose').addEventListener('click', closeParent);
+$('parent').addEventListener('keydown', e => { if (e.key === 'Escape') closeParent(); });
+$('pVoice').addEventListener('change', e => { P.set.voice = e.target.value; save(); pickVoices(); });
+$('pRate').addEventListener('input', e => { P.set.rate = +e.target.value; $('pRateVal').textContent = Math.round(P.set.rate * 100) + '%'; save(); });
+$('pTest').addEventListener('click', () => { ac(); say([SAY.hello, SAY.test]); });
+$('pClips').addEventListener('toggle', e => {
+  const box = $('pClipList');
+  if (!e.target.open || box.childElementCount) return;
+  box.innerHTML = window.MINIKZ.allPhrases().map(p => `<button type="button" class="${clipFor(p) ? '' : 'none'}" data-t="${p.t.replace(/"/g, '&quot;')}">${p.t}</button>`).join('');
+});
+$('pClipList').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { ac(); say([b.dataset.t], 0); } });
+$('pRec').addEventListener('change', e => { P.set.rec = e.target.checked; save(); renderVoices(); });
+$('pLabels').addEventListener('change', e => { P.set.labels = e.target.checked; document.body.classList.toggle('nolabels', !P.set.labels && canSpeak()); save(); });
+$('pSfx').addEventListener('change', e => { P.set.sfx = e.target.checked; save(); });
+$('pLimit').addEventListener('change', e => { P.set.limit = +e.target.value; save(); $('pLimitNote').hidden = !overLimit(); });
+$('pMore').addEventListener('click', () => { dayRec().bonus += 10; save(); $('pLimitNote').hidden = !overLimit(); });
+$('pFull').addEventListener('click', () => {
+  const d = document.documentElement, msg = $('pFullMsg');
+  const req = d.requestFullscreen || d.webkitRequestFullscreen;
+  if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); msg.textContent = ''; return; }
+  if (!req) { msg.textContent = 'Bu görünümde tam ekran yok. Tarayıcıda "Ana ekrana ekle" ile açabilirsiniz.'; return; }
+  try { const p = req.call(d); if (p && p.catch) p.catch(() => { msg.textContent = 'Bu görünümde tam ekran açılamadı.'; }); } catch (e) { msg.textContent = 'Bu görünümde tam ekran açılamadı.'; }
+});
+$('pReset').addEventListener('click', () => { $('pReset').hidden = true; $('pResetAsk').hidden = false; });
+$('pResetNo').addEventListener('click', () => { $('pReset').hidden = false; $('pResetAsk').hidden = true; });
+$('pResetYes').addEventListener('click', () => {
+  P = { set:P.set, st:{}, stk:[], day:P.day, done:0 }; save();
+  $('pReset').hidden = false; $('pResetAsk').hidden = true;
+  renderParent();
+  if (['play', 'reward', 'book'].includes(S.screen)) { newStep(); S.screen = 'hub'; }
+});
+
+/* ---------- Genel düğmeler ---------- */
+$('playBtn').addEventListener('click', () => {
+  ac();
+  if (TTS.ok && !TTS.unlocked) {
+    TTS.unlocked = true; pickVoices();
+    try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } catch (e) {}
+  }
+  sfx.ding();
+  goHub();
+  if (S.screen === 'hub') { say([SAY.hello]); replay($('hubBear').querySelector('.bearsvg')); }
+});
+$('homeBtn').addEventListener('click', () => { sfx.tap(); goHub(); });
+$('homeBtn2').addEventListener('click', () => { sfx.tap(); goHub(); });
+$('bookBtn').addEventListener('click', () => { sfx.tap(); openBook(); });
+$('againBtn').addEventListener('click', () => { sfx.tap(); if (overLimit()) return goRest(); startAct(S.lastAct || 'puzzle'); });
+onTap($('spk'), () => { ac(); if (S.reprompt) S.reprompt(); });
+$('hubBear').addEventListener('click', () => { sfx.tap(); replay($('hubBear').querySelector('.bearsvg')); say([SAY.hello], 0); });
+
+addEventListener('contextmenu', e => { if ($('parent').hidden) e.preventDefault(); });
+['gesturestart', 'gesturechange'].forEach(ev => document.addEventListener(ev, e => e.preventDefault()));
+document.addEventListener('pointerdown', () => ac(), { passive:true });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { hush(); clearTimeout(S.idleT); save(); }
+  else { wake(); if (S.screen === 'play' && S.resume && !S.busy && $('parent').hidden) S.resume(); }
+});
+let wl = null;
+function wake() { try { if (navigator.wakeLock && !document.hidden) navigator.wakeLock.request('screen').then(l => { wl = l; }).catch(() => {}); } catch (e) {} }
+$('playBtn').addEventListener('click', wake);
+
+/* Başlangıçta birleşik yapboz; ana sayfada el sallayan, dinlenmede uyuyan ayı. */
+$('startPz').innerHTML = Z.pairSVG('big', 'small', 'pz');
+$('hubBear').innerHTML = bearSVG(); setBear($('hubBear').querySelector('svg'), { pose:'wave' });
+$('restBear').innerHTML = bearSVG(); setBear($('restBear').querySelector('svg'), { pose:'sleep', hold:['pillow', 'blanket'] });
+renderHub();
+document.body.classList.toggle('nolabels', !P.set.labels && canSpeak());
+function start(data) { show('start'); if (data && data.started) goHub(); }
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) { try { hot.snapshot(() => ({ started:S.screen !== 'start' })); } catch (e) {} }
+if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+
+/* Telefona uygulama olarak kurulunca internetsiz çalışsın (yalnızca HTTPS ya da localhost'ta). */
+const ANDROID_APP = /ZitlarApp\//.test(navigator.userAgent);
+if (!ANDROID_APP && location.hash !== '#test' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+/* Android geri tuşu: uygulamadan çıkarmaz; oyunda bir adım geri götürür. */
+window.zitlarGeri = () => {
+  if (!$('parent').hidden) { closeParent(); return 'panel'; }
+  if (['play', 'book', 'reward'].includes(S.screen)) { sfx.tap(); goHub(); return 'ev'; }
+  return 'yok';
+};
+
+if (location.hash === '#test') window.__zit = {
+  S, CLIPS, say, get P() { return P; }, get step() { return STEP; }, setFast(v) { FAST = !!v; },
+  tap(el) { el.dispatchEvent(new PointerEvent('pointerdown', { bubbles:true, cancelable:true })); },
+  startAct, nextStep, goHub, openBook, openParent, closeParent, finish, goRest, overLimit, learned,
+};
+})();
+</script>
