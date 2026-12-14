@@ -235,7 +235,6 @@ body.nolabels .cap{display:none}
 .gsvg .fish{opacity:0} .gsvg .fish.jump{animation:gfish 1.3s ease-out}
 .gsvg .splash{opacity:0} .gsvg .splash.go{animation:gsplash .9s ease-out}
 .gsvg .dreamfx{opacity:0} .gsvg .dreamfx.go{animation:grise 2s ease-out}
-.gsvg .spdr{transition:transform 2.6s ease-in-out} .gsvg .spdr.down{transition:transform .7s cubic-bezier(.6,0,1,.6)}
 .gsvg .rainfx{opacity:0;transition:opacity .4s} .gsvg.raining .rainfx{opacity:1}
 .gsvg .drop{animation:gdrop .8s linear infinite} .gsvg:not(.raining) .drop{animation:none}
 .gsvg .sunfx{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s} .gsvg.sunny .sunfx{opacity:1;transform:none}
@@ -496,6 +495,7 @@ function load() {
   let d = {};
   try { d = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { d = {}; }
   const yeni = id => id === 'macdonald' ? 'farm' : id;   // v2.1.0: MacDonald yerine özgün On the Farm
+  // v2.2.0: Itsy Bitsy Spider kaldırıldı; eski çıkartması aşağıdaki SONG süzgecinde düşer, sayacı toplama girmez.
   const stk = [...new Set((Array.isArray(d.stk) ? d.stk : []).map(yeni))].filter(id => SONG[id]);
   const n = d.n || {}; if (n.macdonald) { n.farm = (n.farm || 0) + n.macdonald; delete n.macdonald; }
   return { set:Object.assign({}, DEF, d.set), n, stk, day:d.day || null, done:+d.done || 0 };
@@ -1088,7 +1088,7 @@ SCENES.twinkle = stage => {
 
 
 /* ---------- Yeni şarkıların çizimleri ve sahneleri ----------
-   On the Farm (özgün), Row Your Boat, Itsy Bitsy Spider, Five Little Ducks, Rain Rain (geleneksel). Her sahne tek SVG
+   On the Farm (özgün), Row Your Boat, Five Little Ducks, Rain Rain (geleneksel). Her sahne tek SVG
    (viewBox 300×420, alta yaslı); hareket eden parçalar iç gruplarda, transform özniteliği olan gruba CSS dönüşümü verilmez. */
 const KS = (w = 2.6) => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round"`;
 const AT = (x, y, k, art, extra = '') => `<g transform="translate(${x} ${y}) scale(${k})" ${extra}>${art}</g>`;
@@ -1126,9 +1126,6 @@ ${lineP('M-20 -6q4 -5 8 0M2 -20q4 -5 8 0M-4 6q4 -5 8 0M14 -2q4 -5 8 0', 2, '#e6d
 <circle cx="22" cy="-22" r="14" fill="#fff" ${KS()}/><path d="M33 -25Q46 -26 48 -20Q42 -14 33 -17Z" fill="#ff9a2e" ${KS(2)}/><ellipse cx="25" cy="-26" rx="2.6" ry="3.2" fill="#2a2f57"/><circle cx="24.4" cy="-27.4" r="1" fill="#fff"/>`,
   duckling: () => `<path d="M-17 -1C-22 -6 -21 -10 -14 -8" fill="#ffc425" ${KS(2.2)}/><ellipse cx="-3" cy="5" rx="17" ry="11" fill="#ffd23c" ${KS(2.4)}/>
 <circle cx="10" cy="-8" r="10" fill="#ffd23c" ${KS(2.4)}/><path d="M18 -9Q27 -9 27 -5Q22 -2 17 -4Z" fill="#ff9a2e" ${KS(2)}/><ellipse cx="12" cy="-10" rx="2.2" ry="2.8" fill="${INK}"/><circle cx="11.4" cy="-11" r=".8" fill="#fff"/><ellipse cx="7" cy="-4" rx="2.6" ry="1.6" fill="#ff8a6b" opacity=".55"/>${lineP('M-9 3Q-3 10 4 4', 2, INK)}`,
-  spider: () => `${[-1, 1].map(sg => [[-14, 18], [-6, 24], [4, 24], [12, 18]].map(([y, l]) => lineP(`M${sg * 12} ${y * .5}Q${sg * (12 + l * .6)} ${y * .5 - 12} ${sg * (12 + l)} ${y * .5 + 10}`, 3.6, INK)).join('')).join('')}
-<circle r="20" fill="#9b6be0" ${KS()}/><circle cx="-7" cy="-6" r="7" fill="#fff" ${KS(2)}/><circle cx="7" cy="-6" r="7" fill="#fff" ${KS(2)}/><circle cx="-6" cy="-5" r="3.4" fill="#2a2f57"/><circle cx="8" cy="-5" r="3.4" fill="#2a2f57"/><circle cx="-5" cy="-6.5" r="1.2" fill="#fff"/><circle cx="9" cy="-6.5" r="1.2" fill="#fff"/>
-${lineP('M-6 8Q0 13 6 8', 2.4, INK)}<ellipse cx="-13" cy="5" rx="3.6" ry="2.2" fill="#ff8ac0" opacity=".7"/><ellipse cx="13" cy="5" rx="3.6" ry="2.2" fill="#ff8ac0" opacity=".7"/><ellipse cx="-8" cy="-14" rx="5" ry="3" fill="#fff" opacity=".35"/>`,
   boat: () => `<path d="M-84 -6Q0 12 84 -6L70 30Q0 50 -70 30Z" fill="#c98a4b" ${KS(3)}/>${lineP('M-78 8Q0 26 78 8M-74 20Q0 38 74 20', 2.4, '#a8703f')}<path d="M-84 -6Q0 12 84 -6" fill="none" stroke="#e8b77c" stroke-width="5"/><path d="M-84 -6Q0 12 84 -6" fill="none" ${KS(3)}/>`,
   cloud: (c = '#fff') => `<path d="M-44 20C-58 20 -58 0 -44 -1C-46 -18 -26 -26 -16 -14C-10 -32 18 -32 22 -12C34 -18 50 -6 44 8C56 10 54 20 42 20Z" fill="${c}" ${KS()}/>`,
   sun: () => `${Array.from({ length:12 }, (_, i) => { const a = i * Math.PI / 6, c = Math.cos(a), n = Math.sin(a), d = `M${(c * 33).toFixed(1)} ${(n * 33).toFixed(1)}L${(c * 44).toFixed(1)} ${(n * 44).toFixed(1)}`; return lineP(d, 8.5, INK) + lineP(d, 4.5, '#ffc52e'); }).join('')}
@@ -1139,7 +1136,6 @@ ${lineP('M-6 8Q0 13 6 8', 2.4, INK)}<ellipse cx="-13" cy="5" rx="3.6" ry="2.2" f
 const SONG_ICO = {
   farm: () => `<svg class="sico" viewBox="-62 -66 126 112">${G.cow()}</svg>`,
   row: () => `<svg class="sico" viewBox="-90 -30 180 92"><path d="M-88 46Q-44 34 0 46T88 46" fill="none" stroke="#5aa8ec" stroke-width="6" stroke-linecap="round"/>${lineP('M-50 -4L-80 30M50 -4L80 30', 6, INK)}${lineP('M-50 -4L-80 30M50 -4L80 30', 3, '#e0a86a')}${G.boat()}</svg>`,
-  spider: () => `<svg class="sico" viewBox="-42 -30 84 64">${G.spider()}</svg>`,
   ducks: () => `<svg class="sico" viewBox="-24 -22 54 40">${G.duckling()}</svg>`,
   rain: () => `<svg class="sico" viewBox="-60 -34 120 90">${[[-24, 30], [-4, 36], [16, 30], [32, 38]].map(([x, y]) => `<path d="M${x} ${y}c3 5 4 8 4 10a4 4 0 0 1-8 0c0-2 1-5 4-10z" fill="#59b3ff" stroke="#2f78c8" stroke-width="1.4"/>`).join('')}${G.cloud('#e4ebf7')}</svg>`,
 };
@@ -1189,27 +1185,6 @@ SCENES.row = stage => {
     else if (e.e === 'merry') { const f = $('fish'); f.classList.remove('jump'); f.getBoundingClientRect(); f.classList.add('jump'); }
     else if (e.e === 'dream') { const d = $('dreamfx'); d.classList.remove('go'); d.getBoundingClientRect(); d.classList.add('go'); }
     else if (e.e === 'splash') { const sp = $('splash'); sp.classList.remove('go'); sp.getBoundingClientRect(); sp.classList.add('go'); row(); }
-  } };
-};
-
-/* Itsy Bitsy Spider: örümcek oluktan tırmanır, yağmur onu aşağı indirir, güneş çıkar, yine tırmanır. */
-SCENES.spider = stage => {
-  const bricks = Array.from({ length:16 }, (_, r) => Array.from({ length:8 }, (_, c) => `<rect x="${c * 46 - (r % 2) * 23 - 40}" y="${-100 + r * 26}" width="44" height="24" rx="3" fill="#f3c9a6"/>`).join('')).join('');
-  const drops = Array.from({ length:14 }, (_, i) => `<path class="drop" style="animation-delay:${(i * .13) % .8}s" d="M${20 + (i * 41) % 260} ${70 + (i * 37) % 200}c3 5 4 8 4 10a4 4 0 0 1-8 0c0-2 1-5 4-10z" fill="#59b3ff" stroke="#2f78c8" stroke-width="1.2"/>`).join('');
-  stage.innerHTML = gscene(bg('#e9b48d') + bricks + grass(372) + `<rect x="176" y="-120" width="30" height="470" fill="#9fb3d1" ${KS(3)}/>${lineP('M184 -120V350', 3, '#c9d6ee')}
-<path d="M176 350Q176 378 206 380H238V352H206Z" fill="#9fb3d1" ${KS(3)}/>${[40, 160, 280].map(y => `<rect x="170" y="${y}" width="42" height="9" rx="3" fill="#7e93b8" ${KS(2)}/>`).join('')}
-<g class="sunfx" id="sunfx"><g transform="translate(70 70) scale(.85)">${G.sun()}</g></g>
-<g class="rainfx">${drops}</g><g class="clouds"><g transform="translate(80 60)">${G.cloud('#dfe6f2')}</g><g transform="translate(210 40) scale(.8)">${G.cloud('#dfe6f2')}</g></g>
-<g transform="translate(191 330)"><g class="spdr tap" id="spdr">${lineP('M0 -400V-18', 1.6, '#fff')}${AT(0, 0, 1.15, G.spider())}</g></g>`);
-  const svg = stage.querySelector('.gsvg'), sp = $('spdr');
-  const yer = (y, down) => { sp.classList.toggle('down', !!down); sp.style.transform = `translateY(${y}px)`; };
-  onTap(sp, () => { nudge(sp.lastElementChild, 'hop'); tool('boing'); });
-  return { ev(e) {
-    if (e.e === 'up') { svg.classList.remove('raining'); yer(-250); }
-    else if (e.e === 'rain') { svg.classList.add('raining'); svg.classList.remove('sunny'); }
-    else if (e.e === 'out') yer(0, true);
-    else if (e.e === 'sun') { svg.classList.remove('raining'); svg.classList.add('sunny'); }
-    else if (e.e === 'line' && e.i === 0) { svg.classList.remove('sunny', 'raining'); yer(0, true); }
   } };
 };
 

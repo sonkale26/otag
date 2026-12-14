@@ -3,7 +3,9 @@
    Sesler tamamen yerelde üretilir: konuşma Kokoro-82M (Minik İngilizce ve Minik Çiftlik ile aynı kadın sesi),
    müzik numpy ile sentezlenir. Kokoro şarkı söylemez; sözler ritimli okunur, melodi bir zil sesidir.
    Hedef kitle 2–3 yaşta İngilizceyi yeni öğrenen çocuk: konuşma hızı .75 (ebeveynin isteğiyle .64'ten çıkarıldı; ritim aynı),
-   kelimeler arasında boşluk, sayma 1,2 sn'de bir sayı, hızlanan tur yok. Hızlandırmadan önce bunu hatırla.
+   satır tek nefeste, yavaş ve akıcı okunur: kelimeler vuruşa oturur, aradaki süre ünlüler uzatılarak doldurulur, kelime
+   arasında yalnız kısa bir nefes kalır (v2.2.0; önce kelimeler ayrı okunup aralarında boşluk kalıyordu, "kopuk" bulundu).
+   Sayma 1,2 sn'de bir sayı, hızlanan tur yok. Hızlandırmadan önce bunu hatırla.
    Bilerek domuz ve türevi içerik yok; yeni şarkı ya da hayvan eklerken de eklenmemeli.
    Şarkılar geleneksel (kamu malı) ya da bu oyun için yazılmış özgün şarkılardır (On the Farm); hazır kayıt yok.
 
@@ -123,20 +125,6 @@ const SONGS = [
       { t:'Splash{splash}!' },
     ],
     tr:'Yere oturun, çocuğun ellerini tutup ileri geri sallanarak kürek çekin. "Gently" derken yavaşlayın, "Merrily" derken gülümseyin, "Dream" derken başınızı yana yaslayın.' },
-
-  /* Geleneksel (1910, kamu malı). */
-  { id:'spider', title:'Itsy Bitsy Spider', say:'Itsy bitsy spider!', scene:'spider', color:'#8e5bd8', icon:'🕷️',
-    mode:'tune', beat:.47, hiz:.75, pause:.5,
-    ev:{ rain:'whoosh', sun:'ding' },
-    lines:[
-      ...[0, 1].flatMap(() => [
-        { t:'The it-sy bit-sy spi-der climbed{up} up the wa-ter spout.', n:'G4 C5 C5 C5 D5 E5 E5 E5 D5 C5 D5 E5 C5', d:'1 1 1 1 1 2 1 1 1 1 1 1 3' },
-        { t:'Down came the rain{rain} and washed the spi-der out{out}.', n:'E5 E5 F5 G5 G5 F5 E5 F5 G5 E5', d:'2 1 1 2 1 1 1 1 1 3' },
-        { t:'Out came the sun{sun} and dried up all the rain.', n:'C5 C5 D5 E5 E5 D5 C5 D5 E5 C5', d:'2 1 1 2 1 1 1 1 1 3' },
-        { t:'And the it-sy bit-sy spi-der climbed{up} up the spout a-gain.', n:'G4 G4 C5 C5 C5 D5 E5 E5 E5 D5 C5 D5 E5 C5', d:'1 1 1 1 1 1 2 1 1 1 1 1 1 3' },
-      ]),
-    ],
-    tr:'İki elin işaret ve başparmaklarını birbirine değdirip örümcek gibi yukarı tırmandırın. "Rain" derken parmaklarla yağmur yağdırın, "Sun" derken kollarla büyük bir güneş yapın.' },
 
   /* Geleneksel (kamu malı); ezgi bu oyun için yazıldı, son kıta mutlu biter. */
   { id:'ducks', title:'Five Little Ducks', say:'Five little ducks!', scene:'ducks', color:'#ffb400', icon:'🦆',
