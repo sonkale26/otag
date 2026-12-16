@@ -1435,7 +1435,26 @@ if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
 /* Telefona uygulama olarak kurulunca internetsiz çalışsın (yalnızca HTTPS ya da localhost'ta; artifact çerçevesinde sessizce atlanır). */
 const ANDROID_APP = /SarkilarApp\//.test(navigator.userAgent);   // Android paketi: dosyalar zaten telefonda, önbellek gerekmez
 if (!ANDROID_APP && location.hash !== '#test' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-  addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  addEventListener('load', () => {
+    /* Yeni sürüm kendiliğinden gelsin, uygulamayı silip yeniden eklemek gerekmesin (silmek ilerlemeyi de siler).
+       Telefon/tablet ana ekrandaki uygulamayı çoğu zaman yeniden açmaz, arka plandan geri getirir: o an yeni sürüm
+       var mı bakılır. Yeni sürüm hazır olunca sayfa, çocuk oynarken değil, henüz dokunulmamışken ya da uygulama
+       bir sonraki öne gelişinde bir kez yenilenir. İlerleme (localStorage) güncellemeden etkilenmez. */
+    const sw = navigator.serviceWorker, vardi = !!sw.controller;   // ilk kurulumda yenileme gerekmez
+    let dokunuldu = false, bekliyor = false, yenilendi = false;
+    const yenile = () => { if (!yenilendi) { yenilendi = true; location.reload(); } };
+    addEventListener('pointerdown', () => { dokunuldu = true; }, true);
+    sw.addEventListener('controllerchange', () => { if (vardi) { if (dokunuldu) bekliyor = true; else yenile(); } });
+    sw.register('sw.js').then(reg => {
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState !== 'visible') return;
+        if (bekliyor) return yenile();
+        dokunuldu = false;
+        reg.update().catch(() => {});
+      });
+    }).catch(() => {});
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});   // tarayıcı yer açarken silmesin
+  });
 }
 
 /* Android geri tuşu: uygulamadan çıkarmaz (küçük çocuk yanlışlıkla kapatmasın); oyunda bir adım geri götürür. */
