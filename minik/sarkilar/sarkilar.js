@@ -5,7 +5,9 @@
    Hedef kitle 2–3 yaşta İngilizceyi yeni öğrenen çocuk: konuşma hızı .75 (ebeveynin isteğiyle .64'ten çıkarıldı; ritim aynı),
    satır tek nefeste, yavaş ve akıcı okunur: kelimeler vuruşa oturur, aradaki süre ünlüler uzatılarak doldurulur, kelime
    arasında yalnız kısa bir nefes kalır (v2.2.0; önce kelimeler ayrı okunup aralarında boşluk kalıyordu, "kopuk" bulundu).
-   Sayma 1,2 sn'de bir sayı, hızlanan tur yok. Hızlandırmadan önce bunu hatırla.
+   v2.3.0: tempo %15 hızlandı (ritimli 68→78, Move 72→83 bpm; ezgililerde vuruş süresi /1.15), çünkü yavaş tempoya
+   yetişmek için sesler aşırı uzatılınca kelimeler bozuluyordu. Konuşma hızını (.75) artırmak bunu düzeltmez, kötüleştirir:
+   cümle kısalır, daha çok uzatılır. Sayma 1,2 sn'de bir sayı, hızlanan tur yok. Hızlandırmadan önce bunu hatırla.
    Bilerek domuz ve türevi içerik yok; yeni şarkı ya da hayvan eklerken de eklenmemeli.
    Şarkılar geleneksel (kamu malı) ya da bu oyun için yazılmış özgün şarkılardır (On the Farm); hazır kayıt yok.
 
@@ -35,7 +37,7 @@ const Cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 const SONGS = [
   { id:'hello', title:'Hello!', say:'Hello, hello!', scene:'hello', color:'#ff9f43', icon:'👋',
-    mode:'chant', bpm:68, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
+    mode:'chant', bpm:78, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
     ev:{ wave:'G5', wave2:'E5', fine:'C6' },
     lines:[
       { t:'Hel-lo{wave}@0, hel-lo{wave}@1, hel-lo{wave}@2!', b:4 },
@@ -48,7 +50,7 @@ const SONGS = [
     tr:'Her "hello" ve "bye-bye"da el sallayın. "Fine" derken elinizi kalbinize koyun. Karşılıklı selamlaşın.' },
 
   { id:'body', title:'Head & Toes', say:'Head, shoulders, knees and toes!', scene:'body', color:'#ff6fae', icon:'🧒',
-    mode:'chant', bpm:68, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
+    mode:'chant', bpm:78, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
     ev:{ head:'C6', shoulders:'A5', knees:'G5', toes:'E5', eyes:'E5', ears:'G5', mouth:'A5', nose:'C6' },
     lines:[
       { t:'Head{head}@0, shoul-ders{shoulders}@1, knees{knees}@2 and toes{toes}@3, knees{knees}@4 and toes{toes}@5.', b:8 },
@@ -60,7 +62,7 @@ const SONGS = [
     tr:'Head: başınıza, shoulders: omuzlarınıza, knees: dizlerinize, toes: ayak parmaklarınıza dokunun. Eyes, ears, mouth, nose: yüzünüzde gösterin. Şarkı baştan sona aynı yavaş tempoda gider, hızlanmaz.' },
 
   { id:'hands', title:'Open, Shut', say:'Open, shut them!', scene:'hands', color:'#2f7cf6', icon:'🖐️',
-    mode:'chant', bpm:68, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
+    mode:'chant', bpm:78, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
     ev:{ open:'C6', shut:'G5', clap:'clap', lap:'thump' },
     lines:[
       { t:'O-pen{open}@0, shut{shut}@1 them, o-pen{open}@2, shut{shut}@3 them, give@4 a_lit-tle, clap{clap}@6.', b:8 },
@@ -71,19 +73,19 @@ const SONGS = [
     tr:'Open: ellerinizi açın, shut: yumruk yapın, clap: alkışlayın, lap: ellerinizi kucağınıza koyun. Şarkı baştan sona aynı yavaş tempoda gider, hızlanmaz.' },
 
   { id:'move', title:'Move!', say:'Move your body!', scene:'move', color:'#33b84a', icon:'💃',
-    mode:'chant', bpm:72, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
+    mode:'chant', bpm:83, hiz:.75, intro:4, countSec:1.2, countHiz:.75,
     ev:{},
     lines:[
       { t:'Clap{clap}@0, clap{clap}@1, clap{clap}@2 your hands@3.', b:8, hits:'4:clap:clap 5:clap:clap 6:clap:clap 7:clap:clap' },
       { t:'Stamp{stamp}@0, stamp{stamp}@1, stamp{stamp}@2 your feet@3.', b:8, hits:'4:stamp:stamp 5:stamp:stamp 6:stamp:stamp 7:stamp:stamp' },
       { t:'Jump{jump}@0, jump{jump}@1, jump{jump}@2 up high@3.', b:8, hits:'4:boing:jump 5:boing:jump 6:boing:jump 7:boing:jump' },
       { t:'Spin{spin}@0, spin{spin}@1, spin{spin}@2 a-round@3.', b:8, hits:'4:whoosh:spin 6:whoosh:spin' },
-      { t:'Sit{sit}@0 down, sit{sit}@2 down, sit{sit}@4 down. Shh!@6', b:8, bpm:60, quiet:true },
+      { t:'Sit{sit}@0 down, sit{sit}@2 down, sit{sit}@4 down. Shh!@6', b:8, bpm:69, quiet:true },
     ],
     tr:'Sözler söylendikten sonraki dört vuruşta hareketi birlikte yapın: alkış, ayak vurma, zıplama, dönme. Sonunda oturun ve sakinleşin.' },
 
   { id:'twinkle', title:'Twinkle', say:'Twinkle, twinkle!', scene:'twinkle', color:'#8e44d8', icon:'⭐',
-    mode:'tune', beat:.64, hiz:.75, pause:.7,
+    mode:'tune', beat:.56, hiz:.75, pause:.7,
     lines:[
       { t:'Twin-kle, twin-kle, lit-tle_star,', n:'C5 C5 G5 G5 A5 A5 G5', d:'1 1 1 1 1 1 2' },
       { t:'How I won-der what you are!', n:'F5 F5 E5 E5 D5 D5 C5', d:'1 1 1 1 1 1 2' },
@@ -98,7 +100,7 @@ const SONGS = [
   /* Özgün çiftlik şarkısı (sözleri ve ezgisi bu oyun için yazıldı; Old MacDonald'ın yerine). Kapı çalınır, ahırdan hayvan çıkar.
      Bilerek domuz yok. */
   { id:'farm', title:'On the Farm', say:'On the farm!', scene:'farm', color:'#ef3b36', icon:'🐄',
-    mode:'tune', beat:.56, hiz:.75, pause:.6,
+    mode:'tune', beat:.49, hiz:.75, pause:.6,
     ev:{ knock:'thump', open:'ding', snd:'C5', bye:'G5' },
     lines:[
       { t:'Here{farm} is the barn, the big red barn,', n:'C5 C5 E5 G5 G5 A5 G5 E5', d:'1 1 1 2 1 1 1 3' },
@@ -113,7 +115,7 @@ const SONGS = [
 
   /* Geleneksel (1852, kamu malı). */
   { id:'row', title:'Row Your Boat', say:'Row, row, row your boat!', scene:'row', color:'#2f9de0', icon:'🚣',
-    mode:'tune', beat:.32, hiz:.75, pause:.5,
+    mode:'tune', beat:.28, hiz:.75, pause:.5,
     ev:{},
     lines:[
       ...[0, 1].flatMap(() => [
@@ -128,7 +130,7 @@ const SONGS = [
 
   /* Geleneksel (kamu malı); ezgi bu oyun için yazıldı, son kıta mutlu biter. */
   { id:'ducks', title:'Five Little Ducks', say:'Five little ducks!', scene:'ducks', color:'#ffb400', icon:'🦆',
-    mode:'tune', beat:.46, hiz:.75, pause:.45,
+    mode:'tune', beat:.40, hiz:.75, pause:.45,
     ev:{ quack:'pop', all:'ding' },
     lines:[
       ...[5, 4, 3, 2, 1].flatMap(c => {
@@ -147,7 +149,7 @@ const SONGS = [
 
   /* Geleneksel (kamu malı); "Little Bear" bu oyunun ayısı. */
   { id:'rain', title:'Rain, Rain', say:'Rain, rain, go away!', scene:'rain', color:'#3d97ec', icon:'🌧️',
-    mode:'tune', beat:.5, hiz:.75, pause:.55,
+    mode:'tune', beat:.43, hiz:.75, pause:.55,
     ev:{ rain:'tick', sun:'ding' },
     lines:[
       ...[0, 1].flatMap(() => [
