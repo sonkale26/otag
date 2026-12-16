@@ -1,7 +1,7 @@
 /* Minik İngilizce çevrimdışı önbelleği.
    Uygulama bir kez internetle açıldığında her şey telefona kaydedilir; sonra internetsiz de çalışır.
    Yeni sürüm yayımlanınca SURUM'u artır: eski önbellek silinir. */
-const SURUM = 'minik-v2.0.2';
+const SURUM = 'minik-v2.0.3';
 const ONEK = 'minik-v';
 const CEKIRDEK = [
   './', 'index.html', 'kelimeler.js', 'manifest.webmanifest', 'ses/ses.json',

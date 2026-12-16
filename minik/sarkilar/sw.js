@@ -1,7 +1,7 @@
 /* Minik Şarkılar çevrimdışı önbelleği.
    Uygulama bir kez internetle açıldığında her şey telefona kaydedilir (şarkı sesleri dahil); sonra internetsiz de çalışır.
    Yeni sürüm yayımlanınca SURUM'u artır: eski önbellek silinir. */
-const SURUM = 'sarkilar-v2.3.1';
+const SURUM = 'sarkilar-v2.3.2';
 const ONEK = 'sarkilar-v';
 const CEKIRDEK = [
   './', 'index.html', 'sarkilar.js', 'manifest.webmanifest', 'ses/ses.json', 'sarki/liste.json',

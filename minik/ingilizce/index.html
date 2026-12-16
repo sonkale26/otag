@@ -75,6 +75,7 @@ main{position:relative;z-index:1;flex:1;min-height:0;display:flex;flex-direction
 .floaters{display:flex;gap:18px;font-family:var(--emoji);font-size:clamp(2rem,9vw,3rem)}
 .small{font-size:.85rem;color:var(--ink-soft);margin:0;max-width:34ch}
 .small svg{width:1em;height:1em;vertical-align:-.15em}
+.surum{font-size:.72rem;color:var(--ink-soft);opacity:.8;margin:2px 0 0}   /* yayın damgası: telefondaki sürüm sitedekiyle aynı mı */
 
 /* Ana sayfa */
 #scr-home{gap:8px}
@@ -239,6 +240,7 @@ input[type=range]{accent-color:var(--grass-2)}
     </button>
     <p class="sub">2–3 yaş için sesli İngilizce kelime oyunu</p>
     <p class="small"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Sesi açın. Ayarlar için sağ üstteki kilide 2 saniye basılı tutun.</p>
+    <p class="surum" id="surumEtiketi" hidden></p>
   </section>
 
   <section class="screen" id="scr-home" hidden>
@@ -1006,6 +1008,10 @@ if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
 
 /* Telefona uygulama olarak kurulunca internetsiz çalışsın (yalnızca HTTPS ya da localhost'ta; artifact çerçevesinde sessizce atlanır). */
 const ANDROID_APP = /MinikApp\//.test(navigator.userAgent);   // Android paketi: dosyalar zaten telefonda, önbellek gerekmez
+/* Yayın damgası: web-yayin/yayinla.py siteye kopyalarken doldurur (sürüm + içeriğin son değiştiği an); açılış
+   ekranında altta yazar, telefonda açık olan sürüm giriş sayfasındakiyle karşılaştırılabilsin. Yerelde ve APK'da boş kalır. */
+const YAYIN = {"surum": "2.0.3", "zaman": "16 Aralık 2026, 10:01"}; /*YAYIN*/
+if (YAYIN) { const el = document.getElementById('surumEtiketi'); el.textContent = 'Sürüm ' + YAYIN.surum + ' · ' + YAYIN.zaman; el.hidden = false; }
 if (!ANDROID_APP && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   addEventListener('load', () => {
     /* Yeni sürüm kendiliğinden gelsin, uygulamayı silip yeniden eklemek gerekmesin (silmek ilerlemeyi de siler).

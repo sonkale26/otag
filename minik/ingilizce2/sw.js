@@ -1,7 +1,7 @@
 /* Minik İngilizce 2 çevrimdışı önbelleği.
    Uygulama bir kez internetle açıldığında her şey telefona kaydedilir; sonra internetsiz de çalışır.
    Yeni sürüm yayımlanınca SURUM'u artır: eski önbellek silinir. */
-const SURUM = 'ingilizce2-v1.2.3';
+const SURUM = 'ingilizce2-v1.2.4';
 const ONEK = 'ingilizce2-v';
 const CEKIRDEK = [
   './', 'index.html', 'cumleler.js', 'ayi.js', 'manifest.webmanifest', 'ses/ses.json',

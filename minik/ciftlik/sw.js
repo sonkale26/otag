@@ -1,7 +1,7 @@
 /* Minik Çiftlik çevrimdışı önbelleği.
    Uygulama bir kez internetle açıldığında her şey telefona kaydedilir; sonra internetsiz de çalışır.
    Yeni sürüm yayımlanınca SURUM'u artır: eski önbellek silinir. */
-const SURUM = 'ciftlik-v2.0.3';
+const SURUM = 'ciftlik-v2.0.4';
 const ONEK = 'ciftlik-v';
 const CEKIRDEK = [
   './', 'index.html', 'ciftlik.js', 'manifest.webmanifest', 'ses/ses.json',

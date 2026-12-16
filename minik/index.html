@@ -29,6 +29,8 @@
   .app img { width:76px; height:76px; border-radius:18px; flex:none; box-shadow:0 2px 6px rgba(34,48,94,.15); }
   .name { font-size:24px; font-weight:800; display:block; }
   .what { color:var(--soft); font-size:15px; display:block; }
+  .surum { color:var(--soft); font-size:13px; display:block; margin-top:4px; opacity:.85; }
+  .guncel { color:var(--soft); font-size:15px; margin:-16px 0 24px; }
   h2 { font-size:26px; font-weight:800; margin:0 0 10px; }
   .box { background:var(--card); border:2px solid var(--line); border-radius:22px; padding:20px 22px; margin:0 0 20px; }
   ol { margin:0; padding-left:1.3em; }
@@ -45,13 +47,14 @@
 <main class="wrap">
   <h1>Minik <span>Oyunlar</span></h1>
   <p class="lead">2–3 yaş için sesli İngilizce oyunlar. Reklam yok, hesap yok. Sesi açmayı unutmayın.</p>
+  <p class="guncel" id="guncel" hidden></p>
 
   <nav class="apps" aria-label="Oyunlar">
-    <a class="app" href="ingilizce/"><img src="ingilizce/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce</span><span class="what">Hayvanlar, renkler, yiyecekler, sayılar, şekiller: ilk kelimeler</span></span></a>
-    <a class="app" href="ingilizce2/"><img src="ingilizce2/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce 2</span><span class="what">Ayıcıkla fiiller, günlük işler, eşyalar ve kısa cümleler</span></span></a>
-    <a class="app" href="ciftlik/"><img src="ciftlik/simge/simge-192.png" alt=""><span><span class="name">Minik Çiftlik</span><span class="what">Hayvanları besle, saklambaç, traktör, bahçe ve sayma</span></span></a>
-    <a class="app" href="sarkilar/"><img src="sarkilar/simge/simge-192.png" alt=""><span><span class="name">Minik Şarkılar</span><span class="what">Hareketli İngilizce çocuk şarkıları</span></span></a>
-    <a class="app" href="zitlar/"><img src="zitlar/simge/simge-192.png" alt=""><span><span class="name">Minik Zıtlar</span><span class="what">Big/small, hot/cold, on/off: yapboz, kartlar ve oyunlarla zıt kavramlar</span></span></a>
+    <a class="app" href="ingilizce/"><img src="ingilizce/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce</span><span class="what">Hayvanlar, renkler, yiyecekler, sayılar, şekiller: ilk kelimeler</span><span class="surum" data-uyg="ingilizce"></span></span></a>
+    <a class="app" href="ingilizce2/"><img src="ingilizce2/simge/simge-192.png" alt=""><span><span class="name">Minik İngilizce 2</span><span class="what">Ayıcıkla fiiller, günlük işler, eşyalar ve kısa cümleler</span><span class="surum" data-uyg="ingilizce2"></span></span></a>
+    <a class="app" href="ciftlik/"><img src="ciftlik/simge/simge-192.png" alt=""><span><span class="name">Minik Çiftlik</span><span class="what">Hayvanları besle, saklambaç, traktör, bahçe ve sayma</span><span class="surum" data-uyg="ciftlik"></span></span></a>
+    <a class="app" href="sarkilar/"><img src="sarkilar/simge/simge-192.png" alt=""><span><span class="name">Minik Şarkılar</span><span class="what">Hareketli İngilizce çocuk şarkıları</span><span class="surum" data-uyg="sarkilar"></span></span></a>
+    <a class="app" href="zitlar/"><img src="zitlar/simge/simge-192.png" alt=""><span><span class="name">Minik Zıtlar</span><span class="what">Big/small, hot/cold, on/off: yapboz, kartlar ve oyunlarla zıt kavramlar</span><span class="surum" data-uyg="zitlar"></span></span></a>
   </nav>
 
   <section class="box">
@@ -76,6 +79,7 @@
   <section class="box">
     <h2>Ebeveyn alanı</h2>
     <p style="margin:0">Her oyunda sağ üstteki kilide <b>2 saniye</b> basılı tutunca ayarlar açılır: günlük süre sınırı, ses ve ilerleme.</p>
+    <p class="note"><b>Güncelleme geldi mi?</b> Oyunun açılış ekranının en altında "Sürüm …" yazar. Yukarıdaki kartta yazanla aynıysa oyun günceldir. Değilse oyunu internet açıkken tamamen kapatıp (son uygulamalardan yukarı kaydırarak) yeniden açın. Oyunu ana ekrandan silmeyin: silmek ilerlemeyi de siler.</p>
   </section>
 
   <footer class="lic">
@@ -86,5 +90,18 @@
     <p>Çizimler, müzikler ve ses efektleri bu oyunlar için hazırlandı.</p>
   </footer>
 </main>
+<script>
+/* Yayın damgaları: web-yayin/yayinla.py doldurur (her oyunun sürümü ve içeriğinin son değiştiği an). */
+const SURUMLER = {"ingilizce": {"surum": "2.0.3", "zaman": "16 Aralık 2026, 10:01", "iso": "2026-12-16T10:01", "ad": "Minik İngilizce"}, "ingilizce2": {"surum": "1.2.4", "zaman": "16 Aralık 2026, 10:01", "iso": "2026-12-16T10:01", "ad": "Minik İngilizce 2"}, "ciftlik": {"surum": "2.0.4", "zaman": "16 Aralık 2026, 10:01", "iso": "2026-12-16T10:01", "ad": "Minik Çiftlik"}, "sarkilar": {"surum": "2.3.2", "zaman": "16 Aralık 2026, 10:01", "iso": "2026-12-16T10:01", "ad": "Minik Şarkılar"}, "zitlar": {"surum": "1.0.2", "zaman": "16 Aralık 2026, 10:03", "iso": "2026-12-16T10:03", "ad": "Minik Zıtlar"}}; /*SURUMLER*/
+if (SURUMLER) {
+  let son = null;
+  document.querySelectorAll('.surum[data-uyg]').forEach(el => {
+    const s = SURUMLER[el.dataset.uyg]; if (!s) return;
+    el.textContent = 'Sürüm ' + s.surum + ' · ' + s.zaman;
+    if (!son || s.iso > son.iso) son = s;
+  });
+  if (son) { const g = document.getElementById('guncel'); g.textContent = 'Son güncelleme: ' + son.zaman + ' (' + son.ad + ')'; g.hidden = false; }
+}
+</script>
 </body>
 </html>

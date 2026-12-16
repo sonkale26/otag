@@ -1,7 +1,7 @@
 /* Minik Zıtlar çevrimdışı önbelleği.
    Uygulama bir kez internetle açıldığında her şey telefona kaydedilir; sonra internetsiz de çalışır.
    Yeni sürüm yayımlanınca SURUM'u artır: eski önbellek silinir. */
-const SURUM = 'zitlar-v1.0.1';
+const SURUM = 'zitlar-v1.0.2';
 const ONEK = 'zitlar-v';
 const CEKIRDEK = [
   './', 'index.html', 'zitlar.js', 'zit-ciz.js', 'ayi.js', 'manifest.webmanifest', 'ses/ses.json',
