@@ -1,0 +1,310 @@
+{
+  "course_title": "Ünite 4: Ekonomi, Teknoloji ve Çevre",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.8516720148325269,
+    "inRmsDb": -20.586389841258118,
+    "gainDb": -0.097,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.148,
+    "gainMaxDb": -0.053,
+    "targetRmsDb": -10
+  },
+  "total_duration": 2871.762,
+  "tts_engine": "Yerel · Pocket Erkek",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel",
+    "book_type": "eski",
+    "app_version": "ESKİ-Yerel-0.14",
+    "generated_at": "2026-12-17T06:25:10.256Z",
+    "max_chars_per_request": 9500,
+    "model": "pocket_male_1",
+    "voice": {
+      "id": "pocket_male_1",
+      "name": "Pocket Erkek"
+    },
+    "language_code": "tr",
+    "settings": {
+      "seeds": [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ],
+      "sample_rate": 24000,
+      "emotion": "sakin"
+    },
+    "attribution": "wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish",
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 3,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": "a. = a\nABD = a be de\nb. = b"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.097,
+      "gain_min_db": -0.148,
+      "gain_max_db": -0.053,
+      "input_peak_dbfs": -0.852,
+      "input_rms_dbfs": -20.586,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": [
+      "c010"
+    ]
+  },
+  "generated_at": "2026-12-17T06:25:10.261Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "GİRİŞ",
+      "start": 0.4,
+      "end": 91.145,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "GİRİŞ",
+          "text": "İnsanlar tek başlarına karşılayamadıkları gereksinimleri için topluluklar halinde yaşarlar. Tarihsel süreç boyunca topluluklar giderek daha çok karmaşıklaşmış ve gelişmiş; bu eksende ekonomik gereksinimler toplumsal yaşamın inşa edilmesinde önemli bir etkiye sahip olmuştur.\n\nİnsanlar yaşamak için ekonomik etkinliklerde bulunurlar. Emeklerini kullanırlar, üretimde bulunurlar, alış veriş yaparlar, neredeyse sonsuz olan gereksinimlerini karşılamak için sınırlı kaynakları kullanmak zorunda kalırlar. Ekonomi bu bağlamda dünyada var olan kaynakların verimli kullanımı ve ortaya çıkan birikimin dağıtımı ile yakından ilişkilidir. Endüstri devrimi ile birlikte ekonomik ve dolayısıyla toplumsal yaşamda köklü dönüşümler yaşanmıştır. Bireysel ve toplumsal yaşam biçimleri değişime uğramış, toplumsal yapı yeniden inşa edilmiştir. Giderek artan bir hızda gelişen ve yenilenen teknoloji üretim anlamında verimliliği artırırken toplumsal değişmeye de kaynaklık etmiştir.\n\nTeknoloji, artan tüketim ve doğal kaynakların giderek daha pervasız bir biçimde yok edilmesi modern toplumları çok ciddi çevresel sorunlarla karşı karşıya bırakmıştır. Yaşanan bu köklü dönüşümler ana konusu toplum olan sosyolojinin ilgi alanına girmektedir. Sanayileşmenin, teknolojik gelişmelerin ve çevre sorunlarının toplumsal kaynakları ve sonuçları sosyologların çalışmalarının odak noktası haline gelmiştir.\n\nBu çerçevede ekonomik etkinliklerin, ekonomik odaklı tüketim toplumunun ve çevrenin teknolojik gelişmeler doğrultusunda gelecek nesiller için giderek daha yaşanmaz bir hale dönüşmesi sürecinin sosyolojik olarak çözümlenmesi yararlı olacaktır.",
+          "level": 1,
+          "start": 0.4,
+          "end": 91.145,
+          "duration": 90.745,
+          "tts_parts": 1,
+          "chars": 1703
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "EKONOMİ VE TOPLUM",
+      "start": 92.745,
+      "end": 364.97,
+      "chunks": [
+        {
+          "id": "c002",
+          "title": "EKONOMİ VE TOPLUM",
+          "text": "Küreselleşmenin sonucu olarak dünyanın herhangi bir yerindeki ekonomik gelişmeler, dünyanın diğer ucundaki bireylerin yaşamlarını da etkileyebilmektedir. Ekonomi insanların yaşamları için önem taşımaktadır çünkü en basit gereksinimlerimizi karşılamak için bile çalışmak bir zorunluluk haline gelmiştir. Temel gereksinimlerin dışında sayısız başka birçok gereksinim daha söz konudur. Bütün bu gereksinimleri karşılamak için toplumlar ekonomi kurumunu geliştirmiştir. Ekonominin sözlük anlamı, insanların yaşayabilmek için üretme, ürettiklerini bölüşme biçimlerinin ve bu faaliyetlerden doğan ilişkilerin bütünü, iktisat olarak ifade edilmektedir. Ekonominin karşılığı olarak Osmanlıcada kullanılan Arapça kökenli iktisat kelimesinin sözlük anlamı ise tam hedefe yönelmek, amaca uygun ve itidal üzere hareket etmek, harcamalarda tasarruflu olmaktır.\n\nİnsanların ihtiyaçlarının giderilmesi diğer insanların çalışmasına ve üretmesine bağlıdır ayrıca doğaya karşı tek başına direnemeyen insanlar güçlerini birleştirerek topluluklar halinde yaşarlar. Toplumun yaşayabilmesi için gerekli temel süreç üretim sürecidir. İnsanların birbirinden çok farklı ve çeşitli isteklerinin bulunması bunun yanı sıra mal ve hizmetlerin her toplumda yeterli miktar ve düzeyde bulunmaması bütün toplumları üç temel zorlukla karşı karşıya bırakır. Toplumlar, üyelerinin gereksinimlerini karşılamak üzere mal ve hizmetleri üreterek, dağıtarak ve tüketerek karşılamaya çalışır. Bu bağlamda ekonomi bir toplumdaki mal ve hizmetlerin üretimini, dağıtımını ve tüketimini kapsayan bir sistemdir. Mallar; yiyecek, giyecek korunma gibi zorunlu ihtiyaçlar ya da araba, yüzme havuzu, yat gibi lüks sayılabilecek unsurları da kapsayan ürünler iken hizmetler dini liderlerin, doktorların, polislerin, telefon operatörlerinin vb. faaliyetlerinden elde edilen değer-kazançları ifade eder. Ekonomi mal ve hizmetlere dayalı olarak üç sektör biçiminde yapılanır;\n\n- Birinci sektör: Hammaddenin doğal çevreden alındığı sektörleri kapsar. Ziraat, hayvancılık, balıkçılık ve madencilik vb. alanların dahil olduğu birinci sektör endüstri öncesi toplumlarda görülmüştür.\n\n- İkinci sektör: Hammaddenin imalat yoluyla mamul edilmiş mallara dönüştüğü sektördür. Petrolün gazoline, metallerin otomobile dönüştürüldüğü süreçleri içerir.\n\n- Üçüncü Sektör: Mallardan çok sekreterlik, memuriyet, gıda hizmeti, pazarlama, hukuk, reklam ve eğitim alanı vb. hizmetleri kapsar.\n\nEkonomi her toplumda var olan temel toplumsal kurumlardan biridir. Ekonominin toplumları ve toplumsal yaşamı nasıl etkilediği konusu sosyolojinin önemli ilgi alanlarındandır. Ekonomi insanların yaşamlarıyla birlikte aynı zamanda kimliklerini de etkileyerek biçimlendirmektedir. Ekonominin toplumsal yaşam açısından önemini vurgulamak üzere birçok sosyolog ekonominin sadece ekonomistlere terk edilemeyecek kadar önemli olduğunu ifade etmişlerdir.\n\nEkonomik ve teknik evrim ile toplumsal değişme arasındaki ilişkinin açıklanabilmesi için sosyolojik açıdan ekonominin ele alınması gerekmektedir. Ekonomik ve toplumsal olgular karşılıklı olarak birbirlerini etkilemektedir. Günümüzde ‘ekonomik’ ve ‘toplumsal’ kavramları en çok yan yana kullanılan kavramlar haline gelmiştir. Sosyologlar ekonominin insanların yaşamlarını nasıl etkilediği üzerinde dururlar çünkü toplumun ekonomik yönünün diğer bütün yönleriyle özel bir ilişkisi vardır. Marx ve takipçileri de ekonomik yapının toplumsal önemini vurgulamış, ekonominin toplumsal önemine dikkat çekmişlerdir. İnsan, sınırsız zevklere sahip bir varlık olarak yaşamak zorundadır ve kazanç, üretim araçlarının kontrolü ve geçim için sürekli kaygı unsurudur. Ekonominin sosyolojik çözümlenmesinde merkezi bir öneme sahip olan ekonomik olgu ise üretim ilişkileridir. Bir toplumda üretimin gerçekleşmesi için insanlar arasında kurulan temel ilişkiler ‘üretim ilişkileri’ olarak adlandırılır. Bu ilişkiler aynı zamanda toplumsal ilişkilerdir ve bu nedenle sosyolojik açıdan önem taşır.\n\nKlasik dönemde Durkheim, toplumsal bağların ekonomik gelişme ile dönüşüme uğradığını fark etmiştir. Birbirine benzeyen insanlardan oluşan bir toplumdan çeşitlilik gösteren topluma geçiş bu dönüşümün sonucudur. Yakın dönemlerde sosyologlar alanın ilk konusu olarak görülebilecek ekonomik davranışa yeniden odaklanmışlardır. 1840’ların başlarında Karl Marx, sınıf ilişkileri ve siyasal etkinliklerin ekonomik temellerini açıklamaya çalışmıştır. Daha sonra Emile Durkheim, modern toplumlarda işbölümünün varlığını ortaya koymuş ve işe ilişkin davranışı çözümlemiştir. Yine 19. yüzyılın sonlarında Max Weber, ekonomik kurumların kaynağı ve ekonomik davranışın unsurları ile ilgilenmiştir. 1920 ve 1980 arasındaki dönemde ise ekonomik davranıştan daha çok ekonomik kurumlar üzerinde çalışılmıştır. 1980’lerden sonra ekonomik davranış konusuna yönelik yeniden yönelim söz konusudur. Siyasi, dinsel ve ailevi etkenler ekonomik davranışı açıklamak için kullanılmıştır.",
+          "level": 1,
+          "start": 92.745,
+          "end": 364.97,
+          "duration": 272.225,
+          "tts_parts": 1,
+          "chars": 5024
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "EKONOMİ SOSYOLOJİSİ",
+      "start": 366.57,
+      "end": 567.73,
+      "chunks": [
+        {
+          "id": "c003",
+          "title": "EKONOMİ SOSYOLOJİSİ",
+          "text": "Ekonomi sosyolojisinin konusu, ekonominin toplumun bir alt sistemi olarak incelenmesidir; ekonomik olaylar toplumsal gerçeklikler olarak değerlendirilir. Toplumsal nitelikteki değişkenler ile ekonomi arasındaki ilişkiler ekonomi sosyolojisinin temel ilgi alanıdır.\n\nEkonomi sosyolojisinin öncüleri arasında, ticaret ve ekonomi olgusunun yansımalarına, farklı rejimlerin etkilediği ekonomik yapılara değinen Montesquieu ile endüstriyalizm kavramını tanıtan ve ekonomiye çalışmalarında merkezi bir yer veren Saint-Simon sayılabilir. Ekonomik sosyolojinin temelleri 19. yüzyılın sonlarında sosyolojinin de kurucuları olan ve ekonomi ile ilgilenen Marx, Weber ve Durkheim tarafından atılmıştır. Ekonomi sosyolojisi kavramı ilk olarak 1879 yılında İngiliz ekonomist Jevons tarafından kullanılmış; 1890-1920 döneminde Weber ve Durkheim’ın çalışmalarında da yer almıştır. Özgün bir ekonomi sosyolojisini geliştirmeyi deneyen ilk sosyolog Weber olmuştur. Weber’den önce öncü olarak görülebilecek diğer isimler ise Tocqueville ve Marx’tır. Tocqueville’ın, Amerikan ekonomik kültürünün analizi ve aristokrat-demokratik toplumlara ilişkin analizi bu alanda önemli gelişmeler niteliğindedir. Toplumda örgütlerin önemi ve işlevi üzerinde durmuş, bireysel çıkar, kamu çıkarı, maddi çıkar gibi kavramları ele almış, aristokrat toplumda ailenin, demokratik toplumda ise bireyin ve çıkarlarının esas unsur olduğunu öne sürmüştür. Ekonomi sosyolojisinin ikinci öncülü Karl Marx’tır. Marx, ekonominin toplumdaki rolü konusuna çok önem vermiş ve ekonominin toplumun genel evrimini belirlediğine ilişkin bir kuram geliştirmiştir. Marx’ın temel çıkış noktası, üretim ve emektir. Emek, bütün toplumlarda, insan türünün varlığının sürmesi için gerekli bir koşuldur. Maddi çıkar evrenseldir ve bireysel olmaktan çok toplumsaldır. İzole bireyler anlayışlarından dolayı ekonomistleri eleştiren Marx, toplumsal bireylerden ve sınıf çıkarlarından söz etmiştir.\n\nEkonomi sosyolojisi, toplumsal yapıları ve olguları ekonomik anlamda özel koşulları ayrıntıları ile inceler; kentlerin coğrafi yerleşimlerini, gelişmelerini ve yapılarını belirleyen ekonomik etkenleri araştırır. Aile, mülkiyet açısından sahip olunan üretim ve tüketim olanakları, nasıl, ne için üretildiği, beslenme, yerleşim ve boş zamanları değerlendirme gibi özellikler irdelenir. Bu bağlamda ailelerin nasıl oluştuğu ve değiştiği incelenir. Ekonomi sosyolojisinin inceleme alanına giren konuları şöyle sıralayabiliriz;\n\n- Toplumsal sınıflar,\n\n- Meslek gruplarının gelişimi,\n\n- Kentler, köyler gibi gruplaşmalar,\n\n- Ekonomik etkinliği yönlendirebilen sendika, işveren örgütleri gibi toplumsal eylemli gruplar.\n\nSosyolojide, temel sosyolojik yaklaşımlara paralel olarak ekonomiye ilişkin üç temel yaklaşım söz konusudur; İşlevselci Yaklaşım, Çatışmacı Yaklaşım, Sembolik Yaklaşım;\n\n- İşlevselci yaklaşım toplumsal istikrarın sürdürülmesine odaklanır ve ekonomik açıdan şu işlevlerin yerine getirilmesini gerekli görür; malların ve hizmetlerin dağıtımı, gücün ve zenginliğin üretimi, kapitalist toplumların sürekli yenilikler yoluyla çevreye uyum sağlaması.\n\n- Çatışma kuramı ise ekonomik düzenin istikrarsızlığını vurgular, kapitalizmin kendi içinde çelişkili olduğunu ve bu nedenle kendi kendini yok edeceğini savunur. Kuramda, serbest piyasanın sınıflar arasında eşitsizliğe, çatışmaya ve işgücünün yabancılaşmasına yol açtığı ileri sürülür.\n\n- Sembolik etkileşimci yaklaşım, ekonomik düzenin işleyişi ve sonuçları üzerinde duran diğer iki yaklaşımdan farklı olarak, bireyler, ekonomi ve gruplar arasındaki etkileşime odaklanır.",
+          "level": 1,
+          "start": 366.57,
+          "end": 567.73,
+          "duration": 201.16,
+          "tts_parts": 1,
+          "chars": 3654
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "EKONOMİNİN TARİHSEL GELİŞİMİ",
+      "start": 569.33,
+      "end": 923.923,
+      "chunks": [
+        {
+          "id": "c004",
+          "title": "EKONOMİNİN TARİHSEL GELİŞİMİ",
+          "text": "Ekonomi kavramını ilk olarak Aristo, ev idaresi (oikos) ve kanun (nomos) arasındaki bağlantıyı açıklamak amacıyla kullanmıştır. Ev ekonomisinin kanunları olarak çevirebileceğimiz bir anlam taşır. İhtiyaç için üretimin esas olduğu bir toplumsal yapıda hane halkı üretim ve tüketimin gerçekleştiği temel birimdir. Bu nedenle ekonomi kavramı da ev ile ilişkilendirilerek tanımlanmıştır. Kapitalist ekonomide ise ihtiyaçlar için üretim esası köklü bir değişime uğramış ve bireysel kazanç temel esas haline gelmiştir.\n\nModern endüstriyel dünyanın ekonomileri yüzyıllar süren toplumsal değişimin sonucunda oluşmuştur. Üç büyük devrim, üretim sürecini yeniden organize etmiş ve toplumsal yaşamı dönüştürmüştür; Tarım Devrimi, Endüstri Devrimi, Bilişim Devrimi ve Postmodern Toplum; Tarım Devrimi: İlk insan toplulukları avcılıktoplayıcılık ile yaşamlarını sürdürmekteydiler ve özgün bir ekonomi oluşmamıştı. Üretim, dağıtım ve tüketim aile yaşamının bir parçasıydı. Yaklaşık 5000 yıl önce tarımın ortaya çıkması ve yayılması ile ekonomik üretim büyük ölçüde arttı. Farklı işleri yapma konusunda uzmanlaşma süreci yaşandı. Herkes üretim yapmak zorunda değildi; araç-gereç yapımı, hayvanları yetiştirme, ev inşası gibi işlerde uzmanlaşanlar ortaya çıktı. Yine bu dönemde şehirlerarası ticaret bağları gelişti. Dört etken ekonominin ayrı bir toplumsal kurum olarak ortaya çıkmasına yol açtı; Tarım teknolojisi, uzmanlaşma, kalıcı yerleşim yerlerinin ortaya çıkması ve ticaret.\n\nResim 4.1\n\nİlk fabrikalar, 18.yüzyılın sonlarında Endüstri Devrimi ile birlikte İngiltere’de görülmeye başlandı.\n\nBir fabrika çiziminde makineler uzun sıralar hâlinde dizilmiş, işçiler tezgâhların yanında görülmektedir.\n\nEndüstri Devrimi: 18.yüzyılın ortalarında önce İngiltere’de ve ardından Kuzey Amerika’da gerçekleşmiştir. Endüstrileşmenin geniş kapsamlı, köklü sonuçları söz konusudur. Bunları kısaca şöyle sıralayabiliriz;\n\nEndüstrileşme,\n\na. iş ve çalışmanın doğasını,\n\nb. demografik değişimlere yol açması nedeniyle nüfusun niteliklerini,\n\nc. insan ilişkilerini ve\n\nd. toplumun değerlerini değiştirmiştir.\n\nEndüstrileşme ekonomiyi de beş biçimde köklü dönüşüme uğratmıştır;\n\na. Yeni enerji biçimleri: Tarih boyunca enerji hayvan ya da insanların kas gücü anlamına gelirken, 1765’te İngiliz mucit James Watt, buhar makinesini geliştirmiştir. İlk makineler kas gücünün yüz kat fazlası enerji üretebiliyordu.\n\nb. Çalışmanın fabrikalarda toplanması: Buhar gücü ile çalışan makineler evlerden fabrikalara taşınmıştır.\n\nc. İmalat ve kitlesel üretim: Hammaddelerin işlenerek ürüne dönüştürülmüş ve seri üretim ortaya çıkmıştır.\n\nd. Uzmanlaşma: Fabrikalarda işçiler sürekli tek bir işi yapma konusunda uzmanlaşmışlardır. Ancak işçiler ortaya çıkan ürüne çok az katkı sağlamak durumunda kalmışlar ve bu süreç bir taraftan üretimi artırırken diğer taraftan ortalama işçinin sahip olması gereken beceri düzeyini düşürmüştür.\n\ne. Ücretli işçilik: Küçük ev imalathanelerinde kendileri için çalışanlar fabrikalarda emeklerini satan ücretli işçilere dönüşmüş ve çoğu zaman kullandıkları makinelerden daha az dikkate alınmışlardır.\n\nRaymond Aron’a göre ise endüstri toplumlarının ekonomik bağlamda tipik özellikleri şunlardır;\n\na. Üretim örgütleri, firmalar aileden bütünüyle ayrılmıştır. Sonuç olarak üretim ve tüketim etkinlikleri de ayrıdır.\n\nb. İşbölümü ve iş düzeni teknolojik zorunluluklara göre yönlendirilir, teknolojik yenilikler iş düzenine ve örgütsel yapıya yansır.\n\nc. Firmalar sermaye birikimi üzerine kuruludur ve temel amaç bu sermayenin büyütülmesidir.\n\nd. Ekonomik hesap amaca ulaştıran temel yöntemdir.\n\ne. Geniş kitlelerden işgücü talebi söz konusudur, işgücünün kentlerde toplanması ile bir işgücü pazarı oluşur.\n\nBilişim Devrimi: 1950’lerde üretimin doğası tekrar değişime uğramıştır. ABD’de post-endüstriyel ekonomi, hizmet sektörü ve yüksek teknolojiye dayalı bir üretim sistemi geliştiriliyordu. Bu doğrultuda otomatik makineler ve yakın zamanda robotlar üretimdeki insan gücünü azaltırken, memurlar ve yönetici sınıfının genişlemesine yol açmıştır. Günümüzde çalışanların çoğu halkla ilişkiler, sağlık, reklamcılık, bankacılık ve pazarlama vb. hizmet sektöründe istihdam edilmektedir. Endüstriyel çalışmadan hizmet sektörüne geçiş sürecinde üç dönüşüm söz konusudur:\n\na. Somut ürünlerden düşüncelere doğru dönüşüm: Bilgisayar yazılımcıları, finans analizcileri, reklamcılar, editörler, mimarlar, danışmanlar vb.\n\nb. Mekanik becerilerden okuryazarlık becerilerine doğru dönüşüm: Endüstri devrimi mekanik beceri gerektirirken enformasyon çağında okuryazarlık becerileri ön plandadır.\n\nc. Fabrikalardan her yere doğru dönüşüm: Endüstri devrimi işçileri fabrikalara çekmişti. Bilgisayar teknolojileri ise çalışanların her yerde var olabilmelerine olanak sağlamış; dizüstü bilgisayarlar, mobil telefonlar vb. ile evi, arabayı, treni, uçağı vd. ofise dönüştürmüştür. Yeni enformasyon teknolojileri ev ile işyeri arasındaki sınırları şeffaflaştırmıştır.\n\nEkonominin tarihsel seyrinde gelinen noktada küreselleşmenin dönüştürücü etkisi söz konusudur. Yeni enformasyon teknolojileri, dünyanın farklı coğrafyalarında yaşayanları birbirine daha da yakınlaştırmış; küresel ekonominin oluşmasına yol açmıştır. Ekonomik etkinliğin ulusal sınırların ötesine yayılmasını ifade eden küresel ekonominin dört önemli sonucu gözlenmektedir; emek gücünün küresel bölüşümü ortaya çıkmıştır. Dünyanın farklı bölgelerinde yaşayanlar farklı bir ekonomik etkinliğin farklı bir sektöründe uzmanlaşmaktadır. İkinci olarak, çok sayıda ürün birçok ülkeden geçerek insanlara ulaşmaktadır. Örneğin sabah içtiğiniz kahve Kolombiya’da yetişmiş, Japonya’da Kore çeliği kullanılarak imal edilmiş ve Venezüella petrolü ile hareket eden Liberya bandıralı bir gemi ile ABD’ye ve diğer ülkelere taşınmış olabilir. Üçüncü olarak, ulusal yönetimler artık sınırları içindeki ekonomik etkinlikler üzerinde kontrol gücüne sahip değildir. Ülkeler kendi para birimlerinin değerini bile belirleyememektedir; bu durum tamamen küresel ekonomik merkezlerdeki gelişmelere bağlıdır. Dördüncü olarak, az sayıdaki büyük firma dünyadaki ekonomik etkinliğin büyük bir bölümünü kontrol etmektedir. 600 büyük şirket dünya ekonomik etkinliğinin yarısını elinde bulundurmaktadır.",
+          "level": 1,
+          "start": 569.33,
+          "end": 923.923,
+          "duration": 354.593,
+          "tts_parts": 1,
+          "chars": 6348
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ÜRETİM VE ÇALIŞMA",
+      "start": 925.523,
+      "end": 1216.864,
+      "chunks": [
+        {
+          "id": "c005",
+          "title": "ÜRETİM VE ÇALIŞMA",
+          "text": "Ekonomik etkinliğin temel unsurunun çalışma ve emek olduğu söylenebilir. Toplumlarda çalışma, emek ve meslek olgularına dayalı olarak işbölümü ortaya çıkar. Çalışma, karşılığı ödensin ya da ödenmesin, zihinsel ve fiziksel çaba harcamayı gerektiren, insan gereksinmelerini karşılayan mal ve hizmetlerin üretimini hedefleyen ödevlerin yerine getirilmesi biçiminde tanımlanabilir. Düzenli bir ücret ya da maaş karşılığında gerçekleştirilen çalışma ise meslek ya da iş olgusunu ifade etmektedir.\n\nÇalışma, meslekler ve işbölümü olguları geleneksel toplumlardan modern toplumlara gelinen süreçte köklü dönüşümler geçirmiştir;\n\n- Geleneksel toplumlarda, insanlar ekonomik olarak kendi kendine yeterli idiler. Yiyecek, giysi ve yaşam için gerekli diğer araç-gereçleri kendileri üretiyorlar, çalışmanın büyük bölümü evlerde yapılıyor ve ailenin bütün üyeleri işi tamamlıyordu. Din adamı, tüccar ve asker gibi uzmanlaşmış rollerin yanında yirmi ya da otuz dolayında ana zanaat ticareti oluşmuştu.\n\n- Modern toplumlarda, sanayi teknolojisi alanındaki ilerlemeler işyeri ile evin birbirinden ayrılmasına yol açmıştır. Artık işyerleri fabrikalar olmuş ve insanlar buralarda, kendilerini gözetim altında tutan yöneticiler eşliğinde uzmanlaştıkları işleri yapmaya başlamışlardır. Modern bir sanayi sisteminde binlerce farklı meslek söz konusudur, ekonomik karşılıklı bağımlılık çok büyük artış göstermiştir. Modern toplumlarda çalışma, insanların uzmanlaştığı çok fazla sayıda mesleklere bölünmüştür. Bunun nedeni modern toplumlardaki son derece karmaşık işbölümüdür.\n\nİlk sosyologlar işbölümüne büyük önem vererek çeşitli yaklaşımlar geliştirmişlerdir. Marx, modern çalışmanın birçok insanın işini sıkıcı ve ilginç olmayan biçimlere indirgeyeceğini, işbölümünün insanları yaptıkları işe yabancılaştıracağını öne sürmüştür. Geleneksel toplumlarda neredeyse bütün gün yoğun çalışan köylüler yine de çalışmalarını kontrol etmekteydiler. Oysa pek çok sanayi işçisi ürünün ortaya çıkarılmasında sadece belirli bir düzeyde katkı yapabilmektedirler ve işleri üzerinde kontrolleri çok sınırlıdır. Farklı mesleklerin söz konusu olduğu ve üretimin bölünmesine dayalı bir işbölümü olan modern toplumlarda işbölümünün dört temel biçiminden söz edilebilir;\n\n- Cinsiyet ve yaşa göre işbölümü.\n\n- Yetenek ve ustalığa göre işbölümü.\n\n- Dini ve mistik esaslara göre işbölümü.\n\n- Çeşitli imtiyazlara göre işbölümü.\n\nEkonominin temel amacı olan üretim süreci de tarih boyunca dönüşüme uğramıştır. Geleneksel toplumlarda tarım dışı çalışma bir zanaatta ustalık gerektiriyordu. Bu beceriler uzun bir çıraklık döneminde öğreniliyor ve zanaatkâr üretim sürecinin bütün aşamalarını baştan sona kadar tamamlamak zorunda kalıyordu. Örneğin bir saban ya da metal işçisi demiri dökmek, biçimlendirmek ve kurumunu yapmak zorundaydı. Modern sanayi üretimi ile birlikte geleneksel zanaatların büyük kısmı ortadan kalkmış, daha geniş üretim süreçlerinin sadece bir parçasını oluşturan beceriler geliştirilmiştir.\n\nÜretim sürecinin temel etkenlerini şöyle sınıflandırabiliriz;\n\n- Toprak: Yer altı kaynakları, su, hava, ışık gibi doğada yer alan madde ve doğal kaynaklar.\n\n- Emek: İnsanın ekonomik gücü, kas ve kafa gücü.\n\n- Sermaye: Maddi malların üretimi için bütün depo edilmiş stoklar ve mevcutlar. Sermayenin büyük bölümü bilgi ve organizasyondan oluşur.\n\nÇağımızın endüstrileşmiş toplumları tüketim toplumu olarak adlandırılmaktadır. Bu toplumlarda tüketim ancak çok miktarlarda yapılabilirse üretim de o oranda artmakta, ekonominin işlevi böylece sürekli olmaktadır. Ürettiğini tüketemeyen toplumlar çökmeye mahkûmdur. Tarih boyunca toplumsal yapılara ve koşullara dayalı olarak farklı üretim rejimleri görülmüştür. Üretim rejimlerini şöyle açıklayabiliriz;\n\n- Zorla çalıştırma: Avcı toplumlar dışında bütün toplumlarda belirli dönemlerde görülen bu rejimde bazı insanlar mülkiyete konu olan, alınıp-satılan ve emeğinden yararlanılan bir obje konumundadır.\n\n- Serflik: Avrupa’da feodalizmle birlikte var olan bu rejimde de zorla çalıştırma söz konusudur. Serfler çalıştıkları toprağa bağlı köylülerdir, kapitalizm ve ticaretin gelişimi ile birlikte ortadan kaybolmuşlardır.\n\n- Lonca rejimi: Ortaçağda çeşitli zanaatları düzenleyen, kurallar ve kalıplar koyan hiyerarşik bir örgütlenmeye dayanan ekonomik kuruluşlardır. Bu kuruluşlar büyük endüstrilerin kuruluşu ile ortadan kalkmıştır.\n\n- Büyük ticari ve sanayi merkezleri, ücret rejimi: Gelişen kent ekonomisi ile çalışmanın kendisi de değişmiş, emeğin alınıp satılması söz konusu olmuştur.\n\n- Kapitalizm: Emeğin alınıp satılmasıyla ortaya çıkmıştır. Teknolojinin gelişmesi ve endüstrileşme ile toprak sahipliği anlamını yitirmiş; toprak sermayeye emek de alınıp satılan bir mala dönüşmüştür. Bu bağlamda işçi sınıfı ortaya çıkmış; ekonomi gelişen pazar ekonomisi ile birlikte toplumsal amaçlardan uzaklaşmış, sadece kârı ön planda tutan büyük bir güç haline gelmiştir.\n\n- Neo-kapitalizm: Klasik kapitalizme karşılık olarak üretimde düzeni sağlama görevini siyasal güce veren bir rejimdir. Devlet politikası ile ekonomik politika iç içe geçmiştir.\n\n- Kolektivizm: Bütün üretim araçlarının devletleştirildiği, özel mülkiyetin sınırlandırıldığı ve devletin mutlak otoritesinin ekonomik sistem olarak kabul edildiği rejimdir.",
+          "level": 1,
+          "start": 925.523,
+          "end": 1216.864,
+          "duration": 291.341,
+          "tts_parts": 1,
+          "chars": 5236
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "EKONOMİK MODELLER",
+      "start": 1218.464,
+      "end": 1445.445,
+      "chunks": [
+        {
+          "id": "c006",
+          "title": "EKONOMİK MODELLER",
+          "text": "İki genel ekonomik model söz konusudur; kapitalizm ve sosyalizm. Hiçbir toplumda bu modellerden biri tek başına görülmez. Adam Smith’in (1723-1790) “bireysel çıkarlara ilişkin çaba bütün toplumun gelişimine yardım eder” ifadesi kapitalizmin temel felsefesini yansıtmaktadır. Kapitalizm, özel mülkiyet ile mal ve hizmetlerin üretimi ve ticaretinde rekabete, yarışmacılığa dayalı ekonomik bir sistemdir. İşlevselciler kapitalizmin gönençli ve istikrarlı bir toplumsal düzen sağlayacağını düşünmektedirler. Çatışmacılar ise kapitalizmin, güçlü zengin sınıfın zayıf aşağı sınıfları sömürmesine yol açtığı için çatışma ürettiğini savunmaktadırlar. Sembolik etkileşimciler de kapitalizmi üreten ve destekleyen boyutlara odaklanırlar. Kapitalizmin üç özgün niteliği şöyle ifade edilebilir;\n\n- Özel mülkiyet,\n\n- Kişisel kârın artırılmasının temel amaç olması,\n\n- Tüketim ve rekabetin egemenliği.\n\nKapitalizmin temelinde yer alan iki varsayım; üretim, kârın temel amaç olması ve serbest pazarın neyin üretileceğini ve fiyatını belirlemesidir. Modern kapitalizmin babası olarak görülen Adam Smith, Ulusların Zenginliği adlı kitabında günümüz Batı dünyasındaki ekonomik sistemin analizinde halâ kullanılan kapitalizmin dört temel özelliğini tanımlamıştır;\n\n1. Özel mülkiyet\n\n2. Mülkiyet üzerinde tercih hakkı\n\n3. Rekabet özgürlüğü\n\n4. Hükümetin-devletin müdahalesinden bağımsızlık\n\nSmith, devletin ekonomik açıdan yapacağı en iyi şeyin ekonomiyi kendi başına bırakmak olacağını söylemiştir. Bu yaklaşım Laissez-faire capitlalism olarak adlandırılır. Laissez-faire Fransızcada ‘bırakınız yapsınlar’ anlamına gelmektedir.\n\nResim 4.2\n\nAdam Smith (1723-1790), İskoçyalı filozof. ‘Ulusların Zenginliği’ adlı önemli kitabın yazarı.\n\nAdam Smith’in yandan çizilmiş portresi görülür.\n\nGelişim sürecinde kapitalizmin farklı uygulanış biçimleri ortaya çıkmıştır. Refah kapitalizmi ve devlet kapitalizmi buna örnek olarak verilebilir. İsveç gibi bazı Kuzey Avrupa ülkelerinde üçüncü yol olarak adlandırılan refah kapitalizmi uygulanmıştır. Burada söz konusu olan pazara dayalı bir ekonomi ancak geniş ölçekli sosyal refah programlarının da birlikte uygulanmasıdır. Devlet kapitalizmi ise özel mülkiyete dayalı firmaların devletle yoğun işbirliği yaptığı bir sistemi ifade eder.\n\nMarx, kapitalizmin sadece belirli bir azınlığın refahını sağladığını buna karşın kitlelerin tiranlık altında yaşamak zorunda kaldığını ve emeklerinin sömürüldüğünü savunmuştur. Bu bağlamda sosyalizm kapitalizme cevap olarak geliştirilmiş bir ekonomik sistemdir. Bu sistemde üretim araçları ve mülkiyet kamuya aittir, devlet kâr amacı olmaksızın ekonomiyi kontrol eder ve merkezi planlama esastır. Sosyalizmin üç özelliği şöyle ifade edilebilir;\n\n- Ortak mülkiyet,\n\n- Ortak çıkar ve hedeflerin gözetilmesi,\n\n- Ekonominin devlet tarafından kontrolü.\n\nSosyalizm kuramcıları kapitalizmden sosyalizme doğru gelişen sürecin sonuçta komünizme ulaşacağını savunmuşlardır. Komünizm toplumun bütün üyelerinin toplumsal olarak eşit olduğunu varsayan sistemdir. Karl Marx, sosyalizmi komünizme giden yolda bir aşama olarak görmüştür.\n\nSosyalizmin ve komünizmin dünyadaki uygulamalarında farklı ülkelerde farkı yönlerde gelişmeler ortaya çıkmış ve çeşitli toplumsal ve siyasal sonuçlar görülmüştür. Çin, Kuzey Kore, Küba ve yakın zamanlarda Afrika ve Güneydoğu Asya ülkelerindeki sosyalist devrimler diktatörlüğe dönüşmüştür. Önceki egemen sınıfın üyeleri idam edilmiş, hapse atılmış, sürülmüş, mülklerine el konulmuş ve yeniden dağıtılmıştır. Marx ve Engels’in, sosyalizm kurulduktan sonra diktatörlüklerin yok olacağına ilişkin öngörüleri gerçekleşmemiştir. Bazı otoriteler sosyalist ekonominin dünya genelinde egemen olacağını ve kapitalist devletlerin saldırılarının olmadığı bir ortamda diktatörlüklerin yok olacağını savunmuşlardır. Ancak eski Yunan düşünürlerinden bu yana bilinmektedir ki siyasi güç bozulmaya yol açmaktadır ve gücü eline geçirenler bundan kolayca vazgeçememektedirler.",
+          "level": 1,
+          "start": 1218.464,
+          "end": 1445.445,
+          "duration": 226.981,
+          "tts_parts": 1,
+          "chars": 4031
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "ÇEVRE, TEKNOLOJİ VE TOPLUM",
+      "start": 1447.045,
+      "end": 1604.44,
+      "chunks": [
+        {
+          "id": "c007",
+          "title": "ÇEVRE, TEKNOLOJİ VE TOPLUM",
+          "text": "Modern bilimin etkisiyle günümüzde çok hızlı teknolojik değişmeler yaşanmaktadır. Sürekli değişen ve gelişen teknoloji insan yaşamının bütün boyutlarını etkilemekte ve kurumları dönüşüme uğratmaktadır. Teknolojik değişmelerin eşlik ettiği endüstrileşme ile birlikte dünyada görülen baş döndürücü dönüşümler insanların yanı sıra bütün canlıların yaşadığı çevreyi de olumsuz etkilemektedir. Nükleer atıkların yarattığı sorunların dışında hava ve su kirliliği, ozon tabakasındaki bozulmalar, küresel ısınma, teknoloji kaynaklı sorunlar gibi teknolojik değişmenin farklı sonuçları bilim ve teknolojiye ilişkin iyimser düşünceleri de olumsuz etkilemektedir.\n\nGünümüzde çağdaş dünyanın karşı karşıya bulunduğu hava kirliliği, su kirliliği, katı atıkların yarattığı sorunlar, toprağın niteliğinin bozulması, çölleştirme, ormansızlaştırma, küresel ısınma, genetik olarak değiştirilmiş besinler vb. birçok küresel tehdit söz konusudur. Toplumların kısa vadeli yararlara odaklanması ve yaşam tarzlarının uzun vadeli sonuçlarının göz ardı edilmesi sonucunda çevre sorunları ortaya çıkmaktadır. Bunun yanı sıra karmaşık teknolojinin gelişimi ile birlikte insanların da çevreye yönelik olumsuz etkileri artmıştır.\n\nİnsan modern endüstri toplumlarında doğanın hâkimi olarak görülür, doğayı etkiler ve onu değişime uğratır. Ancak olumlu değişimlerin yanı sıra doğal çevreye zarar veren olumsuz değişimler de söz konusudur. Zaman içerisinde insanın bozduğu çevre kendi yaşamını da olumsuz etkilemeye başlamıştır. Oysa bütün diğer canlılar gibi insanın varlığı da doğal çevreye bağlıdır. Söz konusu doğal çevre ne kadar doğal halinde tutulursa insan yaşamı da ancak o düzeyde sağlıklı olabilecektir.\n\nModern teknolojilerin biyofiziksel çevredeki etkileri endüstri toplumlarının en önemli sorun alanlarından biridir. Endüstri devriminin sonucu olarak enerji kaynakları aşırı tüketilmekte; bir yandan kaynaklar tükenirken bir yandan da çevre kirliliği ortaya çıkmaktadır. Birçok bitki ve hayvan türünün varlığını tehdit eden çevre kirliliği insan yaşamını da olumsuz etkilemektedir.\n\nSosyolojinin konusunu oluşturan insan-insan ve insan-doğa ilişkileri toplumların yaşam ve düşün biçimlerine göre değiştikçe toplumda doğaya ilişkin hâkim paradigmalar da bu doğrultuda değişim göstermektedir. Günümüz toplumlarını ister postmodern ister risk toplumu isterse bilgi toplumu olarak adlandıralım çevresel sorunların geçmişe oranla artığı ve küresel hale geldiği pek çok bilim insanı tarafından kabul edilen bir gerçektir. Doğanın insan emrinde sınırsız kullanımı, sömürülmesi, çevrenin aşırı tahrip edilmesi vb. olumsuz gelişmeler insan merkezli yaklaşımların terk edilerek doğa merkezli yaklaşımların benimsenmesinin önemini ortaya koymakla birlikte bunun tam olarak gerçekleştiğini söylemek güçtür. Modernleşme, kalkınma ve gelişme doğanın korunması ve sürdürülebilir olmasından daha önemli görülmektedir.",
+          "level": 1,
+          "start": 1447.045,
+          "end": 1604.44,
+          "duration": 157.396,
+          "tts_parts": 1,
+          "chars": 2941
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "TEKNOLOJİ VE ETKİLERİ",
+      "start": 1606.04,
+      "end": 1885.955,
+      "chunks": [
+        {
+          "id": "c008",
+          "title": "TEKNOLOJİ VE ETKİLERİ",
+          "text": "Teknoloji, insanların, belirli gereksinimlerini ve arzularını karşılayacak şeylerin yapılması doğrultusunda tarih boyunca edinilmiş doğal yasalara ilişkin bilgi birikimini; uygulamaya yönelik sorunların çözümü konusunda doğaya ve dünyaya ilişkin anlayışın işe koşulmasını ifade eder. Teknoloji Yunanca sanat, el yapımı tarz anlamına gelen techne ve bir düşüncenin, sözün açıklanması anlamına gelen logos sözcüklerinden oluşmaktadır. Bu bağlamda etimolojik olarak teknoloji (technology) “şey” lerin kazanmış oldukları anlamlara ilişkin sözler ya da söylem anlamına gelmektedir. Teknolojinin üç boyutundan söz edilebilir;\n\n1. Farklı işlevleri yerine getiren teknolojik araç-gereçler, makineler; teknik performansın fiziksel araçları, aparatlar.\n\n2. Teknik beceriler bütünü, süreçler, rutinler, bir şeyleri yapmak için işe koşulan amaca dönük, adım adım ve rasyonel yöntemleri kapsayan bütün etkinlik ve davranışlar.\n\n3. Etkinlik ve aparatlarla bağlantılı örgütsel ağlar.\n\nSosyolojik açıdan ise teknoloji iki boyutta tanımlanabilir;\n\n- Makineler, donanım ve bunların beraberinde getirdiği üretim teknikleri,\n\n- Mekanizasyonun dayattığı toplumsal ilişki biçimi.\n\nResim 4.3\n\nJohannes Stradanus’un Avrupa Rönesansının dokuz büyük icadını anlatan resmi, Amerika’nın keşfi, manyetik rüzgârgülü mıknatısı, barut, matbaa makinası, saat, frengi tedavisi için kullanılan guyak, damıtma, ipekböceği, üzengi\n\nBir tarihî çizimde çeşitli kullanım eşyaları, aletler ve simgeler bir arada gösterilir.\n\nTeknik, hem doğayı hem de insanı etkilemekte ve değişime uğratmaktadır. İnsanın ev yaşantısı ile boş zamanını değerlendirme biçimi etkilenmekte, insan yararlandığı tekniğe göre davranmakta ve değişik düşünmektedir. Bilim ve teknoloji günümüzde en güçlü toplumsal değişme kaynaklarındandır. Sosyal bilimler yazını incelendiğinde teknoloji, toplumsal değişmeye yol açarak insanları geleneğin boyunduruğundan kurtardığı ve dolayısıyla özgürleştirdiği için genelde olumlanırsa da “negatif diyalektik” ile insanları hem özgürleştiren hem de bağımlı kılan özellikleri bir arada taşıması yüzünden eleştirilmektedir. Bunun en güncel örneği medyanın hem iletişimi sağlaması hem de insanın düşünme/ sorgulama yeteneklerini sınırlayarak tekdüzeleştirmesi, farklılıkları törpülemesi hatta giderek “yabancılaştırma” sıdır. Teknoloji önemli bir toplumsal değişme kaynağıdır ancak teknolojik değişme ile toplumsal değişme her zaman uyum içinde ve eşzamanlı olarak gerçekleşmez aynı zamanda toplumsal kurumlar da teknoloji kadar hızlı değişime uğramaz. Bu durum Ogburn’un “kültürel gecikme” olarak tanımladığı süreci ifade etmektedir. Teknolojik değişmelerin kendi içinde tutarlı bir evrim sürecini takip ettiği ve sürekli gelişmişe doğru ilerleme olduğuna ilişkin görüşler de söz konusudur. Bu bağlamda teknolojik determinizm, evrimci ilerleme ya da gelişmeyi kapsayan üretken tekniklerin kendilerine özgü bir mantık ya da yörüngeyle hareket ettiğini ve kurumlarla toplumsal ilişkilerin başlıca belirleyicisi olduğunu savunan bir görüştür.\n\nTeknolojinin etkileri her zaman olumlu değildir. Teknolojinin olumlu ve olumsuz etkilerinin olabileceği teknolojik dualizm kavramı ile ifade edilmektedir. Otomasyonla birlikte verimliliğin artmasına karşın kol gücüne dayalı işgücünün işsizleşmesi buna örnek olarak verilebilir. Bazı gözlemciler daha ileri giderek teknolojinin modern dünya için bir tehlike ifade ettiğini öne sürmektedirler. Sosyoloji tekniğin ortaya çıkardığı olumlu ve olumsuz sonuçları irdelemek durumundadır. Teknik sayesinde kas yorgunluğunun, iş kazalarının ve çalışma saatlerinin azalmasına karşın ortaya çıkan yeni sinirsel yorgunluklar, aşırı işbölümünün yarattığı sorunlar vb. uyumsuzluklar da sosyolojinin ilgi alanına girmektedir.\n\nRönesans’tan bu yana kabul gören ve teknolojiye ilişkin düşünceleri biçimlendiren teknolojik ilerleme anlayışının temel varsayımları şunlar olmuştur;\n\n1. Teknolojik buluş, değişim geçiren üründe her zaman ilerlemeye yol açar.\n\n2. Teknolojik gelişmeler, maddi, toplumsal, kültürel ve manevi yaşamın iyileşmesine katkıda bulunur.\n\n3. Teknolojideki ve dolayısıyla uygarlık alanındaki ilerleme hız, verim, güç vb. nicel ölçülere başvurularak kesin olarak ölçülebilir.\n\n4. Teknolojik değişmenin yönü ve etkisi bütünüyle insan kontrolü altındadır.\n\n5. Teknoloji doğayı fethederek insanların amacına hizmet etmeye zorlanmıştır.\n\n6. Teknoloji uygarlaşmış ve endüstrileşmiş Batı toplumlarında en üst düzeye ulaşmıştır.\n\nBu varsayımların hiç biri yirminci yüzyılın ortalarına kadar ciddi bir eleştiri görmezken modern savaş tarzı teknolojik ilerlemenin bazı kaçınılmaz olumsuz sonuçları olduğunu da göstermiş; örneğin atom çekirdeğinin parçalanabilmesi sonucunda var olan bütün toplumsal ve kültürel birikimlerin yok olması tehlikesini ortaya çıkarmıştır.\n\nResim 4.4\n\nEndüstrileşmenin sonucu olarak ortaya çıkan hava kirliliğinin ekonomik olduğu kadar toplumsal sonuçları da söz konusudur.\n\nSanayi tesisindeki bacalardan yoğun duman yükselir.",
+          "level": 1,
+          "start": 1606.04,
+          "end": 1885.955,
+          "duration": 279.914,
+          "tts_parts": 1,
+          "chars": 5042
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "ÇEVRE SOSYOLOJİSİ",
+      "start": 1887.555,
+      "end": 2112.113,
+      "chunks": [
+        {
+          "id": "c009",
+          "title": "ÇEVRE SOSYOLOJİSİ",
+          "text": "İnsanlık hızlı nüfus artışı ile birlikte yeryüzünü mülk edinmiştir, gelecek on yılda insanların çoğu kırsal kesimden daha iyi yaşam koşuları sunan kentlerde yaşıyor olacaktır. Bütün bu gelişmeler aynı zamanda pahalıya mal olmaktadır. Doğal yaşamdaki ve çevre koşullarındaki olumsuzluklar giderek toplumları daha köklü biçimde etkilemektedir. Hava kirliliği, asit yağmurları, küresel ısınma gibi çevre sorunları doğal yaşamın kendisinden değil insanların belirli eylemlerinden yani toplumsal olgulardan kaynaklandığı için çevre konusu sosyologların ilgi alanına girmektedir.\n\nÇevre, sosyolojik açıdan bireyin içinde bulunduğu toplumsal bağlamı ifade eder. İnsanın eylemleri sonucunda biçimlenen ve yine insan eylemi ile değişikliğe uğrayan doğal çevre, sosyoloji açısından büyük önem taşımasına karşın yeterince ilgi görmemiştir. İnsan-insan ve insan-doğa ilişkilerini inceleyen sosyolojinin önemli ilgi alanlarından birine odaklanan çevre sosyolojisi diğer pek çok sosyal olguya olan ilgiye göre çok daha geç ortaya çıkmıştır. Bunun temel nedenlerinden biri “doğa fobisi” olarak da adlandırılan, Durkheim gibi klasik sosyologların doğa ve fiziksel çevrenin sosyal olgu ve olaylarla ilgilenen sosyolojinin konusu olamayacağı görüşünden kaynaklanmaktadır. Çevre sosyologlarının bakış açısına göre, klasik sosyoloji geleneği sosyal düşünceyi ve sosyolojiyi, indirgemecilikten, önyargılardan, güç ilişkilerinden ve büyüden özgürleştirme çabası içinde olduğundan, toplumsal oluşumların fiziksel dünyadan bağımsız olduğu abartısına kapılmıştır.\n\nYirmi birinci yüzyılda çevresel sorunlar insanlığın uğraşmak zorunda kalacağı en büyük sorun niteliğindedir. Sosyolojinin bu sorunların anlaşılmasında ve aşılmasında önemli bir rol oynayacağı düşünülmektedir. Örneğin çevresel sorunların ve risklerin ülkeleri ve toplumları etkileme düzeyi farklıdır, sosyoloji bu etkilerin dağılma biçiminin anlaşılmasına yardımcı olacaktır. Asya’daki tsunami felaketi Hint okyanusuna kıyısı olan yoksul ülkelerin insanlarını etkilemiştir. Oysa benzer bir durum Büyük Okyanus’ta gerçekleşmiş olsaydı Hawaii’de bulunan erken uyarı sistemi üssünün uyarılarıyla olası tehlike altındaki ülkelerde tedbir alınması mümkün olabilecekti. Sosyolojinin bunun dışında, insan davranışlarının doğal çevre üzerinde yarattığı baskının anlaşılmasına da yarar sağlaması beklenmektedir.\n\n1970’lerde kentleşme sorunlarına ve doğal kaynaklara ilişkin sosyolojik yaklaşımlar oluşturulmuştur. Çevre sosyolojisi de bu dönemde gelişmiştir. Sosyologlar çevresel sorunlardan daha çok bu sorunlara yönelik toplumsal tepkileri çözümlemeye odaklanmıştır. Çevre sosyolojisi, modern endüstri toplumları ile yaşanılan biyolojik-fiziksel çevre arasındaki ilişkilerin çözümlenmesine yönelik çabaları kapsayan bağımsız bir araştırma alanıdır; 1960’ların sonları ve 1970’lerin başlarında yaşanılan çevre sorunlarının ürünü olan kaygılara bir tepki olarak Amerika Birleşik Devletleri’nde ortaya çıkmıştır. Çevre sosyolojisi genel anlamda iki temel amaç etrafında yapılanmıştır;\n\n1. Biyofiziksel dünyanın, toplumsal değişime katkıda bulunan nedensel bir faktör olduğu kadar sosyal yapılardan veya sosyal oluşumlardan etkilenen sonuçsal bir faktör de olduğunun benimsenmesi.\n\n2. Çevre yıkımının veya çevre sorunlarının nedenlerinin toplumsal bağlamda açıklanması.\n\nCatton ve Dunlap (1978), çevre sosyolojisini çevre ve toplum arasındaki karşılıklı etkileşimi ya da toplumsal-çevresel etkileşimleri veya ilişkileri inceleyen bir bilim dalı olarak tanımlamışlardır. Bu tanımda insanoğlunun fiziksel çevreye olan etkisi ile birlikte enerji kaynakları gibi çevresel faktörlerin de insanlara ve topluma etkileri vurgulanmaktadır. Çevre sosyolojisinin temel konuları şöyle sıralanabilir;\n\n- Endüstrileşmenin çevrenin bozulmasındaki etkisi.\n\n- Çevre hareketlerinin yapısal ve toplumsal kökenleri.\n\n- Yeşil-çevreci politika.\n\n- Kentleşme ve küreselleşmenin çevreye etkileri.\n\n- Sürdürülebilir kalkınma.\n\n- Doğal dengenin bozulmamasını ve çevrenin kirletilmemesini hedefleyen düşünce ile ilerlemeci anlayış arasındaki çatışmalara ilişkin kuramsal tartışmalar.",
+          "level": 1,
+          "start": 1887.555,
+          "end": 2112.113,
+          "duration": 224.558,
+          "tts_parts": 1,
+          "chars": 4178
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "ÇEVRE YAKLAŞIMLARI",
+      "start": 2113.713,
+      "end": 2704.658,
+      "chunks": [
+        {
+          "id": "c010",
+          "title": "ÇEVRE YAKLAŞIMLARI",
+          "text": "1970’lerde çevre sorunlarına ilginin artmasına koşut olarak çevre sosyolojisi de ilgi görmüştür. Bu bağlamda özellikle endüstri toplumları ile fiziksel çevre ilişkisinin çevre sorunları üzerindeki etkileri vurgulanmaya başlanmıştır. Çevre kirliliğinin sosyal nedenleri araştırılmaya çalışılırken modernleşme teorisi eleştiriye maruz kalmıştır. Ayrıca toplumun refah ve mutluluğu için doğayı dikkate almayan insanı üstün gören dünya görüşüne karşı çıkışlar ortaya çıkmış ve alternatif olarak Catton ve Dunlap tarafından Yeni Ekolojik Paradigma yaklaşımı oluşturulmuştur.\n\nÇevre sosyolojisi alanındaki temel yaklaşımlar, İnsan İstisnai Paradigma, Yeni Ekoloji Paradigması, Eko-marksist Perspektif, Rasyonalitenin Rasyonelsizliği Teorisi, Risk Toplumu Teorisi, Derin Ekoloji ve Sürdürülebilir Kalkınma olarak sıralanabilir;\n\nİnsan İstisnai Paradigma: Dil, teknoloji, bilim ve kültür gibi insanın istisnai özelliklerinin sosyal ve tarihsel değişimler ile ilişkilendirilmesi, çağdaş sosyolojide modern ve endüstrileşmiş toplumların doğanın tehditlerinden muaf olduğu düşüncesine yol açmıştır. 1970’lere kadar birçok sosyolojik kuramsal perspektif, bu istisnai bakışa veya insan istisnai paradigmaya dayanmıştır. Birçok çevre sosyologu, sosyoloji disiplininin insana ilişkin istisnai mirasını kabul etmekte ve bunun üstesinden gelinmesinin gerekli olduğunu vurgulamaktadır.\n\nYeni Ekoloji Paradigması: Ekoloji, canlılarla içinde yaşadıkları çevre arasındaki ilişkileri inceleyen bir bilim dalıdır. Ekolojik yaklaşımlar bu bağlamda canlı ve çevresi arasındaki etkileşime odaklanır. Catton ve Dunlap’ın, modernleşme teorisine ve Batı toplumunun insanı üstün gören dünya görüşüne alternatif olarak geliştirdikleri paradigma, endüstriyel toplumun çevre sorunlarının bu topluma egemen olan toplumsal paradigma ile yakından ilgili olduğunu öne sürer. İnsan refahı ve mutluluğu için doğanın ve diğer canlıların sınırsızca sömürülmesine karşı çıkar. Yeni Ekolojik Paradigma modern toplumların refahının, karmaşık sosyal yapılar ve gelişmiş teknolojiler ile ekosistemin sağlıklı bir ilişki içinde olmasına bağlamaktadır. Bu paradigma, toplumların ekosisteme bağımlı olduğuna işaret ederek yeni bir bakış açısı sunmaktadır. Sosyologların modern toplumların ekolojik boyutunu yok saymasına yol açan İnsan İstisnai Paradigmadan farklı olarak, Yeni Ekolojik Paradigma toplumların ekolojik temele bağımlı olduğunu ve doğal kaynakların aşırı kullanılmasından ve kirlilik yaratılmasından dolayı ekolojiye çok ciddi zararlar verilmesine dikkat çekmektedir. Sosyologların dünyayı yeni bir şekilde, ekolojik pencereden görmesini sağlamayı amaçlayan Yeni Ekoloji Paradigması çevre sorunlarının oluşmasına yol açan ve bu sorunlara çözüm getirecek şeyin, kültürel değerler olduğunu savunur ve doğa kavramsallaştırmasından doğa merkezliliğe doğru bir değişmenin altını çizer. Yeni Ekolojik Paradigmanın temel özellikleri şunlardır;\n\n- İnsan ayrıcalıklıdır ancak bununla birlikte insan, karşılıklı bağımlılık içinde olan çok sayıdaki canlıdan sadece biridir.\n\n- İnsan ilişkileri ile insanın toplumsal yaşantısı, toplumsal ve kültürel güçlerin yanı sıra biyolojik ve fiziksel çevre tarafından da etkilenir.\n\n- İnsan eylemlerine etkide bulunan biyolojik ve fiziksel çevre önem taşır.\n\n- İnsanı üstün gören dünya görüşü kalkınmanın sürdürülmesinin sınırsızlığını ifade eder. Buna karşılık Yeni Ekolojik Paradigma, insanoğlunun buluş yeteneği ile bilim ve teknolojinin, termodinamiğin yasaları gibi ekolojik ilkeleri aşamayacağını; bundan dolayı insan toplumlarının büyümesinin kesin sınırları olduğunu öne sürer.\n\nEko-Marksist Perspektif: Marx ve Engels işçilerin sağlıklarını tehdit eden hava kirliliği ve diğer kirliliklerin nedenini kapitalizmin toplumun her köşesine nüfuz etmesine bağlamışlardır. Marx’ın görüşlerine dayalı olarak gelişen Eko-Marksist Perspektif genel anlamda, modern kapitalist sanayileşmiş toplumlardaki çevresel yıkıma yol açan eğilimi sorgular. Bu bağlamda kapitalizmin büyümeye yönelik eğiliminin nasıl toplumsal enerjinin ve diğer doğal kaynakların kullanımını arttırdığını ve çok geniş kapsamlı kirlilik yarattığını açıklamaya çalışır. Günümüzde Marx ve Engels’in dünya görüşünün temelinde doğanın teknoloji aracılığıyla boyunduruk altına alındığına, belirli alanlarda ekolojik duyarlılık sergilemiş olsalar da Marx ve Engels’in teorik birikimlerinin teknoloji mükemmeliyetçiliğine dayandığına ve bu nedenle de ekoloji ve Marksizm’in kesinlikle uyuşmaz olduğuna yönelik yaygın eleştiriler söz konusudur. Bazı yeşil çevrelere göre, Marx ve Engels tarafından ortaya atılan tarihsel materyalizm, aslında Bacon’un doğaya hükmetme anlayışının modern dünyaya aktarılmasının bir aracı niteliğindedir. Eko-Marxist perspektif kapsamında birbiriyle benzeşen iki teoriden bahsedebiliriz. Bunlar Koşu Bandı Üretim Teorisi ile İkinci Çelişki Teorisidir;\n\n- Koşu Bandı Üretim Teorisi: Teori, kapitalist ekonomik sistem ve kapitalist toplumlarda devletin sermaye ile birleşerek nasıl ve neden çevresel yıkıma yol açan bir eğilime yol açtığı konusuna odaklanır. Kapitalist pazar ekonomisi düzeni, ekonomik büyüme ve tüketime yöneliktir. Üretim ile tüketimin artması çevreyi güçlü biçimde etkiler. Çünkü üretim ve tüketim için daha fazla doğal kaynak ve hammadde gereklidir. Bunun sonucunda ekosistemdeki doğal kaynaklar tükenir ve ekosistemdeki kirlenme artar.\n\n- Kapitalizmin İkinci Çelişki Teorisi: Eko-Marksist çevre sosyologları çevre sorunlarını kapitalist üretim tarzı ve kapitalist birikimin doğasında var olan mantıksızlıklar olarak kavramsallaştırırlar. Kapitalist toplumlar ekonomik ve sosyal krizleri birincil güç olan ekonomik büyüme ile çözmeye çalışır. Çevresel bozulma ve yıkım kapitalist sistemin varlığını devam ettirmesi için gereklidir.\n\nWeber ve Kapitalist-Sanayileşmiş Rasyonalitenin Rasyonelsizliği Teorisi: Bu yaklaşımda, Weber’in rasyonalizasyon ve resmi rasyonalite kavramları çıkış noktası olarak ele alınmıştır. Rasyonalizasyon ve resmi rasyonalitenin yaygınlaşması fiziksel çevre üzerinde egemenlik kurmaya yönelik ahlak sistemi, teknolojik arayışlar içine girme ve insan kaynaklı çevre tehditlerine gereken dikkatin verilmemesi gibi eğilimleri de içermektedir. Eko-Marksist çevre yaklaşımlarına benzer olarak, ekolojik yıkımın ve biriken atıkların birincil nedeninin sermaye birikimi olduğu savunulmaktadır. Kuram, devlet politika ve programlarını da içeren bürokratik egemenlik olgusuna odaklanarak çevre sorunlarını açıklamaya çalışır.\n\nRisk Toplumu Teorisi: Beck’in geliştirmiş olduğu kurama göre, basit modernleşme bilim ve teknolojik gelişmelerin yardımı ile kapitalist rasyonalizasyon ve endüstrileşme süreci- devam ettikçe endüstrileşmiş toplumların temelleri daha da eriyecek, tükenecek, değişecek ve tehdit edilecektir. Beck’in dönüşlü modernleşme kavramı bu görüşe dayanır. Modernleşme sadece var olan nesli değil gelecek nesillerin varlığını da tehdit eden bir dizi çevresel riske yol açmıştır.\n\nDerin Ekoloji: Derin ekoloji kavramını ilk olarak Norveçli felsefeci Arne Naess kullanmıştır. Naess, ekolojik düşüncede iki sınırlı çevreci hareketin var olduğunu, bunlardan birinin daha çok bürokratlar tarafından ortaya konulan ve daha çok nüfus ve kaynak sorunlarıyla ilgilenen klasik çevrecilik, diğerinin ise doğaya bağlı, kültürde derin ve temel değişimi öneren derin ekoloji hareketi olduğunu öne sürer. Sığ ekoloji, gelişmiş ülkelerde insan sağlığı ve refahı için geliştirilen korumacı- çevreci hareketleri ifade eder. Derin ekoloji ise doğayı ve insanı birbirinden ayıran insan- merkezci dualizmi reddeder ve insan ile doğayı bir bütün olarak ele alır. Derin ekoloji kavramına siyasi açıdan bakıldığında, yeryüzünün bütün alanlarında egemenlik kuran, bu alanları denetleyen ve yok eden, devlet ve özel bürokrasileri ortaya çıkaran ilerleme ve kalkınma yönelimlerinin aşırılıklarına karşı çıkıldığı görülür. Çevre korumacı hareketlerin sanayi toplumuna karşı açtığı savaşta başarısız olduğu varsayımı doğrultusunda “doğayı koruma” amacını daha eleştirel ve toplumu dönüştürücü bir içerikle gerçekleştirme yolunu seçen derin ekoloji yaklaşımı radikal ekolojik hareketler içinde yer almaktadır.\n\nResim 4.5\n\nNorveçli Felsefeci ve dağcı Arne Naess (1912-2009), Derin Ekoloji teorisini geliştirmiştir.\n\nArne Næss’in siyah beyaz yakın plan portresi görülür.\n\nDerin ekoloji yaklaşımının başlıca ilkeleri şunlardır;\n\n- Yeryüzündeki insanların ve insan dışındaki yaşamın iyi durumda olması ve serpilip gelişmesi içsel bir değere sahiptir.\n\n- Yaşam formlarının zenginliği ve çeşitliliği, bu değerlerin gerçekleştirilmesine katkıda bulunur. Bu zenginlik ve çeşitlilik kendi içinde de değer taşır.\n\n- İnsanların yaşamsal gereksinimlerini karşılamak dışında bu zenginliği ve çeşitliliği azaltmaya hakları yoktur.\n\n- İnsan yaşamının ve kültürlerinin serpilip gelişmesi, insan nüfusunun ciddi ölçüde azalmasıyla mümkün olabilir. İnsan dışındaki yaşamın serpilip gelişmesi de daha az yoğunlukta bir insan nüfusunu gerektirir.\n\n- Hali hazırda insanın insan dışındaki dünyaya müdahalesi aşırı düzeydedir ve durum gittikçe daha da kötüleşmektedir.\n\n- Mevcut politikalar değişmelidir. Değişen politikalar, temel ekonomik, teknolojik ve ideolojik yapıları etkileyecektir.\n\n- İdeolojik değişiklik, gittikçe yükselen bir hayat standardını hedeflemekten ziyade, hayatın niteliğini değerli kılma yönünde olacaktır.\n\n- Yukarıda ifade edilen hususlara katılanlar, doğrudan ya da dolaylı olarak gerekli değişiklikleri gerçekleştirmekle yükümlüdürler.\n\nSürdürülebilir Kalkınma: Sürdürülebilir kalkınma, 1987 Dünya Çevre ve Kalkınma Komisyonu Raporu’nda, bugünün gereksinimlerini gelecek kuşakların gereksinimlerini giderme yeteneğini tehlikeye atmadan karşılamak biçiminde tanımlanmıştır. Bu tanımlamada vurgulanan, çevrenin giderek daha fazla bozulmasından daha çok doğal kaynakları koruyan ve bu eğilimi yaygınlaştıran politikalara dayalı yeni bir kalkınmadır. Söz konusu gelişmeler, ekonomik büyümeyi dizginleyerek çevre sorunlarının çözümü görüşünün dışında daha çok sürdürülebilir kalkınma anlayışına dayanmaktadır. Sürdürülebilir kalkınma kavramı ilk olarak BM’nin öncülüğünde hazırlanan Ortak Geleceğimiz başlıklı raporda yer almış, daha sonra gerek çevreciler gerekse hükümetler tarafından yoğun olarak kullanılmaya başlamıştır.\n\nSürdürülebilir kalkınma en azından idealist düzeyde, fiziksel kaynakların azaltılması yerine yeniden çevrimlenmesi ve kirliliğin en az düzeyde tutulması anlamına gelmektedir. Sürdürülebilir kalkınma yaklaşımı çeşitli eleştirilere maruz kalmış, daha çok zengin ülkelerin gereksinimlerine odaklandığı ve yoksul ülkelerin kendilerine özgü gereksinimlerini göz ardı ettiği öne sürülmüştür. Bu bağlamda yağmur ormanlarının korunmasına yönelik talepler doğrultusunda Endonezya’nın vazgeçmek zorunda olduğu gelire duyduğu gereksinimin sanayileşmiş ülkelerinkinden daha fazla olduğu örneği verilebilir.",
+          "level": 1,
+          "start": 2113.713,
+          "end": 2704.658,
+          "duration": 590.945,
+          "tts_parts": 2,
+          "chars": 10925
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Kendimizi Sınayalım",
+      "start": 2706.258,
+      "end": 2871.162,
+      "chunks": [
+        {
+          "id": "c011",
+          "title": "Kendimizi Sınayalım",
+          "text": "1. İnsanların sınırsız gereksinimleri ve kaynakların sınırlılığının toplumları karşı karşıya bıraktığı zorluklar hangi şıkta doğru verilmiştir?\n\nA) Mal ve hizmetleri üretmek, dağıtmak ve tüketmek\n\nB) Ekonomik örgütler kurmak, tüketim, devlet kurmak\n\nC) Mal ve hizmetleri üretmek ve tüketmek\n\nD) Mal ve hizmet sektöründe çalışmak\n\nE) Gereksinimleri sınırlamak\n\nSorunun Yanıtı: A\n\n2. Amaca uygun ve itidal üzere hareket etme, harcamalarda tasarruflu olma anlamına gelen kavram hangisidir?\n\nA) Üretim\n\nB) Tüketim\n\nC) İktisat\n\nD) Kapitalizm\n\nE) Sosyalizm\n\nSorunun Yanıtı: C\n\n3. Toplumda malların ve hizmetlerin üretimini, tüketimini ve dağıtımını düzenleyen toplumsal kurum hangisidir?\n\nA) Devlet\n\nB) Ekonomi\n\nC) Aile\n\nD) Eğitim\n\nE) Din\n\nSorunun Yanıtı: B\n\n4. Sekreterlik, memuriyet, gıda hizmeti, pazarlama gibi hizmetler ekonomi sektörlerinden hangisinde yer alır?\n\nA) Birinci\n\nB) Üçüncü\n\nC) İkinci\n\nD) Kamu sektörü\n\nE) Özel sektör\n\nSorunun Yanıtı: B\n\n5. Toplumun bir alt sistemi olarak ekonominin incelenmesi hangi disiplinin konusudur?\n\nA) Çevre sosyolojisi\n\nB) Ekonomi bilimi\n\nC) Felsefe\n\nD) Çevre bilimi\n\nE) Ekonomi sosyolojisi\n\nSorunun Yanıtı: E\n\n6. Aşağıdakilerden hangisi ekonomi sosyolo-jisinin gelişimine katkı sağlayan düşünürlerden değildir?\n\nA) Saint-Simon\n\nB) Marx\n\nC) Weber\n\nD) Mead\n\nE) Durkheim\n\nSorunun Yanıtı: D\n\n7. Teknoloji açısından hangisi söylenemez?\n\nA) Toplumsal değişimin en önemli kaynak-larındandır.\n\nB) Toplumsal açıdan olumlu ve olumsuz etkileri vardır.\n\nC) Teknolojik değişme toplumsal değişmeden daha yavaş olmaktadır.\n\nD) Teknoloji sosyolojinin ilgi alanına girmektedir.\n\nE) Teknolojik gelişmeler çere sorunlarına da yol açmaktadır.\n\nSorunun Yanıtı: C\n\n8. Yaşayan organizmalarla içinde yaşadıkları çevre arasındaki ilişkileri inceleyen bilim dalı hangisidir?\n\nA) Sosyoloji\n\nB) Biyoloji\n\nC) Ekoloji\n\nD) Ekonomi\n\nE) Teknoloji\n\nSorunun Yanıtı: C\n\n9. Doğal çevredeki kaynakların temelini koruyan ve genişleten politikalara dayalı yeni bir kalkınma modeli olan yaklaşım hangisidir?\n\nA) Sürdürülebilir kalkınma\n\nB) Yeni Ekoloji\n\nC) Eko-Marxizm\n\nD) Derin ekoloji\n\nE) İlerlemecilik\n\nSorunun Yanıtı: A\n\n10. Yabancılaşma kavramı hangi kuram tara-fından geliştirilmiştir?\n\nA) İşlevselcilik\n\nB) Etkileşimcilik\n\nC) Çatışmacı\n\nD) Rasyonel yaklaşım\n\nE) Ekolojik yaklaşım\n\nSorunun Yanıtı: C",
+          "level": 1,
+          "start": 2706.258,
+          "end": 2871.162,
+          "duration": 164.904,
+          "tts_parts": 1,
+          "chars": 2368
+        }
+      ]
+    }
+  ]
+}

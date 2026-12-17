@@ -1,0 +1,615 @@
+{
+  "course_title": "Ünite 8: Öğrenme",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.7908125255515195,
+    "inRmsDb": -20.081929628097775,
+    "gainDb": -0.096,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.209,
+    "gainMaxDb": 0.277,
+    "targetRmsDb": -10
+  },
+  "total_duration": 4149.999,
+  "tts_engine": "Yerel · Pocket Erkek",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel",
+    "book_type": "eski",
+    "app_version": "ESKİ-Yerel-0.14",
+    "generated_at": "2026-12-17T06:35:32.699Z",
+    "max_chars_per_request": 9500,
+    "model": "pocket_male_1",
+    "voice": {
+      "id": "pocket_male_1",
+      "name": "Pocket Erkek"
+    },
+    "language_code": "tr",
+    "settings": {
+      "seeds": [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ],
+      "sample_rate": 24000,
+      "emotion": "sakin"
+    },
+    "attribution": "wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish",
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 3,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": "a. = a\nABD = a be de\nb. = b"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.096,
+      "gain_min_db": -0.209,
+      "gain_max_db": 0.277,
+      "input_peak_dbfs": -0.791,
+      "input_rms_dbfs": -20.082,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-17T06:35:32.704Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "GİRİŞ",
+      "start": 0.4,
+      "end": 173.087,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "GİRİŞ",
+          "text": "Öğrenme, insanoğlu doğduğu andan itibaren başlayıp ölümüyle sonuçlanan bir süreçtir. Öğrenme sadece yeni bir beceri kazanmayı ya da akademik konuda uzmanlaşmayı değil sosyal, duygusal ve kişlik gelişiminde de öğrenmelerden söz edebiliriz. Bebekler kendini besleyen ve şefkat gösteren kişiyi diğerlerinden ayırtetmeyi, çocuklar cinsiyetlerinin farklı olduğunu, ergenler soyut düşünmeyi, yetişkinler mesleki becerileri öğrenme sayesinde kazanırlar.\n\nÖğrenme, psikolojinin temel konularından biridir. Psikolojinin her bir alanında farklı bir öğrenme konusu ele alınır. Gelişimsel psikolojide “Bebek annesini diğer bireylerden nasıl ayırt eder?”, sosyal psikolojide “İnsanları sevmeyi, aşık olmayı nasıl öğrenir?, klinik psikolojide “İnsanlar örümcekten korkmayı ve korkmamayı nasıl öğrenir?” soruları farklı psikoloji alanlarının konularını oluşturmaktadır. Öyleyse öğrenme nedir?\n\nÖğrenme, büyüme ve vücutta değişik etkilerle oluşan geçici değişmelere atfedilmeyecek yaşantı ürünü olarak meydana gelen davranışta ya da potansiyel davranışta nispeten kalıcı izli değişme olarak tanımlanabilir. Bu tanımda yer alan kavramlara açıklık getirecek olursak, öğrenmenin olabilmesi için bireyin davranışındaki değişimin sürekli olması gerekir. Bireyin öğrendiği davranışın herhangi bir ilaç, hastalık, yorgunluk gibi geçici durumların etkisiyle oluşmadığını sadece öğrenmenin etkisiyle oluştuğunu anlayabilmek için yeni öğrenmeler oluncaya kadar davranışlarında görülmesi gerekir. Öğrenme sadece görülebilen davranışlarda değil aynı zamanda potansiyel davranışlarda da olabilir. Öğrendiğimiz yeni beceriler araba kullanma, tenis oynama, kek yapma gibi davranışlarımıza yansıyabileceği gibi pek çok konuda öğrendiklerimizi hemen davranışlarımıza yansıtmayabiliriz. Örneğin yardıma ihtiyacı olan insanlarla nasıl iletişim kuracağımızı öğrenmiş olabiliriz ama mesleğe başlamadan ya da bu tür insanlarla karşılaşmadan bu bilgimizi davranışa dönüştüremeyebiliriz.\n\nTüm davranışlar öğrenilmiş değildir. Bazıları otomatik olarak kalıtımla getirilen zamanla azalan ve kaybolan refkeksif ve içgüdüsel davranışlardır. Bebeğin her nesneyi ağzına götürmesi ve emmesi, dizin belli bir bölgesine vurulduğunda ileriye doğru fırlatılması, kuşların yuva yapmaları, belli mevsimlerde göç etmeleri gibi davranışlar öğrenme sonucu oluşmamıştır. Öğrenme, bireyin kendi yaşantısında çevresiyle belli düzeydeki etkileşimi yoluyla meydana gelmektedir.\n\nPsikoloji, bilim olduğundan beri öğrenmenin nasıl meydana geldiği psikologların ilgi konusu olmuştur. 1900’lerin başından günümüze kadar öğrenmenin nasıl oluştuğu ile ilgili çeşitli kuramlar geliştirilmiştir. Genel olarak kaynaklara bakıldığında davranışçı ve bilişsel olmak üzere iki temel öğrenme kuramından bahsedildiğini görmekteyiz. Davranışçı yaklaşımın içinde ele alınan klasik koşullama ve edimsel koşullama kuramlarında öğrenmede, çevrenin etkisi ön planda tutulurken, yarı davranışsal yarı bilişsel öğrenme ilkelerinin benimsendiği sosyal-bilişsel öğrenme yaklaşımında başkalarının yaşantılarının gözlemlenmesi temel alınır. Bilişsel öğrenme kuramlarında ise öğrenmede daha çok zihinsel süreçlerin ele alındığı alındığı görülmektedir.",
+          "level": 1,
+          "start": 0.4,
+          "end": 173.087,
+          "duration": 172.687,
+          "tts_parts": 1,
+          "chars": 3231
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "DAVRANIŞÇI ÖĞRENME YAKLAŞIMLARI",
+      "start": 174.687,
+      "end": 227.383,
+      "chunks": [
+        {
+          "id": "c002",
+          "title": "DAVRANIŞÇI ÖĞRENME YAKLAŞIMLARI",
+          "text": "Davranışçılara göre psikolojinin konusu sadece objektif yöntemlerle ölçülebilen ve değerlendirilebilen davranışlardır. Bu yaklaşımın dayandığı anlayış, “objektif olmayan, kanıtlanamayan, somut olarak ölçülüp değerlendirilemeyen hiçbir yaklaşımın değeri yoktur” ilkesi üzerine temellenmiştir. Davranışçı yaklaşıma göre öğrenmede, çevresel süreçler önemlidir. Zihni boş bir levha olarak dünyaya geldiğine inanılan birey için doğduğu andan itibaren öğrenme süreci başlar. Davranışçı yaklaşıma göre öğrenme, insan ya da hayvanların çeşitli uyarıcılar ve tepkiler arasınd basit bağlar kurdukları zaman gerçekleşir. Çevredeki uyarıcılara çeşitli tepkiler vererek öğrenmenin olduğunu savunan Watson, Skinner, Pavlov, Thorndike gibi bilim adamları davranışçı öğrenme kuramcılarıları olarak bilinir. Zihinsel süreçlere hiç değinmeyen sadece gözlenebilir ve ölçülebilir olanı temel alan davranışçı yaklaşımda farklı öğrenme süreçleri sözkonusudur.",
+          "level": 1,
+          "start": 174.687,
+          "end": 227.383,
+          "duration": 52.696,
+          "tts_parts": 1,
+          "chars": 986
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "KLASİK KOŞULLAMA İLE ÖĞRENME YAKLAŞIMI",
+      "start": 228.983,
+      "end": 884.502,
+      "chunks": [
+        {
+          "id": "c003",
+          "title": "KLASİK KOŞULLAMA İLE ÖĞRENME YAKLAŞIMI",
+          "text": "Klasik koşullama araştırmaları, yirminci yüzyılın ilk yarılarında başladı. Klasik koşullama yaklaşımında, bir uyarıcıyı otomatik olarak izleyen istemsiz reflex davranışlar öğrenme öncesinde nötr olarak isimlendirilen diğer uyarıcılar tarafından uyandırılırlar. Klasik koşullama yaklaşımında öğrenme, bir uyarıcı tarafından doğal olarak uyandırılan bir tepkinin, farklı ve nötr olan bir diğer uyarıcı tarafından da uyandırılabilir hale gelmesidir. Klasik koşullama kuramının öncüsü, sindirim konusunda yaptığı deneysel araştırmalar nedeniyle Nobel ödülü kazanan Rus psikoloğu Ivan Pavlov’dur. Pavlov, sindirimi incelerken bir köpeğin yiyeceği gördüğü anda salya salgılamaya başladığını fark etmesi üzerine dikkatini öğrenme konusuna yöneltmiştir. Pavlov’un yaptığı deneyde, araştırmacı köpeğin salgı bezlerine salya miktarını ölçmek için kapsül yerleştirir. Toz halindeki yiyecek tasın içine otomatik olarak bırakılır. Araştırmacı önce ışık yakar, sonra toz halindeki yiyecek tasa bırakılır ve ışık söndürülür. Köpek aç olduğundan fazla sayıda salya salgıladığı görülür. Bu deneyde yiyecek tozu doğal yani koşulsuz uyarıcı, bunun sonucu oluşan salgı da doğal yani koşulsuz tepki diye adlandırılır. Bu bağlantı beklenen uyarıcı-tepki bağlantısı olduğundan öğrenme ile ilgisi yoktur. Işık ve yiyecek tozu bir çok kez birlikte verilerek köpeğin salgı salgılaması sağlanır. Bu işlem bir çok kez tekrarlandıktan sonra ışık yakılıp yiyecek tozu verilmediği halde köpeğin salgı salgılaması sağlandığında köpek ışık ve yiyecek arasındaki bağlantıyı öğrenmiş demektir. Bu durumda ışık, koşullu uyarıcı, ışık sonrası salgı ise koşullu tepki olarak adlandırılır.\n\nResim 8.1\n\nIvan Pavlov\n\nIvan Pavlov siyah beyaz bir fotoğrafta otururken görülür.",
+          "level": 1,
+          "start": 228.983,
+          "end": 328.996,
+          "duration": 100.013,
+          "tts_parts": 1,
+          "chars": 1801
+        },
+        {
+          "id": "c004",
+          "title": "Klasik Koşullama ile Öğrenmede Temel Kavramlar",
+          "text": "Genel olarak ele alındığında klasik koşullamada öğrenme, bir uyarıcı tarafından uyandırılan bir tepkinin, daha önce nötr olan farklı bir uyarıcıyla eşleştirilmesini içermektedir. Bu tür öğrenme yaklaşımında beş temel bileşenden söz edilmektedir. Bunlar; koşulsuz (doğal) uyarıcı, koşulsuz (doğal) tepki, nötr uyarıcı, koşullu uyarıcı ve koşullu tepkidir.\n\nKoşulsuz Uyarıcı: Varlığı, bir organizmanın değişmez olarak belirli bir şekilde tepki vermesine neden olan uyarıcıdır. Yani, hiçbir koşula bağlı olmadan tek başına verildiğinde organizmada bilinen bir tepkiye yol açan uyarıcıdır. Bu uyarıcıya doğal uyarıcı da denir. Pavlovun deneyinde salyaya yol açan et, kaygıya yol açan başarısızlık, korkuya yol açan yüksek ses gibi uyarıcılar koşulsuz uyarıcıdır.\n\nKoşulsuz Tepki: Bir koşulsuz uyarıcının her ortaya çıkışında organizmanın verdiği tepkidir. Pavlov’un deneyinde etten sonra oluşan salya, başarısızlık sonucu oluşan kaygı, yüksek ses sonrası korku birer koşulsuz tepkidir.\n\nNötr Uyarıcı: Canlıda bilinen herhangi bir tepkiye yol açmayan uyarıcıdır. Pavlov’un deneyinde başlangıcta köpekte hiçbir tepkiye yol açmayan ışık, okula gitmeyen çocuk için hiçbir tepki oluşturmayan matematik dersi, hiçbir tepkiye yol açmayan oyuncak tavşan birer nötr uyarıcıdır.\n\nKoşullu Uyarıcı: Başlangıçta nötr olduğu halde, bir koşulsuz uyarıcıyla eşleştirilen ve bunun sonucunda tek başına sunulduğu zaman organizmada istenilen tepkiyi ortaya çıkartma gücünü kazanan uyarıcıdır. Pavlovun deneyinde köpeğe salya salgılatan ışık, çocuğa kaygı yaşatan matematik dersi koşullu uyarıcıya örnektir.\n\nKoşullu Tepki: Koşullama gerçekleştikten sonra organizmanın sadece koşullu uyarıcıya gösterdiği tepkidir. Pavlov’un deneyinde ışığı gören hayvanın salya salgılaması, matematiğe karşı kaygı yaşanmasıdır.\n\nKlasik koşullama yoluyla öğrenme belli adımlarla gerçekleşir:\n\n1. Adım: Koşulsuz Uyarıcı (et) - Koşulsuz tepki (salya)\n\n2. Adım: Nötr uyarıcı (ışık) - Tepki yok\n\n3. Adım: Nötr uyarıcı (ışık) + Koşulsuz uyarıcı (et) – Koşulsuz tepki (salya)\n\n4. Adım: Koşullu uyarıcı (ışık) - Koşullu tepki (salya)\n\nKlasik koşullama yoluyla öğrenme sadece hayvanlarda değil insanlarda da gözlenebilir. Örneğin okula gitmeyen bir çocuğun herhangi derse karşı da bir tepkisi yoktur. Okula gitmeye başladığı andan itibaren matematik dersinde başarısızlık yaşadığı için matematiğe karşı kaygı, korku geliştirebilir. Hatta ilerleyen zamanlarda matematiğe benzeyen istatistik, geometri gibi derslere karşı herhangi bir başarısızlık yaşamadığı halde kaygı korku duyabilir. Burada bşarısızlık hiçbir koşula bağlı olmadan tek başına kaygı, korku tepkisi oluşturduğundan koşulsuz uyarıcı, kaygı korku ise koşulsuz tepkidir. Matematik dersi, çocuk için başlangıçta hiçbir tepkiye yol açmayan nötr bir uyarıcı iken başarısızlığın yol açtığı kaygı korku tepkisiyle birlikte eşleştiği için koşullu uyarıcı haline gelir. Sonradan başarısızlık yaşanmasa bile matematiğe karşı oluşan kaygı ve korku tepkisi koşullu tepki olur. Okula gitmeye başlayan çocuk için ders sonlarında çalan zil hiçbir tepkiye yol açmayan nötr bir uyarıcı iken, okul çıkışında çalan zilden sonra tehditle karşılaştıktan sonra çalan zil artık korku kaygı uyandıran koşullu uyarıcı haline gelmiştir. Gençken, tatilde dinlediğimiz müzik parçasının, zaman geçtikten sonra da dinlediğimizde olumlu duygular hissettirmesi klasik koşullama ile öğrenme örnekleridir.\n\nÖzet olarak klasik koşullama ile öğrenme oluşabilmesi, varolan uyarıcı tepki bağıyla eşleşen nötr uyarıcının sonradan tepkiye yol açmasının sağlanması ile mümkündür. Öyleyse koşulsuz uyarıcı-koşulsuz tepki öğrenilmemiştir ama koşullu uyarıcı-koşullu tepki öğrenilmiştir.",
+          "level": 2,
+          "start": 329.896,
+          "end": 536.277,
+          "duration": 206.381,
+          "tts_parts": 1,
+          "chars": 3715
+        },
+        {
+          "id": "c005",
+          "title": "Klasik Koşullama ile Öğrenme İlkeleri",
+          "text": "Klasik koşullama ilk ve en basit öğrenme süreçlerinden olsa da öğrenme oluşabilmesi için belli ilkelere uymak sözkonusudur. Bu bölümde klasik koşullama ile en iyi öğrenme oluşabilmesi için gerekli ilkeler hakkında bilgi verilecektir\n\nBitişiklik-Yakınlık: Nötr uyarıcı ile koşulsuz uyarıcının birbirine çok yakın aralıklarla sunulmasıdır. Klasik koşullama ile öğrenmenin en uygun düzeyde gerçekleşebilmesi için bu iki uyarıcı arasındaki aralığın bir ya da yarım saniye olması gerekmektedir. İki uyarıcı arasındaki süre daha uzun olduğunda öğrenme istenildiği gibi gerçekleşmemektedir. Pavlov’un deneyinde koşullu uyarıcı olan ışık ile koşulsuz uyarıcı olan et arasındaki zamanın kısa olması bu ilkeye örnektir.\n\nHabercilik: Klasik koşullama ile öğrenmenin gerçekleşebilmesi için koşullu uyarıcının esas tepkiye yol açan koşulsuz uyarıcıdan önce verilmesidir. Pavlov’un deneyinde ışığın etten önce verilmesi sonucu hayvanın etin haber vericisi koşuluyla ışığı görünce de salya tepkisi göstermesi bu ilkeye örnektir.\n\nPekiştirme: Tüm davranışçı yaklaşımlarda olduğu gibi klasik koşullama yoluyla öğrenmede de davranışın öğrenilmei için pekiştirme önemlidir. Klasik koşullama yoluyla öğrenmede pekiştirme, koşulsuz tepkiye yol açan koşulsuz uyarıcının meydana getirdiği etkidir. Klasik koşullamada pekiştireç davranıştan önce verilir.\n\nGenelleme: Öğrenme sonucu belirli bir uyarana verilen tepkinin, koşullama olmadan bu uyarana benzer uyaranlara da verilmesidir. Pavlow’un deneyinde genelleme, ışığa karşı salya tepkisi veren hayvanın ışığa benzer diğer uyarıcılara da salya tepkisi vermesidir. Çocuğun babasına benzeyen diğer erkeklere de olumlu tepkiler vermesi, yetişkinlerin tacizine uğrayan çocukların, diğer yetişkinlere de benzer korku ve kaygı duygularını hissetmesi genellemeye örnektir.\n\nAyırtetme: Koşullu uyarıcıyı, koşullanmamış benzer diğer uyarıcılardan ayırt etmeyi öğrenmektir. Matematik dersinde başarısızlık yaşayan çocuğun yaşadığı kaygıyı matematiğe benzer istatistik dersine de genellemesi, sonra istatistik dersinden başarısız olmadığını görünce istatistik ile matematik derslerini ayırtederek başarısızlık yaşadığı derste kaygılanması bu ilkeye örnektir.\n\nSönme: Bir davranış bir kez koşullandıktan sonra koşullu uyaranın uzun süre tek başına verilmesi, pekiştirecin verilmemesi durumunda canlının koşullu uyarana artık tepki vermemesidir. Pavlov’un deneyinde uzun süre et olmadan ışığın verilmesi durumunda hayvanın ışığa salya salgılamamasıdır. Yaz tatilinde matematik dersinde başarısızlık yaşanmadığı için matematik kaygısının unutulması, olumlu yaşantıları hatırlatan bir müziğin, uzun süre dinlenilmediği için artık olumlu hisler uyandırmaması bu ilkeye örnektir.\n\nKendiliğinden geri gelme: Sönme meydana geldikten sonra belirli bir ara verildiğinde pekiştirme olmadan canlının koşullu uyarana tekrar tepki vermesidir. Kısacası söndürülen davranışın, herhangi bir eğitim olmaksızın sadece zamanın geçmesiyle yeniden ortaya çıkmasıdır. Pavlov’un deneyinde hayvanın ışığa salye tepkisi vermemesinden bir süre sonra tekrar ışık gördüğünde salya salgılamasıdır. Kendiliğinden geri gelen tepkiler sönme öncesindeki tepkilerin yarısı kadar güçlüdür fakat sönme sırasında ilk öğrenmelerin tamamen unutulmadığının göstergesidir.",
+          "level": 2,
+          "start": 537.177,
+          "end": 714.65,
+          "duration": 177.473,
+          "tts_parts": 1,
+          "chars": 3302
+        },
+        {
+          "id": "c006",
+          "title": "Fobiler Nasıl Öğrenilir ve Tedavi Edilir?",
+          "text": "Bazı fobiler klasik koşullama ile öğrenilebilir. Hayvan, su, yükseklik, kapalı alan, asansör fobileri bu tür öğrenme ile gerçekleşebilir. Fobilerin klasik koşullama yoluyla nasıl geliştirilebildiğinin en iyi örneği, Watson ve Rayner’in “Küçük Albert” olarak adlandırılan 11 aylık çocukla yaptıkları deneydir. Bu ünlü çalışmada hiçbir korkusu olmayan Albert’e beyaz fareden korkması öğretilmiştir. Deneye önce Albert’e beyaz fare gösterilerek başlanmıştır. Başlangıçta çocuk fareye karşı herhangi bir korku tepkisi göstermemiş ve ona doğru emekleyerek gelmiş ve oynamaya çalışmıştır. Ancak çocuk hayvana her yaklaştığında deney yapanlar kuvvetli bir ses çıkarmışlardır. Şiddetli fareyi her gördüğünde yüksek ses duyan çocuk gürültüyle fareyi ilişkilendirmiştir. Albert, bundan sonra fareyi her gördüğünde korkudan ağlamaya başlamıştır. Bu deneyde olduğu gibi pek çok fobi klasik koşullama ile öğrenilebilir.\n\nFobilerin tedavisi de klasik koşullama ile gerçekleştirilmeye çalışılmıştır. Albert’in deneyinden birkaç yıl sonra Mary Cover Jones isimli psikolog, fareden korkan Peter adındaki çocuğu klasik koşullama ile iyileştirmeye çalışmıştır. Jones, korku objesi olan fare ile çocuğun hoşlandığı şekeri eşleştirmiştir. Peter tek başına odada oturmaktayken, kafese konulmuş fare odaya getirilmiş ve kafes çocuktan uzak bir köşeye yerleştirilmiştir. Deneyin daha sonraki günlerinde kafes kademeli olarak daha yakına getirilerek çocuğa şeker verilmiştir. Peter fareyi gördüğünde hiçbir korku belirtisi göstermeyinceye kadar bu işleme devam edilmiştir. Jones, şeker ve fareyi eşleştirerek, Peter’e fareyi gördüğünde korku değil olumlu tepki vermesini öğretmiştir. Klasik koşullamada bu yönteme sistematik duyarsızlaştırma adı verilmektedir. Kısacası sistematik duyarsızlaştırma, olumsuz tepki uyandıran uyarıcının yavaş yavaş kişiye yaklaştırılarak ve olumlu tepki yaratan uyarıcı ile eşleştirilerek belli süre sonunda olumsuz tepki uyandıran uyarıcının olumlu tepkiye dönüştürülmesi sağlanmaktadır.",
+          "level": 2,
+          "start": 715.55,
+          "end": 830.223,
+          "duration": 114.673,
+          "tts_parts": 1,
+          "chars": 2056
+        },
+        {
+          "id": "c007",
+          "title": "Klasik Koşullamanın Öğrenmeye Katkısı",
+          "text": "Klasik koşullama ile öğrenme çevresel uyarıcılarla açıklandığı ve bilişsel süreçlere odaklanmadığı için sınırlıdır. Bu öğrenme yaklaşımıyla var olan refleksif davranışlar farklı uyarıcılarla ilişkilendirilir. Örneğin ağza alınan her yiyecek gibi limon da tepki olarak tükrük salgısının salgılanmasına neden olur. Limonun kendisi yerine görüntüsü, hayali de tükrük salgısına neden olursa bu durum klasik koşullama ile öğrenme kapsamında açıklanabilir. Klasik koşullama ile refleksif davranışlarla ilişkilendirilen duygusal öğrenmeler açıklanabilmektedir. Klasik koşullama yaklaşımı ile duyguların farklı uyarıcılarla bağlantısı sağlanarak öğrenme gerçekleşebilir. Örneğin, ilk kez girdiğiniz sınavda yoğun kaygı yaşamışsak bundan sonra sınavlar bize kaygı yaşatabilir. İlk kez gittiğimiz dişçide dişimiz çekilirken yoğun acı duymuşsak, bundan sonra dişçiye gideceğimiz zaman doktor daha işleme başlamadan önce kalbimiz yerinden çıkacakmış gibi oluruz.",
+          "level": 2,
+          "start": 831.123,
+          "end": 884.502,
+          "duration": 53.379,
+          "tts_parts": 1,
+          "chars": 1005
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "EDİMSEL KOŞULLAMA İLE ÖĞRENME YAKLAŞIMI",
+      "start": 886.102,
+      "end": 2250.585,
+      "chunks": [
+        {
+          "id": "c008",
+          "title": "EDİMSEL KOŞULLAMA İLE ÖĞRENME YAKLAŞIMI",
+          "text": "Klasik koşullamada, genellikle bir tepkiyi normalde onu ortaya çıkarmayan bir uyarıcıya aktarmayı öğreniriz. Kısacası klasik koşullamada davranışlar dışarıdaki olaylar tarafından tetiklenmektedir. Ancak gözlenebilen davranışların bir çoğunun uyandırılan davranışlar olmaktan çok ortaya konulan davranışlar yani istemli davranışlar oldukları görülmektedir.\n\nEdimsel koşullamanın öncülerinden biri olan Amerikalı psikolog ve eğitimci Edward Lee Thorndike kuramı geliştirmek için kedilerin nasıl öğrendiğini incelemiştir. Thorndike aç bir kediyi bulmaca kutusunun içine, yiyeceği de kutunun dışına kedinin görüp koklayabileceği bir mesafeye koymuştur. Kedi yiyeceğe ulaşmak için kafesin kapağının nasıl açılacağını keşfetmek zorundadır. Deneyin her aşamasında araştırmacı, kedinin yiyeceğe ulaşmak için kafesin kapağını daha az sürede açabileceğini görmüştür.\n\nResim 8.2\n\nB. Frederic Skinner (1904-1990)\n\nB. Frederic Skinner’ın gözlüklü portresi gösterilir.\n\nThorndike’dan etkilenen B.F. Skinner, daha sonraki yıllarda etki kanundan yararlanarak edimsel koşullama kuramını oluş-turmuştur. Kuramın öncülerinden Skinner, kuram hakkında daha fazla bilgi edinmek için skinner kutusunu geliştirmiştir. Fareler için yapılmış olan skinner kutusunun dış duvarları saydam ve plastik, içinde küçük bir pedal ve yiyecek kabı bulunmaktadır. Deney, aç ve hareketli bir farenin pedala basması ve böylece de pedala basma davranışını pekiştiren yiyecek parçalarının yiyecek kabına düşmesini sağlayan düznekten oluşmaktadır.\n\nThorndike gibi Skinner de davranışı başlatan uyarıcı değil de davranış ve sonuç ilişkisi üzerinde durmuştur. Örneğin bireyin ya da hayvanın davranışı hoş bir durumla sonuçlanıyorsa davranışın yapılma olasılığı artacaktır. Eğer davranış hoş olmayan bir durumla sonuçlanıyorsa davranışın yapılma sıklığı azalacaktır. Kısacası hoş ve hoş olmayan sonuçlar davranışların sıklığını etkileyici bir etkiye sahiptir. Edimsel koşullamada, belirli uyarıcıların var olduğu bir ortamda davranışlar ödül kazanmak ya da cezadan kaçınmak için öğrenilmektedir.",
+          "level": 1,
+          "start": 886.102,
+          "end": 1002.838,
+          "duration": 116.736,
+          "tts_parts": 1,
+          "chars": 2149
+        },
+        {
+          "id": "c009",
+          "title": "Edimsel Koşullamanın Bileşenleri",
+          "text": "Edimsel koşullama ile öğrenme olabilmesi bazı durumlara bağlıdır. Öncelikle edimsel koşullama ile öğrenmenin ortaya çıkmasında ilk bileşen edimsel davranıştır. Edimsel davranış, organizma tarafından belli bir hedefe ulaşmak için gerçekleştirilir. Thorndike’nin deneyinde kedilerin kafesten çıkmak ya da yiyeceğe ulaşmak için kafesi açmayı öğrenmeleri edimsel koşullama ile öğrenmedir. Öğrenilen davranışlar bazen ödül, bazen ise cezadan kaçınmak için yapılır. Skinner’in deneyinde, farelerin pedala basma davranışını bir parça yiyecek almak için öğrenmeleri edimsel koşullama ile öğrenme örnekleridir.\n\nEdimsel koşullama ile öğrenmede ikinci bileşen ise davranışı izleyen sonuçtur. Thorndike’nin deneyinde olduğu gibi kedilerin kafesi açmayı başardıktan sonraki yiyeceğe ya da özgürlüklerine kavuşmalarıdır. Thorndike’nin etki yasası, çağdaş psikologların pekiştirme ilkesi ile açıkladıkları, davranışların sonuçları tarafından kontrol edildiği ilkesidir. Özetle, edimsel koşullama ile davranışların öğrenilmesi davranış sonucunda alınan uyarıcılarla mümkün olmaktadır.",
+          "level": 2,
+          "start": 1003.738,
+          "end": 1063.749,
+          "duration": 60.011,
+          "tts_parts": 1,
+          "chars": 1119
+        },
+        {
+          "id": "c010",
+          "title": "Davranışın Edimsel Koşullama ile Kazanılması",
+          "text": "Edimsel koşullamada davranışın öğrenilmesi klasik koşullamada olduğu gibi dışarıdan verilen bir uyarıcıya bağlı olmadığı gibi kendiliğinden de olmamaktadır. Öğrenilmesi istenen davranışların hızlandırılması için bazı yollar vardır. Bu yollardan biri güdülenme düzeyinin artırılmasıdır. Örneğin aç bir hayvan tok bir hayvana göre daha hareketlidir ve istenen bazı davranışları yerine getirme olasılığı daha yüksektir.\n\nEdimsel öğrenme sürecini hızlandırmanın bir diğer yolu, organizmanın ilgisiz davranışlar yapma fırsatını ortadan kaldırmak ya da azaltmak ve böylece doğru davranışın oluşma olasılığını artırmaktır. Thorndike’nin kediler için oluşturmuş olduğu bulmaca kutuları, Skinner’in kendi adıyla anılan kutusu, farelerin amacından sapmadan istenilen davranışları yapması için hazırlanmıştır.\n\nDavranışı hızlandırmanın diğer yolu ise öğretilmek istenen davranışın kademeli olarak pekiştirilmesidir. Kademeli yaklaşma ya da biçimlendirme, beklenen tepkiye yakın olarak görülen bir tepkinin pekiştirilmesiyle başlayan ve giderek kademeli bir şekilde, daha yakın bir tepkinin, bir sonrakine daha yakın bir tepkinin ve en sonunda istenen tepkinin pekiştirilmesiyle sonlanan bir süreçtir. İstenen davranışı kazandırmada, kendiliğinden oluşan edimsel koşullamaya göre daha az zaman alır. Örneğin Skinner’in deneyinde fare önce pedala doğru yöneldiği için, sonra pedala yaklaştığı için, sonra ise pedala bastığı için ödüllendirilir. Kısacası, hayvan istenen davranışa bir adım daha yaklaştıkça ödüllendirilerek istenen davranış öğretilir. Yüzme, bisiklete binme, araba kullanma gibi karmaşık davranışlar öğretilirken de kademeli yaklaşma yöntemi kullanılır.",
+          "level": 2,
+          "start": 1064.649,
+          "end": 1155.851,
+          "duration": 91.203,
+          "tts_parts": 1,
+          "chars": 1718
+        },
+        {
+          "id": "c011",
+          "title": "Edimsel Koşullama ile Öğrenmenin Temel Kavramları",
+          "text": "Edimsel Koşullama ile Öğrenmenin Temel Kavramları",
+          "level": 2,
+          "start": 1156.751,
+          "end": 1159.524,
+          "duration": 2.773,
+          "tts_parts": 1,
+          "chars": 50
+        },
+        {
+          "id": "c012",
+          "title": "Pekiştirme",
+          "text": "Edimsel koşullamada davranışlar, sonuçları tarafından kontrol edilmektedir. Davranış sonucunda canlı için hoş olan uyarıcılar ortama girdiğinde davranışın yapılma sıklığı artmaktadır. Pekiştireç, organizmanın yaptığı davranışı izleyen ve davranış sonrası organizma için hoşa giden, olumlu bir durum yaratarak, o davranışın ortaya çıkma olasılığını artıran uyarıcılara denir. Davranışların sıklığının artmasına ise pekiştirme denir. Edimsel koşullamada pekiştireçler birincil ve ikincil olmak üzere çeşitlenir. Birincil pekiştireçler, hayatı sürdürmek için gerekli olan pekiştireçlerdir. Yiyecek, su gibi pekiştireçler bu gruptandır. İkincil pekiştireçler ise hayatı devam ettirmek için gerekli değildir ama davranışın devamı için gereklidir. Beş tane ikincil pekiştireç kullanılır. Bunlar:\n\na. Tüketilebilir pekiştireçler (sakız, çikolata, şeker gibi)\n\nb. Sosyal pekiştireçler (Gülümseme, başını, sırtını okşama, baş sallama gibi)\n\nc. Etkinlik türü pekiştireçler (Oyun oynama, dışarı çıkma, bilgisayarda oynama gibi)\n\nd. Değiştirilebilir pekiştireçler (Para, not gibi)\n\ne. Somut pekiştireçler (oyuncaklar, favori sandalye, tişört gibi)\n\nTüketilebilir pekiştireçler, hem birincil hem de ikincil pekiştireçler olabilir. Tüketilebilir olması onların yenilebilir olmasındandır. Örneğin bir kişi açıktığında yemek yemesi birincil pekiştireç olabilirken, cips türü şeyler yemesi yaşamı devam ettirmek için gerekli olmadığından ikincil pekiştireç olabilir.\n\nSosyal pekiştireçler, genellikle diğer insanlarla etkileşim yoluyla kazanılır. Sınıfta öğretmenin kullandığı gülümseme, onaylama, öğrencinin sırtını ya da kafasını okşama, iltifat etme türü davranışlar bu gruba girer.\n\nEtkinlik içerikli pekiştireçler, dışarı çıkma, oyun oynama, sinemaya gitme gibi bireyin yapmaktan hoşlandığı etkinliklerden oluşan pekiştirçlerdir. Premack ilkesi ile öğrenmede bu pekiştireçler kullanılır.\n\nDeğiştirilebilir pekiştireçler, diğer pekiştireçlerle değiştirilebilen ya da manevi değeri olan pekiştireçlerdir. Altın madalya, para ve notlar bu tür pekiştireçlere örnektir.\n\nSomut pekiştireçler ise oyuncak, tişört, sevilen bir eşya gibi kişi için değeri olan somut nesnelerdir.\n\nHangi pekiştireç olursa olsun tüm pekiştireçlerin amacı bireyin davranışının tekrarlanmasına başka deyişle pekiştirilmesine hizmet etmektedir.",
+          "level": 3,
+          "start": 1160.424,
+          "end": 1291.899,
+          "duration": 131.475,
+          "tts_parts": 1,
+          "chars": 2330
+        },
+        {
+          "id": "c013",
+          "title": "Olumlu ve Olumsuz Pekiştirme",
+          "text": "Pekiştirme işlemi olumlu ve olumsuz olmak üzere iki türlüdür.\n\nOlumlu pekiştirme: Bireyin yaptığı bir davranışı takiben onun hoşuna giden bir uyarıcının verilmesi sonucu davranışın sıklığında artış olmasıdır. Örneğin, bir çocuğun odasını toplaması sonucu annesinin övgü dolu sözleri çocuğun odasını toplama davranışını artıracaktır. Ödevini zamanında getiren bir öğrencinin öğretmeni tarafından yüksek notla ödüllendirilmesi öğrencinin ödevini zamanında getirme davranışını artıracaktır. Bu örneklerde olduğu gibi olumlu pekiştirmede bireyin istenilen tepkilerinin tekrarlanması için davranış sonrasında birey için olumlu bir uyarıcı verilir. Bu uyarıcıya olumlu pekiştireç diğer adıyla ödül denir ve davranışı güçlendirmektedir.\n\nOlumsuz pekiştirme: Bireyin yaptığı davranış sonucu onun için hoş olmayan bir uyarıcı ortamdan çıkarılarak yapılan davranışın sıklığında artış meydana gelmesidir. Örneğin, öğrencinin öğretmenin azarlamasından kaçınmak için ödevini zamanında götürmesidir. Bu örnekte öğretmenin azarlaması öğrenci için olumsuz bir uyarıcıdır. Öğrenci ödevini zamanında götürme davranışı ile bu olumsuz uyarıcıdan kurtulmaktadır. Öğrenci yaptığı bu davranış sonucu olumsuz bir uyarıcıdan kurtulduğu için ödevini zamanında götürme davranışı süreklilik kazanacaktır. Olumsuz pekiştirme çoğu zaman ceza ile karıştırılmaktadır. Oysa ceza davranışın sıklığını azaltırken olumsuz pekiştirme ise davranışın sıklığını artırmaktadır. Olumsuz pekiştirmenin olumlu pekiştirmeden farkı ise olumlu pekiştirmede yapılan davranış sonrası bireyin hayatına olumlu bir uyarıcı girerken olumsuz pekiştirmede ise hayatından olumsuz bir uyarıcı çıkmaktadır. Her iki pekiştirmenin ortak noktası ise yapılan davranışın tekrarlanma sıklığını artırmalarıdır.\n\nTablo 8.1 Olumlu ve olumsuz pekiştirme arasındaki ilişki\n\nOlumlu p, m Davranış için ekiştirme Ders çalışma, Sonuç için Öğrenci çalıştığında öğretmen onay verir, Davranıştaki değişiklik için Öğrencinin ders çalışma sıklığı artar. Olumsuz p, m Davranış için ekiştirme Ders çalışma, Sonuç için Öğrenci çalıştığında öğretmenin olumsuz tepkisinden kurtulur, Davranıştaki değişiklik için Öğrencinin ders çalışma sıklığı artar.\n\nUnutmamak gerekir ki, hem olumlu hem de olumsuz pekiştirme organizmanın hoşuna giden bir etki yaratır ve davranışın tekrar ortaya çıkma olasılığını artırır. Pekiştireçler yoluyla birey istendik ve istenmedik davranışlar öğrenebilir. Bu nedenle pekiştireçler çok dikkatli kullanılmalı ve doğru davranışlar pekiştirilmelidir.",
+          "level": 3,
+          "start": 1292.799,
+          "end": 1431.713,
+          "duration": 138.914,
+          "tts_parts": 1,
+          "chars": 2550
+        },
+        {
+          "id": "c014",
+          "title": "Pekiştirme Tarifeleri",
+          "text": "Pekiştirmenin nasıl ve ne zaman yapılacağını bildiren yönergelere ise pekiştirme tarifeleri denmektedir ve pekiştirme tarifeleri genel olarak kendi içinde ikiye ayrılmaktadır:\n\nPekiştirme Tarifeleri\n\nI. Sürekli Pekiştirme II. Aralıklı Pekiştirme\n\n1. Zaman Aralıklı Pekiştirme\n\na. Sabit zaman aralıklı pekiştirme\n\nb. Değişken zaman aralıklı pekiştirme\n\n2. Oran Aralıklı Pekiştirme\n\na. Sabit oranlı pekiştirme\n\nb. Değişken oranlı pekiştirme\n\nI. Sürekli Pekiştirme: Her doğru davranıştan hemen sonra pekiştirme yapılmasıdır. Yaş düzeyi küçükse ve yeni bir davranış öğrenilirken davranış öğrenilinceye kadar bu pekiştirecin kullanılması en uygundur. Sürekli pekiştirmenin devamlı kullanılması bireyi özellikle de küçük yaş gruplarındaki çocukları rüşvete alıştırması da dezavantajlı yönüdür. Çocuğa odasını düzenleme, programlı ders çalışma, her gün dişlerini fırçalama, okuma yazmayı öğrenme davranışları öğrenilinceye kadar her yapılan davranıştan sonra ödül verilerek bu pekiştirme tarifesi uygulanabilir.\n\nII. Aralıklı Pekiştirme: Hayatımız boyunca her gün bir çok davranış öğrenebilmekteyiz. Bu nedenle her davranıştan sonra bireyin sürekli pekiştirilmesi mümkün değildir. Bu nedenle her davranıştan sonra değil de belli davranış sayısını ve belli zaman aralıklarını esas alarak yapılan pekiştirmeye aralıklı pekiştirme denir. Pekiştireç çok sık verilirse değerini yitirir ve pekiştireç olma özelliğini kaybeder. Bu nedenle pekiştireçler çoğunlukla belli aralıklarla verilir.\n\nİki tür aralıklı pekiştirme vardır:\n\n1. Zaman Aralıklı Pekiştirme: Pekiştirmeler zamana bağlı olarak yapılır. İki türlü zaman aralıklı pekiştirme yapılır. Bunlar, sabit zaman aralıklı pekiştirme ve değişken zaman aralıklı pekiştirmedir. Aralık kavramı ile pekiştirme için geçmesi gerekli olan zaman ifade edilir. Sabit zaman aralıklı pekiştirme, belli zaman aralıkları ile yapılan pekiştirmedir. Memurların her otuz günden sonra maaş almaları, yılın belli aylarında tatile gitmeleri, kırkbeş dakikadan sonra tenefüse çıkmak. Değişken zaman aralıklı pekiştirme tarifesinde ise zaman değişkendir. Değişken zamanlarda yapılan pekiştirmedir. Bazen haftada bir, bazen haftada iki, bazen de iki haftada bir gelen quizler bu pekiştirme tarifesine örnektir. Yıl içinde yapılacak quiz sayısı bellidir. Ama ne zaman yapılacağı belli değildir.\n\n2. Oran Aralıklı Pekiştirme: Pekiştirme orana yani yapılan davranışa bağlı olarak verilir. İki türlü oran aralıklı pekiştirme yapılır. Bunlar sabit oranlı pekiştirme ve değişken oranlı pekiştirmedir. Oran kavramı pekiştirme alacak davranışın sayısını ifade eden bir kavram olarak kullanılmaktadır. Sabit oranlı pekiştirme, belli orandaki davranış pekiştirilir. Bir terzinin her on parça üründen sonra prim alması, her beş doğru sorudan sonra tam not verilmesi bu pekiştirme türüne örnektir. Değişken oranlı pekiştirme tarifesinde değişen sayılardaki tepkiler pekiştirilir. Kumar makinaları, kumar oyunu, milli piyango bileti almak bu pekiştirme türüne örnektir.",
+          "level": 2,
+          "start": 1432.613,
+          "end": 1608.879,
+          "duration": 176.266,
+          "tts_parts": 1,
+          "chars": 3006
+        },
+        {
+          "id": "c015",
+          "title": "Pekiştireçlerin Etkili Biçimde Kullanılması İçin Dikkat Edilmesi Gereken Durumlar",
+          "text": "Pekiştirmenin amacı, istenen davranışın tekrar edilme sıklığını artırmaktır. Bazen pekiştireç kullanılırken bazı hususlara dikkat edilmediğinde istenilen amaca ulaşılamamaktadır. Davranış pekiştirilirken dikkat edilmesi gereken noktalar şunlardır:\n\n- Pekiştireç mutlaka doğru davranışı takip etmelidir. Pekiştireç hangi davranışın arkasından verilirse o davranışın ortaya çıkma sıklığını artırır. Örneğin sınıfta söz almak istediğini göstermeden, arkadaşlarının sözünü keserek konuşan bir öğrenci, öğretmen tarafından dinlenirse, öğrenci bu tür davranışları tekrar edecektir.\n\n- Birey, pekiştireci hangi davranışın sonucunda aldığını farketmelidir. Bunu sağlamak için pekiştirecin doğru davranıştan hemen sonra verilmesi gerekir. Aradan zaman geçtiyse, bireye verilen pekiştirecin hangi davranış sonucu verildiği açıklanmalıdır.\n\n- Davranış değişikliği meydana getirmek için mümkün olduğunca olumlu pekiştireç kullanılmaya çalışılmalıdır. Ayrıca pekiştirecin verildiği durumda öğrenciyi etkileyen diğer uyarıcılar da göz önünde bulundurulmalıdır. Örneğin derste sıkılan bir öğrenciyi gürültü yapıyor diye sınıftan atan bir öğretmen, öğrencinin davranışını cezalandırmaktan çok pekiştirmiş olur.\n\n- Pekiştireçlerin değeri bireyden bireye değişir. Bir çocuk için yüksek not önemli bir pekiştireçken, sınıfta kalmaya niyetli bir öğrenci için hiçbir anlam ifade etmeyebilir. Pekiştireçler, öğrencilerin ihtiyaçlarına, yaşlarına, sosyal çevrelerine göre değişmektedir.\n\n- Pekiştirecin ne olacağının yanı sıra, ne zaman verileceği de önem taşımaktadır. Pekiştireç, yeni ve öğrenilmesi güç davranışların kazandırılmasında daha sık verilmelidir. Davranış öğrenildikten sonra pekiştireçlerin azaltılması daha etkili olacaktır.",
+          "level": 2,
+          "start": 1609.779,
+          "end": 1707.709,
+          "duration": 97.93,
+          "tts_parts": 1,
+          "chars": 1806
+        },
+        {
+          "id": "c016",
+          "title": "Premack İlkesi (Büyükanne Kuralları)",
+          "text": "Olumlu davranışı güçlendirmek, sıklığını artırmak için yapılan farklı türde bir olumlu pekiştirme yöntemidir. Bu pekiştirme yönteminde kazandırılmak istenen tepki de, ödül olarak verilen pekiştireçler de davranıştır. Bu yöntemi kullanabilmek için bireye kazandırılmak istenen davranışı ve yapmaktan hoşlandığı davranışı bilmemize gerek vardır. Bu pekiştirme yönteminin kaşifi David Premack’a göre, çok sık görülen (tercih edilen) davranış pekiştireç olarak kullanılarak, az gösterilen (tercih edilmeyen) davranış ortaya çıkarılmaya çalışılır. Örneğin, oyuncaklarını toplatmayı öğretmek istediğimiz çocuğa yapmaktan hoşlandığı oyun oynamak gibi bir etkinliği ödül olarak kullanarak “Oyuncaklarını toplarsan oyun oynayabilirsin” diyerek bu pekiştirme yöntemini kullanabiliriz.",
+          "level": 2,
+          "start": 1708.609,
+          "end": 1751.245,
+          "duration": 42.636,
+          "tts_parts": 1,
+          "chars": 828
+        },
+        {
+          "id": "c017",
+          "title": "Simgesel Ödülle Pekiştirme",
+          "text": "Davranış değiştirmek amacıyla kullanılan diğer bir yöntem de, simgesel ödülle pekiştirmedir. Bu yöntemde çocuğa şeker, oyuncak, sokağa çıkma izni gibi doğrudan doğruya ihtiyacını karşılayacak bir ödül yerine, yıldız, puan, oyuncak, para vb. simgesel ödüller verilir. Çocuk bu simgesel ödülleri toplayarak daha sonra gerçek ödüle dönüştürür. Simgesel ödülle pekiştirme, okulda özellikle yavaş öğrenen ve özürlü çocuklarda, akademik ve sosyal davranışların geliştirilmesinde etkili bir biçimde kullanılabilir. Örneğin tuvalet eğitimi için olgunlaşma yaşını geçen ama yatağını ıslatan çocuğa altını ıslatmamasını öğretmek için, çocukla birlikte bir program hazırlanır. Çocuğa, duvardaki panoya her sabah kuru kalktığında bir gülen yüz asılacağı, haftada beş gülen yüz asılırsa bir yıldız alacağı, ayda dört yıldız aldığında ise en çok sevdiği barbi bebek alınacağı söylenir. Simgesel ödüllerden yararlanılarak çocuğa istenilen davranış kazandırılır.",
+          "level": 2,
+          "start": 1752.145,
+          "end": 1806.624,
+          "duration": 54.479,
+          "tts_parts": 1,
+          "chars": 997
+        },
+        {
+          "id": "c018",
+          "title": "Simgesel Ödülle Pekiştirmede Dikkat Edilecek Noktalar",
+          "text": "Simgesel ödülle pekiştirme, bir program çerçevesinde düzenlenir. Program hazırlanırken aşağıdaki işlemlerin yapılması gerekir:\n\n- Öncelikle değiştirilmek istenilen davranışların belirlenmesi gerekir. Programın başarıya ulaşması için öncelikle bireyde hangi davranışların değiştirilmesi istendiğine karar verilmesi gerekir. Bu amaçla bireyin davranışları incelenir ve bu davranışlardan istenen ve istenmeyenler belirlenir.\n\n- Değiştirilecek davranışlar belirlendikten sonra simgesel ödülün ne olacağına ve her davranışın karşılığında kaç simge verileceğine öğrencilerle birlikte karar verilir. Simgesel ödül, öğrencinin adına açılan bir kartona yıldız çizme ya da yapıştırma, boncuk verme, renkli kartonlardan yapılmış küçük çiçek figürleri vb. olabilir.\n\n- Simgeler belirlendikten sonra elde edilen simgelerin nasıl harcanacağına, yani birincil pekiştireçlerin neler olacağına ve bunların kaç simgeye bedel olduğuna karar verilmesi gerekir. Pekiştireçler seçilirken öğrencinin ihtiyaç ve tercihleri göz önünde bulundurulmalıdır. Pekiştireçlerin bedeli, çocuk için çekiciliğine göre, çocukla birlikte belirlenmelidir.",
+          "level": 2,
+          "start": 1807.524,
+          "end": 1871.233,
+          "duration": 63.709,
+          "tts_parts": 1,
+          "chars": 1188
+        },
+        {
+          "id": "c019",
+          "title": "Ceza",
+          "text": "Ceza, davranışı azaltmak ya da baskılamakla özdeştir. Ceza, istenmeyen bir davranışın tekrarlama olasılığını azaltmak için davranış sonrası olumsuz bir uyarıcı verilmesi ya da onun için olumlu bir uyarıcının ortamdan geri çekilmesidir. Ceza sonucu olumsuz bir uyarıcı da verilse olumlu bir uyarıcı da geri alınsa birey için hoş olmayan bir durum yaratır. Ceza, bireye ne yapmaması gerektiğini söyler. Cezayı izleyen davranışın gelecekte aynı şartlarda tekrarlama sıklığı azalır.\n\nCezanın I. tip ve II. tip olmak üzere iki türü vardır.",
+          "level": 2,
+          "start": 1872.133,
+          "end": 1904.351,
+          "duration": 32.218,
+          "tts_parts": 1,
+          "chars": 556
+        },
+        {
+          "id": "c020",
+          "title": "I. Tip Ceza",
+          "text": "Bireyin yaptığı olumsuz bir davranış sonucu onun hoşuna gitmeyen bir uyarıcıya maruz kalmasıdır. Örneğin, sınıfta konuşan bir öğrenciye öğretmenin kızması, takımda iyi performans göstermeyen sporculara antrenörün fazladan şınav çektirmesi, yardım istediğiniz bir kişinin sizi azarlaması bu tip cezaya örnektir. Yapılan davranış sonucu kişinin hayatına olumsuz bir uyarıcı girdiği için davranışın tekrarlama olasılığı azalacaktır.",
+          "level": 3,
+          "start": 1905.251,
+          "end": 1930.919,
+          "duration": 25.667,
+          "tts_parts": 1,
+          "chars": 458
+        },
+        {
+          "id": "c021",
+          "title": "II. Tip Ceza",
+          "text": "Bireyin yaptığı olumsuz bir davranış sonucu onun için hoş olan bir uyarıcıdan mahrum bırakılmasıdır. Örneğin, odasını toplamayan çocuğa oyun oynamanın yasaklanması, yemek yemeyen bir çocuğa tatlının verilmemesi bu tür cezaya örnektir.\n\nCezanın etkili olabilmesi için uygun bir şekilde kullanılması gerekir. Öncelikle ceza olumsuz davranıştan sonra uygulanmalıdır. Çocuklar yaptıklarının yanlış olduğunu anlamaları için yanlış davranıştan sonra hemen cezalandırılmalıdırlar. Ayrıca ceza zalimce değil ama yeterli etkiye sahip olmalıdır. Etkili ceza kesin ya da tutarlı olmalıdır.\n\nEdimsel koşullama ile öğrenmede istenilen davranışın öğrenilmesinde pekiştirme, istenmeyen bir davranışın söndürülmesinde görmezden gelme, yok sayma en etkili tekniktir. Sonraki adım olumsuz pekiştirmedir. Cezanın, davranış değişimi için kullanılması tercih edilmemektedir. Bu durumun bir çok sebebi vardır. İlki, ceza istenmeyen davranışı ortadan kaldırmaktansa sadece bastırmaktadır. Cezalandırılan kişi istenmeyen davranışı bir süre yapmaz ama cezalandıran kişinin olmadığı başka bir zaman tekrar o davranışı gösterebilir. İkincisi, ceza nahoş duygular uyandırdığı için öfkeye yol açmakta ve öfkeli insanlar genellikle saldırgan ve düşmanca davranışlar gösterebilmektedirler. Ceza, cezalandırılan davranışın yerine öğretmek istediğimiz davranışın kazanılmasını engelleyebilmekte ya da geciktirebilmektedir. Ayrıca ceza istenmeyen saldırgan davranışlar için de olumsuz model olabilir.\n\nTablo 8.2 I. tip ve II. tip ceza arasındaki ilişki\n\nTip Ceza, Davranış için Takımda kötü oynadığı için, Sonuç için Antrenör fazladan şınav çektirir, Davranıştaki değişiklik için Oyuncunun kötü oynama davranışının sıklığı azalır. Tip Ceza, Davranış için Odasını toplamadığı için, Sonuç için Oyun oynamasına izin verilmez, Davranıştaki değişiklik için Öğrencinin odasını toplamama davranışı azalır.",
+          "level": 3,
+          "start": 1931.819,
+          "end": 2042.734,
+          "duration": 110.915,
+          "tts_parts": 1,
+          "chars": 1906
+        },
+        {
+          "id": "c022",
+          "title": "Sönme",
+          "text": "Sönme edimsel koşullamada da gerçekleşir. Edimsel koşullamada sönme, pekiştirmenin sona erdirilmesi sonucunda ortaya çıkar. Ancak pekiştireç kesildikten sonra davranışın sıklığında ani bir davranış azalmamakla birlikte artış gözlenmektedir.\n\nEdimsel koşullamada davranışın söndürülmesinin ne kadar kolay ya da zor olacağı çeşitli faktörler tarafından etkilenmektedir. Bunlar, ilk öğrenme için harcanan zaman, öğrenmenin gerçekleştiği ortamın çeşitliliği, davranışın karmaşık ya da basit oluşu, kullanılan pekiştireç tarifeleridir. Davranışın öğrenilmesi için uzun zaman harcanmışsa davranışda o kadar güçlü öğrenilir. Örneğin bir köpeğe oturup kalkmasını öğretmek için uzun zaman harcanmışsa bu davranışı söndürmekte o kadar uzun sürmektedir. Ayrıca öğrenmenin gerçekleştiği ortam ne kadar çeşitli ise davranışın söndürülmesi de o kadar zor olur. Örneğin farenin yiyecek elde etmek için bir değil bir çok yolu öğrenirse bu davranışı söndürmekte zorlaşacaktır. Karmaşık davranışlar da basit olanlara göre daha uzun sürede söndürülmektedir. Çünkü karmaşık davranışlar pek çok davranışın birleşiminden oluşan komplek davranışlar haline gelmektedir. Bu davranışların söndürülmesi için her bir parçanın söndürülmesi gerekmektedir. Ayrıca davranışın öğrenilmesinde kullanılan aralıklı pekiştirmeler de o davranışın söndürülmesini zorlaştırır.",
+          "level": 3,
+          "start": 2043.634,
+          "end": 2118.315,
+          "duration": 74.681,
+          "tts_parts": 1,
+          "chars": 1359
+        },
+        {
+          "id": "c023",
+          "title": "Karşılık Vermeme",
+          "text": "Bazen organizmanın davranışından sonra ne ödül ne de ceza verilmesi yani davranışın görmezlikten gelinmesi uzun vadede davranışın sönmesini sağlamada önemlidir. Görmezden gelme, değişmesini istediğimiz davranıştan sonra ceza yerine kullanılabilecek etkili bir uygulamadır. Çocuk öğretmeninin dikkatini çekmek için sınıfta dolaştığında çocuk görmezden gelinir. Çocuk öğretmenin dikkatini çekemediğini anlayınca yerine oturacaktır.",
+          "level": 3,
+          "start": 2119.215,
+          "end": 2143.976,
+          "duration": 24.761,
+          "tts_parts": 1,
+          "chars": 463
+        },
+        {
+          "id": "c024",
+          "title": "Genelleme ve Ayırt etme",
+          "text": "Edimsel koşullamada genelleme, öğrenilmiş davranışın başka ortamlarda da genellenmesidir. Örneğin çocuğun annesinden ağlayarak bir şey elde etmeyi öğrenmişse okula gittiğinde de öğretmeninden bir şey istemek için aynı tepkiyi kullanacaktır. Eğer bir şey elde etmek için ağlama davanışı okulda da pekiştirilirse davanış daha güçlü bir şekilde devam edecektir.\n\nAyırt etme ise bir ortamda işe yarayan bir davranışın başka ortamda işe yaramaması sonucu o davranışın sadece pekiştirildiği ortamda kullanılmasıdır. Aynı örnek üzerinde konuşursak, çocuğun ağlama davranışı evde pekiştirilirse evde her istediğini elde etmek için ağlayacaktır. Okulda aynı davranışın pekiştirilmediğini gördüğünde ise okulda bir şey elde etmek istediğinde ağlamayacaktır.",
+          "level": 3,
+          "start": 2144.876,
+          "end": 2185.251,
+          "duration": 40.376,
+          "tts_parts": 1,
+          "chars": 788
+        },
+        {
+          "id": "c025",
+          "title": "Edimsel Koşullamanın Öğrenmeye Katkısı",
+          "text": "Edimsel koşullama, evde, işte, okulda ve sporda bir çok davranışın öğrenilmesinde etkilidir. Evde çocukların kendi başına giyinebilme, dişlerini düzenli fırçalama gibi öz bakım becerileri, yatağını düzeltme, odasını düzenli tutma, ödevlerini yapma gibi pek çok davranışın öğrenilmesinde kullanılabilir.\n\nOkulda ise okulu ve öğretmeni sevdirme, yazı yazma ve okumayı öğrenme, düzenli ders çalışma, temizlik alışkanlığı gibi davranışların öğrenilmesinde edimsel koşullama ilkeleri kullanılabilir. Özellikle öğretmenlerin öğrencilere istendik davranışlar kazandırmak ve sürdürmek için kızarmış elma sembolleri, kurdeleler, sembolik uyarıcılar edimsel koşullama ilkeleri sayesinde gerçekleşmektedir. Ödüllendirmenin dışında saldırganlık gibi istenmeyen davranışların bastırılmasında cezalar verilmesi, istenmeyen davranışların söndürülmesinde görmezden gelinmesi de edimsel koşullama ilkeleridir.\n\nİş yerinde iş verenin onayı, maaşlar, ikramiyeler, plaketler çalışanın güdülenmesi için kullanılan edimsel koşullama ödülleridir.\n\nNuray Senemoğlu’nun (2005) Gelişim Öğrenme ve Öğretim kitabında öğrenme kuramları ile ilgili ayrıntılı bilgiye ulaşabilirsiniz.",
+          "level": 2,
+          "start": 2186.151,
+          "end": 2250.585,
+          "duration": 64.434,
+          "tts_parts": 1,
+          "chars": 1215
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "SOSYAL BİLİŞSEL ÖĞRENME YAKLAŞIMI",
+      "start": 2252.185,
+      "end": 2934.449,
+      "chunks": [
+        {
+          "id": "c026",
+          "title": "SOSYAL BİLİŞSEL ÖĞRENME YAKLAŞIMI",
+          "text": "Albert Bandura tarafından 1970’lerde geliştirilen sosyal-bilişsel öğrenme kuramı bir yönüyle davranışçı bir yönüyle ise bilişsel eğilimli bir kuramdır. Bu kuram, insanların sadece kendi deneyimlerinden öğren-mediklerini, başkalarının yaptıklarını gözlemleyerek te öğrenebildiklerini vurgulamaktadır. Sosyal bilişsel öğ-renmeye, gözleyerek öğrenme, model olma yoluyla öğrenme ve dolaylı öğrenme gibi isimler verilmektedir. Sosyal bilişsel öğrenme kuramına göre öğrenme, başkalarının davranışlarını gözlemleme, taklit etme sonucu gerçekleşmektedir. Gözlem yoluyla öğrenme, bireyin kendi yaşantıları sonucu değil, başkalarının davranışlarını izleyerek bir şeyler öğrenmeyi konu edinmektedir. Birey, her ne kadar gözlemlenen davranışlarla öğrense de gözlemlediği bilgiyi, bilişsel işlemden geçirerek daha detaylı bir şekilde işlemektedir. Gözlem yoluyla öğrenme basit bir taklitten çok karmaşık bir süreçtir.\n\nResim 8.3\n\nAlbert Bandura (1925-)\n\nAlbert Bandura bir sandalyede otururken görülür.\n\nBu yaklaşım, öğrenmenin davranışçı öğrenme yaklaşımlarında olduğu gibi bizzat kendi yaşantılarımız olmadan da taklit ve gözlem yaparakda öğrenebileceğimizi savunmaktadır. Özellikle bebekler ve çocuklar davranışlarının büyük kısmını gözlem yoluyla öğrenmektedirler. Örneğin, babasını traş olurken izleyen çocuğun da traş olması, diş fırçalarken gören çocuğun da dişlerini fırçalaması bunlara örnektir. Araştırmalar, taklit etmenin beyin fonksiyonlarında ayna nöron denilen hücrelerde öğrenme adına uyarılma olduğunu göstermektedir. Birini bir şey yaparken izlediğimizde de ayna nöronların aynı davranışı yaparkenki kadar uyarıldığını vurgulamaktadırlar. Örneğin birini kusarken izlediğimizde de biz kusmuş gibi beynimiz aktif olmaktadır. Beyin görüntüleri de olayı yaşamadan ayna nöronların aktive olduğunu göstermektedir. Örneğin ağrı çeken yakınını izleyen kişinin beynindeki ayna nöronların, ağrıyı yaşayan kadar etkin olduğunu ancak ağrı duyusunun hissedilmediğini göstermektedir.\n\nResim 8.4\n\nAğrı duyusunu yaşayan ve empati kuran kişilerin beyin görüntüleri\n\nAlzheimer hastalığının ilerlemiş evresini göstermek için iki beyin görüntüsü yan yana verilmiştir.\n\nSosyal duygusal öğrenme ile sadece tavırlar, tutumlar, duygu ve kişilik özellikleri değil aynı zamanda korkular, kaygılar ve kötü alışkanlıklar da öğrenilir. Örneğin çocukların hayatında anne-babalar önemli modeller olduğundan çocuklar pek çok davranışı onların söylediklerinden değil de davranışlarından öğrenirler. Annebabası sigara içen çocukların da sigara içmesi bu öğrenmeye örnektir.",
+          "level": 1,
+          "start": 2252.185,
+          "end": 2393.572,
+          "duration": 141.387,
+          "tts_parts": 1,
+          "chars": 2653
+        },
+        {
+          "id": "c027",
+          "title": "Sosyal Bilişsel Öğrenme Süreçleri",
+          "text": "Bandura (1986), sosyal bilişsel öğrenme sürecini dikkat etme, hafızaya alma, taklit etme ve güdülenme olmak üzere dört temel aşamada incelemektedir. Bu aşamaların oluşum süreçleri şu şekildedir.\n\n1. Dikkat Etme Süreci (Attention): Dikkat sürecinde birey, modelin davranışını öğrenmeden önce dikkatini modelin davranışına yöneltir. Modelin davranışları izlenmeden modelden herhangi bir şeyi öğrenilmesi mümkün olmamaktadır. Bireyin algı kapasitesi dikkat sürecini etkileyecektir. Duyu organlarının yeterliliği, bireyin geçmiş pekiştireç yaşantıları, modelin özellikleri dikkatin hangi davranışa yöneleceğini etkileyecektir. Bir çok hayvandan korku sonradan öğrenilir. Çocuk örümcekten korkan ve aşırı tepki gösteren bir yetişkini izlediğinde korkuyu öğrenir.\n\n2. Hafızaya Alma Süreci (Memory): Bu süreçte, gözlenen davranışlarla ilgili semboller kodlanır ve bu kodlamalar bilişsel olarak örgütlenir. Gözlem yoluyla elde edilen bilginin işe yaraması için hatırlanması gerekecektir. Olaylar hafızada sözel ve görsel imgelerin şeklinde olmaktadır. Bilgiler bilişsel olarak depolandıktan sonra zihinsel olarak canlandırılabileceği, prova edilebileceği ve böylece geliştirilebileceği kabul edilmektedir Bu esnada gözlenen davranışlar hafızaya transfer edilir. Daha sonra tekrar edilir. Örneğin örümcek korkusu olan kişi örümcek korkusunu yenmek için aldığı eğitimlerde, ondan korkmayan bir kişinin davranışlarını izler. O kişinin örümceğe korkusuzca yaklaşmasını ve eline almasını izler ve davranışları hafızaya alır.\n\n3. Taklit Etme Süreci (İmitation): Taklit etme süreci, bilişsel olarak depolanan bilginin prova yapılmasıdır. Birey gözlem yoluyla bilişsel olarak bir çok bilgiyi öğrenebilir, ancak gelişim seviyesindeki yetersizlik, organlardaki hasar veya hastalık gibi çeşitli nedenlerden dolayı bu bilgiyi davranışa dönüştüremeyebilir. Bandura’ya göre uygun davranışı göstermek için bireyin fiziksel özellikleri uygun olsa bile, gözlemci modelin davranışını gösterebilmek için zihinsel olarak prova yapması gerekir. Bu süreçte gözlemci kendi davranışını modelin davranışıyla karşılaştırır. Kendi davranışı ile modelin davranışına benzer davranışı elde edinceye kadar çalışır. Hatırlama süreci burada gözlemcinin kendi kendisini gözleyip, davranışını düzeltmesine temel olmaktadır. Örneğin örümcek korkusunu yenmek için örümceği korkusuzca eline alan kişinin davranışlarını kendi kendine prova eder.\n\n4. Güdülenme Süreci (Motivation): Bireyin gözleyerek elde ettiği bilgiyi ihtiyaç duyduğunda davranışa dönüştürmesi için güdülenmesi gerekmektedir. Öğrenilen bilgi ihtiyaç duyulana kadar kullanılmadan kalır. Örneğin örümcek korkusunu yenmesi için kişinin motive olması gerekir. Bu kişi kamp yapmayı seviyorsa ve kampa gidecekse gözlemleyerek öğrendiği davranışları daha kolay gerçekleştirebilecektir.\n\nBandura, sosyal-bilişsel öğrenme yaklaşımıyla davranışçılardan sonra öğrenmede bilişsel süreçlerin önemine değinmiştir.",
+          "level": 2,
+          "start": 2394.472,
+          "end": 2558.611,
+          "duration": 164.139,
+          "tts_parts": 1,
+          "chars": 3000
+        },
+        {
+          "id": "c028",
+          "title": "Sosyal Bilişsel Öğrenme Kuramının Temel Kavramları",
+          "text": "Sosyal- bilişsel öğrenme dolaylı öğrenme olduğundan, kuramın temel kavramları da dolaylıdır. Bandura’ya göre öğrenmeyi etkileyen dolaylı kavramlar, dolaylı pekiştirme, dolaylı ceza, dolaylı güdülenme, dolaylı duygusallıktır.\n\nDolaylı Pekiştirme: Modelin yapmış olduğu davranışların ödüllendirilmesi, gözlemleyenin o davranışı taklit etmesini güçlendirmektedir. Sınıfta öğretmenin istendik davranışı gösteren öğrencileri övmesi diğer öğrencileri, istendik davranışı yapmaları yönünde cesaretlendirir. Örneğin sınıfta parmak kaldırarak konuşan çocuklara öğretmenin söz vermesi üzerine diğer çocuklarda da pekiştirme almadıkları halde parmak kaldırma davranışları artacaktır.\n\nDolaylı Ceza: Modelin istenmeyen davranışı sonucu cezalandırılması, gözleyenin o davranışı yapma eğilimini azaltır veya ortadan kaldırır. Bu durum, özellikle bir gruptaki, bir toplumdaki bireylerin kurallara uymalarını sağlama ve istenmeyen davranışlarını engellemede önemli bir role sahiptir. Örneğin sınıfta kopya çektiği için öğretmeni tarafından cezalandırılan arkadaşını gören öğrenci o hatalı davranışı tekrar etmeme eğiliminde olacaktır. Gözlemler, dolaylı cezanın olumsuz davranışların bırakılmasında çok etkili olmadığını göstermektedir. Örneğin, sigara içme davranışının kanser, ölüm riski gibi pek çok olumsuz durumla sonuçlanmasına rağmen insanların bu alışkanlıklarından vazgeçme oranlarında büyük değişiklik olmadığı görülmektedir. Bunun nedeni ise dolaylı cezanın kaybedenlerle ilişkilendirildiği ve kimsenin kendini kaybeden olarak tanımlamak istemediği için dolaylı cezanın etkili olmadığı ifade edilmektedir.\n\nDolaylı Duygusallık: Bu kurama göre sadece davranışlar değil duygularda gözlemleyerek öğrenilmektedir. Örneğin evde bir fare gördüğünde çığlık atarak koltuğun üstüne çıkan anne, onu gözlemleyen çocuğu için farenin korkulacak bir hayvan olduğu kanaatinin oluşmasına neden olur.\n\nDolaylı Güdülenme: Gözlenen davranışlar, bireyi sadece bilgilendirmez, aynı zamanda onu elde etmeye de güdüler. Ancak, gözlenen davranış, değer verilen bir ürünle sonuçlanırsa, gözleyen kişi o davranışı yapmak için istek duyar. Örneğin araba kullanmayı gözlemleyerek öğrendiğimizde, çok acil durumda araba kullanmamız gerektiğinde yada araba kullanmanın saygınlığımızı artırdığına inandığımızda öğrendiklerimizi davranışa geçiririz. Bu durum dolaylı güdülenme ile açıklanabilir\n\nModellerden Öğrenme: Sosyal öğrenme kuramının en önemli öğesi modeldir. İnsanların bir davranışı öğrenebilmeleri için, o davranışın başkaları tarafından nasıl yapıldığını görmeleri gerekmektedir. Çocuklar için anne-baba, komşular, arkadaşlar, öğretmenler, televizyon en iyi modellerdir. Araştırmacılar çocuklara kitap okuma, yardım etme, iletişim kurma gibi davranışları öğretmenin en iyi yolunun, öğretilmek istenen davranışı göstermek olduğunu belitmişlerdir. Örneğin çocuğunuzun kitap okumasını istiyorsanız evde kitap okuyan ebeveynlerin olması gerektiğini, yardımsever olmasını istiyorsanız yardım eden bireyleri görmeleri gerektiğini belirtmişlerdir.\n\nGözlem yoluyla olumlu davranışlar kadar olumsuz davranışlar da öğrenilmektedir. Özellikle saldırganlık gibi antisosyal davranışlar gözlem yoluyla öğrenilebilmektedir. Araştırmalar, aile içi şiddet yaşayan kişilerin de büyük oranda şiddet uyguladıklarını belirtmişlerdir. Saldırgan içerikli olumsuz davranışların öğrenilmesinde televizyon en önemli modeldir. Ülkemizde özellikle gençlerin ve çocukların bir günde televizyon karşısında geçirdikleri zaman oldukça fazla olduğundan, saldırgan içerikli dizi ya da filmlerden sonra toplumda bu tür davranışların görülme olasılığı oldukça yüksek olmaktadır.",
+          "level": 2,
+          "start": 2559.511,
+          "end": 2759.807,
+          "duration": 200.296,
+          "tts_parts": 1,
+          "chars": 3685
+        },
+        {
+          "id": "c029",
+          "title": "Sosyal Bilişsel Öğrenmeyi Etkileyen Faktörler",
+          "text": "Sosyal-bilişsel öğrenme gözleyerek öğrenmeyi vurguladığından, gözlemlenecek modelin, gözlemleyen kişinin ve gözlenilen davranışın özellikleri öğrenme açısından önemlidir.",
+          "level": 2,
+          "start": 2760.707,
+          "end": 2772.652,
+          "duration": 11.945,
+          "tts_parts": 1,
+          "chars": 233
+        },
+        {
+          "id": "c030",
+          "title": "Modelin Özellikleri",
+          "text": "Modelin sahip olması gereken bazı özellikler öğrenmeyi etkilemektedir. Modelin dikkat çekici, güvenilir, yetenekli, güçlü ve statü düzeyi yüksek olması davranışlarının taklit edilmesini kolaylaştıracaktır. Ayrıca modelin yaşı, cinsiyeti, karakteri gibi özellikler de yaptığı davranışların taklit edilmesini sağlamaktadır. Gözleyerek öğrenmede öğrenmeyi sağlayan sadece modelin davranışlarının sonuçları değil, aynı zamanda modelin özellikleri de öğrenmeyi etkilemektedir. Modelin özellikleri ne kadar gözlemcinin özelliklerine benzerse, gözlemci, modelin davranışına o kadar benzer davranış göstermektedir. Yaş açısından bakıldığında, insanlar genellikle kendi yaşlarına yakın modellerin davranışlarından etkilenirler ve kendilerine model alırlar. Cinsiyet açısından bakıldığında ise, insanlar kendi cinslerinin davranışlarını daha çok model alırlar. Karakter açısından, toplumda öne çıkmış iyi karakterli ve insan ilişkileri iyi olan kişilerin davranışları örnek alınır. Yüksek statülü modellerin davranışlarının daha çok model alındığı görülmektedir.",
+          "level": 3,
+          "start": 2773.552,
+          "end": 2831.728,
+          "duration": 58.176,
+          "tts_parts": 1,
+          "chars": 1089
+        },
+        {
+          "id": "c031",
+          "title": "Gözlemcinin Özellikleri",
+          "text": "Öz yeterlilik algısı sosyal-bilişsel öğrenmede önemlidir. Her gözlediğimiz davranışı model almayız. Örneğin olimpiyat oyunlarında altın madalya almış koşucuyu izledikten sonra onun davranışlarını taklit etmeye çalışmayız. Genellikle izlediğimiz başarılı kişilerin davranışlarını yapmak için öz yeterlilik algımız yüksekse taklit ederiz. Gözlemcinin öz yeterlilik algısının yüksek olması, kendine güvenmesi izlediği hangi davranışları model alacağını belirlemektedir. Öz yeterlilik algısı, bireyin bir davranışı yapabileceği konusunda kendine olan inancıdır. Birey, gözlemlediği kişinin davranışlarını taklit etmeden önce geçmişteki kendi başarı ve başarısızlıklarını düşünür, kendini başarılı kişi ile karşılaştırır ve kendi başarı şansını değerlendirir. Öz yeterlik yargıları dört temel kaynaktan elde edilen bilgilerden etkilenmektedir. Bu kaynaklar şunlardır:\n\n1. Bireyin doğrudan kendi yaptığı başarılı ya da başarısız etkinlikler sonucunda elde ettiği bilgiler,\n\n2. Dolaylı yaşantılar; bireyin kendine benzer başka kişilerin başarılı ya da başarısız etkinlikleri, bireyin aynı etkinlikleri kendinin de başarabileceğine ya da başaramayacağına ilişkin yargısını güçlendirir.\n\n3. Sözel ikna; bireyin başarabileceğine ya da başaramayacağına ilişkin teşvikler, nasihatlar, öğütler değişik ölçülerde öz yeterlik yargısını etkiler.\n\n4. Psikolojik durum; bireyin belli görevi başarma ya da başarısız olma beklentisi öz yeterlik algısını etkiler.",
+          "level": 3,
+          "start": 2832.628,
+          "end": 2915.244,
+          "duration": 82.616,
+          "tts_parts": 1,
+          "chars": 1491
+        },
+        {
+          "id": "c032",
+          "title": "Gözlmlenen Davranışın Özelliği",
+          "text": "İnsanlar basit davranışları karmaşık davranışlardan daha çok model alır. Gözlemci uygun olduğunu düşündüğü ve ödülle sonuçlanacak davranışları model alır. Değerli sonuçlar gözlemciyi güdüler. Gözlemci amaca ulaştırıcı model davranışa daha fazla dikkat çekerek onu öğrenme eğilimindedir.",
+          "level": 3,
+          "start": 2916.144,
+          "end": 2934.449,
+          "duration": 18.305,
+          "tts_parts": 1,
+          "chars": 334
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "BİLİŞSEL ÖĞRENME KURAMI",
+      "start": 2936.049,
+      "end": 2991.993,
+      "chunks": [
+        {
+          "id": "c033",
+          "title": "BİLİŞSEL ÖĞRENME KURAMI",
+          "text": "Öğrenmeyi açıklayan davranışçı yaklaşımlar 1900’lü yılların başından itibaren öğrenmede çevresel uyarıcıların rolüne vurgu yapmışlardır. Klasik koşullamaya göre öğrenme olabilmesi bir uyarıcı-tepki bağlantısıyla birlikte eşleşen bir uyarıcıya gerek vardır. Edimsel koşullamada ise davranışların tekrarı ya da sönmesi yine alınan uyarıcılara göre şekillenmektedir. Görüldüğü gibi davranışçı öğrenme yaklaşımlarında çevresel uyarıcılar olmadan öğrenme gerçekleşmemektedir. Bazı psikologlar, öğrenmenin gözlenebilir ve ölçülebilir davranışlarla açıklanabileceğini vurgularken bazı psikologlar ise dışarıdan görünemeyen içsel yaşantıların öğrenmede önemli olduğunu savunmuşlardır. Bilişsel kuramcılar öğrenmenin zihinsel süreçlerde, bilişsel yapıda meydana gelebileceğini savunarak dikkat, beklenti, düşünme ve hatırlama gibi zihinsel faaliyetlerin öğrenme sürecindeki önemine işaret etmektedirler.\n\nBu bölümde bilişsel öğrenme kuramlarından Bilgiyi İşleme Kuramına ilişkin bilgilere yer verilecektir.",
+          "level": 1,
+          "start": 2936.049,
+          "end": 2991.993,
+          "duration": 55.944,
+          "tts_parts": 1,
+          "chars": 1046
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "BİLGİYİ İŞLEME KURAMI",
+      "start": 2993.593,
+      "end": 3714.545,
+      "chunks": [
+        {
+          "id": "c034",
+          "title": "BİLGİYİ İŞLEME KURAMI",
+          "text": "Bilgiyi işleme kuramı, insanın dünyayı anlamada kullandığı zihinsel süreçleri inceleyen bir kuramdır. Bilgiyi işleme kuramı insanların öğrenme sürecini bilgisayar süreçlerine benzetmektedir. İnsan zihni bilgiyi alır, işler, biçim ve içeriğini değiştirir. Depolar gerektiği zaman geri getirir ve tepkiler üretir. Bazı farklar olmakla birlikte bilgisayarda da benzer süreçler yaşanmaktadır. Bilgiyi işleme kuramı temel olarak, “Yeni bilgi dışarıdan nasıl alınmaktadır?”, “Alınan bilgi nasıl işlenmektedir?”, “Bilgi uzun süreli olarak nasıl depolanmaktadır?”, “Depolanan bilgi nasıl geriye getirilip anımsanmaktadır?” gibi sorulara yanıt aramaktadır.\n\nŞekil 8.1\n\nBilgi işleme modeli, çevreden gelen uyarıcıların duyusal belleğe, ardından kısa süreli belleğe ve uzun süreli belleğe geçişini gösterir. Dikkat, tekrar, kodlama, geri çağırma ve unutma süreçleri oklarla gösterilmiştir.\n\nBilgiyi işleme kuramına göre öğrenme, duyu organları aracılığıyla dış çevreden alınan uyarıcıların beyinde işlenip, gerekenlerinin depolanıp ihtiyaç duyulduğunda tekrar hatırlanmasıdır.\n\nBilişsel öğrenmede iki tür yapı önemlidir. Bilgilerin depolandığı bellek türleri ve bellekler arası bilginin geçişini sağlayan bilişsel süreçlerdir. Bellekler bilgilerin depolanmasını, bilişsel süreçler ise bilginin bellekler arasında akışını sağlamaktadırlar.\n\nBilgiyi işleme kuramı iki temel öğe üzerinde durmaktadır. Bunlar;\n\nI. Bellek türleri. Bellek türleri üç temel yapıyı içerir;\n\na. Duyusal Kayıt\n\nb. Kısa Süreli Bellek\n\nc. Uzun Süreli Bellek\n\nII. Bilişsel süreçler’dir. Bunlar içsel zihinsel eylemlerdir;\n\n1. Algı\n\n2. Dikkat etme\n\n3. Yorumlama\n\n4. Anlama\n\n5. Hatırlama",
+          "level": 1,
+          "start": 2993.593,
+          "end": 3095.22,
+          "duration": 101.627,
+          "tts_parts": 1,
+          "chars": 1679
+        },
+        {
+          "id": "c035",
+          "title": "Bellek Türleri",
+          "text": "1. Duyusal Kayıt: Çevreden gelen uyarıcılar duyu organları yolu ile duyusal kayda gelirler. Duyu organlarına gelen uyarıcıların ilk algılandıkları bellektir. Bu bellekte veriler görsel, işitsel, dokunsal, tatsal ve koklama duyuları şeklinde depolanır. Duyusal kaydın içerdiği bilgi, özgün uyarıcının tam bir kopyasıdır. Görsel duyular, duygusal kayıt tarafından aynı fotoğraf gibi kısa bir süre için kodlanır. Aynı biçimde işitsel duyularda ses kalıpları olarak kodlanırlar. Öğenme olabilmesi için duyusal belleğe gelen bilgilerin kısa süreli belleğe aktarılması gerekir. Diğer belleklerde olduğu gibi duyusal bellekte de bilgilerin kalış süresi sınırlıdır. Bazı kuramcılar bilginin duyusal kayıtta kalış süresinin yarım saniyeden daha az olduğuna inanır.\n\nDuyusal Belllekte Bilgilerin Kalış Süresi: Diğer bazı kuramcılara göre ise, duyusal belleğin işitsel bilgi için dört saniye, görsel bilgi için ise yaklaşık bir saniye süren bir uyarıcının tam bir kopyasının tutulduğu bir bilgi deposu olduğunu söylemek mümkündür.\n\nDuyusal Belleğin Kapasitesi: Kapasitesi sınırsızdır; ancak sadece dikkat edilen sınırlı sayıdaki bilgi kısa süreli belleğe aktarılabilir. Duyusal kayıttan sonra bilgi diğer belleklere aktarılmazsa hatırlanamaz. Duyusal kayda gelen bilgilerin bir kısmı dikkat ve algı süreçleri ile kısa süreli belleğe gönderilir.\n\n2. Kısa Süreli Bellek: Dikkat edilen ve algılanan bilgi duyusal kayıttan kısa süreli belleğe geçirilir. Kısa süreli belleğe işleyen bellek de denir. Buradaki bilgi anlamlı hale gelmiştir. Bu aşamadaki bilgi, duyu organlarına gelen bilginin aynısı değil; düzenlenmiş, yeniden üretilmiş şeklidir. Örneğin, duyusal kayıtta “V” biçiminde olan bir bilgi, kısa süreli bellekte bağlama göre romen rakamıyla beş ya da “V” harfi olarak anlamlandırılır. Kısa süreli belleğin işlevi, duyusal kayıttan gelen bilgiyi kısa bir süre için depolamak ve gerekli zihinsel çalışmaları yapmak ve uzun süreli belleğe bilgiyi göndermektir.\n\nKısa Süreli Belleğin Kapasitesi: Kısa süreli belleğin kapasitesi sınırlıdır. Miller’e (1956) göre kısa süreli belleğin kapasitesi 7±2 (yedi artı-eksi iki) birim bilgiyi saklayabilecek kadardır. Bir seferde ne kadar bilgi gönderilirse gönderilsin kısa süreli bellek ancak yedi birimlik bilgiyi işleme tabi tutabilmektedir. Kısa süreli bellekte bilginin kalış süresi de ortalama 15-20 saniyedir. Daha fazla bilginin kısa süreli bellekte daha uzun süre kalması için Simon (1974) bilginin gruplandırılması gerektiğini önermektedir.\n\nGruplama: Bilginin küçük parçalarının ilişkili anlamlı bütünler haline getirilerek bilgi kapasitesinin artırılmasıdır. Örneğin, arkadaşımızın telefonda verdiği numarayı “5-3-2-2-5-4-3-”, şeklinde depolayabileceğimiz gibi “532-254-33-23” şeklinde de gruplandırabiliriz. Bilgiyi gruplandırarak yedi birimlik bilgiyi üç birim halinde de saklayabiliriz ve geriye dört birimlik daha bilgiye yer kalabilir.\n\nKısa Süreli Bellekte Bilginin Kalış Süresi: Kısa süreli bellekte bilginin kalış süresi zihinsel tekrar yapılmadığı sürece 2-30 saniye ile sınırlıdır. Bilginin kısa süreli bellekte 30 saniyeden daha fazla kalması için zihinsel tekrar yapılması gereklidir.\n\nZihinsel tekrar: Kısa süreli bellekteki bilgi tekrar edilerek bilginin kalış süresi uzatılabilir. Örneğin, telefon numarasını herhangi bir yere not etmeden sürekli içimizden tekrarlarsak bilginin 30 saniyeden daha fazla zaman hatırlanmasını sağlayabiliriz. Çocuğun, annesinin söylediği listeyi unutmaması için bakkala gidinceye kadar sürekli içinden tekrar etmesi ve bakkaldan istediklerini aldıktan sonra bilgiyi unutması bu sürece örnektir. Burada dikkat edilmesi gereken şey, zihinsel tekrar yapılırken kısa süreli bellek sadece tekrar edilen bilgi ile ilgilenirken başka bilgilerle ilgilenemez. Dolayısıyla öğrenme de gerçekleşemez.\n\nKısa süreli bellekte bilgi üç sürece tabii tutulabilir:\n\n1. Bilgiler tekrarlama yoluyla ve uygulamaya geçirilerek hemen davranışa dönüştürülebilir.\n\n2. Kodlama ve tekrar edilerek uzun süreli belleğe gönderilebilir.\n\n3. Hiçbir işleme tabii olmayan bilgi 30 saniyeyi geçince unutulabilir. Unutma ilk saniyelerde daha hızlıdır.\n\n3. Uzun Süreli Bellek: Bu bellek bilgilerin uzun süre depolandığı yerdir. Uzun süreli bellekte bilgiler görüntü ve ses olarak depolanır. Hatırlama buradaki bilgilerin gerektiği anda çağrılmasıyla oluşmaktadır. Hatırlama sorunu, yaşanıyorsa bu bilginin unutulduğu uzun süreli belleğin çalışmadığı manasına gelmez. Uzun süreli, bellekte bilgiler kaybolmaz, ancak bilgi uygun biçimde kodlanmamış ve uygun yere yerleştirilmemişse geri getirmede zorlukla karşılaşılır.\n\nUzun Süreli Belleğin Kapasitesi: Bu belleğin bilgi kapasitesi sınırsızdır. Zaman zaman beynimizin bilgilerle dolu olduğunu hissetsekte bilgilere daima yer vardır.\n\nBilgilerin Kalış Süresi: Uzun süreli belleğe aktarılan bilgiler uzun bir süre kalabilir.\n\nUzun süreli bellek süreli bellek (duration memory) ve işlemsel bellek olarak ikiye ayrılır. Süreli belleğin ise anısal ve anlamsal bellek olarak iki türü vardır.\n\nŞekil 8.2\n\nUzun süreli bellek işlemsel ve sözel bellek türlerine ayrılır. Sözel belleğin altında anısal ve anlamsal bellek bulunur.\n\nİşlemsel Bellek: Herhangi bir şeyin nasıl yapılacağı ile ilgili bilgilerin, işlemlerin depolandığı bellektir. İşlemsel belleğin oluşumu çok zaman alıcıdır, ancak bir kez meydana geldiğinde de güçlü bir kalıcılığa, hatırlanma özelliğine sahiptir. Örneğin, nasıl yüzüleceği, nasıl kayak yapılacağı, nasıl daktilo yazılacağı, nasıl araba kullanılacağı gibi bilgiler işlemsel bellekte depolanır. İşlemsel bellekte depolanan işlemlerin kalıcılığı ve otomatikleşmesi büyük ölçüde yapılacak alıştırmalara, tekrarlara bağlıdır. İşlem ne kadar çok tekrar edilirse, o derece otomatik ve pürüzsüz hale gelir. Böylece işlemin gerektiğinde uzun süreli bellekten geriye getirilmesi de çok kolay olur.\n\nSüreli Bellek (Duration Memory): İsim, yüz, önemli günler, kavramlar gibi bilgilerin uzun süreli depolandığı uzun süreli belleğin bir türüdür. Anısal ve anlamsal bellek olmak üzere iki türü vardır.\n\nAnısal (Episodik) Bellek: Bireysel yaşantılar, yaşamımız boyunca başımızdan geçen olaylar, kişisel yaşantılar burada depolanır. Bizim için önemli günler, doğum günleri, mezuniyet günleri, evlilik yıldönümleri vb. önemli günler bu bellekte görsel biçimde depolanır. Hatırlamak istediğimizde önemli gün film şeridi gibi gözümüzün önünden geçer.\n\nAnlamsal (Semantik) Bellek: Uzun süreli belleğin bu bölümünde konu alanlarının kavramları, olguları, genellemeleri, kuralları depolanır. Okulda öğrendiklerimizin çoğunluğu anlamsal bellekte saklanır. Anlamsal bellek bilgiyi, hem görsel, hem de sözel olarak kodlanmış ve birbirlerine bağlanmış olan ağlarda depolar. Bu depoda saklanan bilgi hem görsel hem de sözel olarak kodlandığında hatırlamak çok daha kolay olur. Bu nedenle okullarda bilgi öğrenciye hem sözel hem de görsel sembollerle sunulduğu takdirde bilginin hatırlanması kolay olmaktadır. Anlamsal bellekte bilgi önerme ağları ve şemalardan oluşmuştur.\n\na. Önerme Ağları: Birbirine bağlı olan fikirler, kavramlar, ilişkiler setidir. Önerme, doğru ya da yanlış olduğuna karar verdiğimiz bilgilerin en küçük parçasıdır.\n\nÖrneğin: Merkür en büyük gezegendir.\n\nBu ifadeden çıkan önermeler şunlardır:\n\n1. Merkür bir gezegendir.\n\n2. Merkür’den başka gezegenler de vardır.\n\n3. Merkür bu gezegenlerin en büyüğüdür.\n\n4. Diğer gezegenler Merkür’den küçüktür.\n\nb. Şemalar: Birbirine bağlı olan fikirler, ilişkiler ve işlemler setidir. Bilgiyi organize etmek için kullanılan temel çerçeve niteliğindeki yapılardır.\n\nÖrneğin Merkür’le ilgili şemamız aşağıdaki şekilde olacaktır;",
+          "level": 2,
+          "start": 3096.12,
+          "end": 3537.277,
+          "duration": 441.157,
+          "tts_parts": 1,
+          "chars": 7800
+        },
+        {
+          "id": "c036",
+          "title": "Bilişsel Süreçler",
+          "text": "Bilişsel öğrenme sürecinde bilgilerin depolar arasında aktarımını sağlayan süreçlere bilişsel süreçler denir. Bunlar dikkat, algı, ezberleme kodlama ve geri getirme gibi süreçlerdir.\n\nDikkat: Dikkat, bilgilerin duyusal bellekten kısa süreli belleğe aktarılmasını sağlayan bilişsel süreçtir. Tanım olarak dikkat, uyarıcı ya da tepkiye yönelmedir. Çevremizde bir çok uyarıcı olduğu ve tüm uyarıcılar duyusal kayıda geldiği halde bazı uyarıcıları seçer diğerlerini elemine ederiz. Dikkatin yönelmediği uyarıcılar bu şekilde kaybolur. İki tür dikkat bulunmaktadır. Bunlardan biri dış dünyayı süzücü dikkattir. Bu dikkatle hangi uyarıcıların birey için daha uygun olduğunu anlayabilmek mümkün olmaktadır. Yani bu dikkatle birey etrafını süzerek ne olup, bittiğini inceler. Diğer dikkat türü ise seçici dikkat türüdür. Bu dikkat türünde süzücü dikkat esnasında çevreden bir uyarıcının seçilmesi söz konusu olmaktadır. Bu noktada algıda seçicilik ve algısal kurallar devreye girer. Bu iki kavram çevreden hangi uyarıcıların üzerine dikkat edileceğini belirlemeye yardım eder.\n\nAlgı: Algı, duyusal bellekteki bilgilerin anlamlandırılıp kısa süreli belleğe aktarılmasını sağlar. Algı duyusal bilginin anlamlandırılması ve yorumlanması işlemidir. Bir uyaranın anlamlandırılabilmesi için öncelikle bireyin, o uyaranla ilgili bilgilere sahip olması gerekir. Eğer birey karşılaştığı uyarana ilişkin hiçbir bilgiye sahip değilse, uyarıcıya anlam vermesi olanaksızdır. Algı büyük ölçüde geçmiş yaşantılara bağlıdır. Algılama ile ilgili bilgiler Gestalt psikolojisinde açıklanan ilkelere bağlıdır.\n\nÖrtük ve Açık tekrar: Diğer adıyla ezber, kısa süreli bellekteki bilgilerin uzun süreli belleğe aktarılmasında işlem görür. Ezber, bilginin olduğu gibi tekrar edilerek uzun süreli belleğe yerleşmesini sağlamaktır. Uzun süreli tekrar sonucu bilgilerin uzun süreli belleğe gönderildiği ancak hatırlanırken bilgilerin tamamına ulaşmakta zorluk çekildiği belirtilmektedir.\n\nKodlama: Bilgilerin kısa süreli bellekten uzun süreli belleğe aktarılmasında kullanılan bilişsel süreçtir. Kodlama, yeni bilginin uzun süreli bellekte var olan ilgili bilgilerle zenginleştirilip tekrar uzun süreli belleğe aktarılmasıdır. Bu süreçte kodlamanın anlamlı hale gelmesi için anlamlandırmanın iyi bir şekilde yapılması gereklidir. Anlamlandırma, uzun süreli bellekteki bilgilerle yeni bilgiler arasında mümkün olduğunca fazla bağ ve ilişki kurmakla mümkün olmaktadır. Kodlanmış bilgiler hatırlanmak istediğinde daha kolay hatırlanabilmektedir.\n\nGeri getirme: Uzun süreli bellekte yer alan bilgilerin istenildiğinde tekrar geri getirilmesidir. Uzun süreli bellekte yer alan bilgiler kısa süreli belleğe getirilir ve tepki olarak buradan dışarı çıkarılır. Bilgilerin hatırlanmasının zorlanması, uzun süreler boyunca aktif tutulmama, ileriye ve geriye ket vurma ve ipuçlarının karışması sonucu gerçekleşir. Öğrenilen bir yabancı dilin uzun bir süre kullanılmaması, yeni öğrenilen cep telefonu numarasının eski cep telefonu kaydı nedeniyle öğrenilmesinin zorlaşması ya da yeni öğrenilen bir dilin eskiden öğrenilen dili unutturması gibi nedenlerle hatırlama zorlaşabilir.",
+          "level": 2,
+          "start": 3538.177,
+          "end": 3714.545,
+          "duration": 176.368,
+          "tts_parts": 1,
+          "chars": 3165
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "HAFIZANIN BİYOLOJİSİ",
+      "start": 3716.145,
+      "end": 3942.561,
+      "chunks": [
+        {
+          "id": "c037",
+          "title": "HAFIZANIN BİYOLOJİSİ",
+          "text": "Beyindeki bazı yapıların ve sinir hücrelerinin öğrenmeden sorumlu olduğunu vurgulayan görüşler vardır. 2000 yılı Tıp Nobel Ödülü sahibi Eric Kandel, hafızanın sinir hücreleri arasındaki iletişim ve bu iletişim sırasında gerçekleşen fiziksel birtakım değişiklikler sonucu oluştuğunu belirtmektedir. Sinir hücreleri, çekirdeğin ve çoğu hücre organellerinin yer aldığı bir hücre kısmından ve akson ve dendrit adını verdiğimiz uzantılardan oluşur. Beyindeki milyarlarca sinir hücresinin her biri binlerce diğer sinir hücresi ile akson ve dendritleri aracılığı ile iletişim halindedir. Bir sinir hücresiyle diğer sinir hücresi arasındaki iletişim, bir sinirin aksonunun diğer sinir hücresine ulaştığı noktada yer alan ve “sinaps” adını verdiğimiz yapılarda gerçekleşir. Bu iletişimde “nörotransmiter” adını verdiğimi kimyasal maddeler görev alır. Bir diğer deyişle iki sinir hücresi arasındaki iletişim kimyasal olarak gerçekleşir.\n\nResim 8.5\n\nSinir hücreleri arasındaki iletişim\n\nMikroskop görüntülerinde sinir hücrelerinin gövdeleri ve dallanan uzantıları görülür.\n\nGünümüz bilgileri ışığında hafızanın nasıl oluştuğu konusundaki açıklama, iki sinir hücresi arasındaki iletişim bağının gücüne odaklanıyor. Bu güç, oluşan hafızanın kısa süreli mi yoksa uzun süreli mi olacağını da belirliyor. Dolayısıyla eğer iki sinir hücresi arasında belli bir uyarı açısından sadece bir defa iletişim gerçekleşmişse, onunla ilgili olan hafıza da kısa süreli oluyor. Eğer belli bir uyarı iki sinir hücresi arasında defalarca iletiliyorsa bu iki sinir hücresi arasındaki bağlantı, yani sinaps, giderek güçleniyor ve sonuçta uzun bir süre devam edecek fiziksel bir yapı değişimi gerçekleşiyor. Bu da hafızanın uzun süreli olmasını sağlıyor.\n\nResim 8.6\n\nBeynin hafızanın oluşumundan sorumlu bölgeleri\n\nBeyin çiziminde hipokampus ve çevresindeki yapılar ile belleğe ilişkin bölgeler işaretlenmiştir.\n\nBeyin, iç içe üç bölüm halindedir. Orta beyinde bulunan “hipokamp” (hippocampus) “hafızanın merkezi”dir. Hipokamp bölgesi, bilgilerin kalıcı hafızaya geçip geçmeyeceğine karar veren merkezdir. Beynin hipokamp olarak adlandırılan bölgesinde, sinapslar (nöronların birbiriyle haberleştikleri noktalar) yüksek frekanslı elektrik sinyalleriyle uyarılınca sinaptik bağlantılar güçleniyor. Hayvanlarla ve insanlarla yapılan çalışmaların sonucunda, hafızamızın ne kadarını kullanacağımızı hipokamp bölgesi belirlemektedir.\n\nBeyin korteksi de hafızanın oluşumunda önemli rol oynar. Beynin dış kısmı olan korteks, beynin düşünen, konuşan, yazan, yeni buluşlar yapan, merak eden, plan yapan, öğrenmenin, zekanın ve hafızanın oluştuğu bölüm olup, sınırsız bir kapasiteye sahip görünmektedir. Üzerindeki görme, duyma ve diğer algılama merkezleriyle ve dış dünyayla sürekli iletişim halindedir. Bu kapasiteyi nöronlar arasında kurulan ilişkiler sağlamaktadır. Duyguları uyandıran olaylar orta beyinde bulunan “hipokamp” vasıtasıyla beyin korteksi üzerine kaydedilmektedir.\n\nÇeşitli öğrenme kanallarından bize ulaşan bilgiler verdiğimiz önem derecesine göre kortekse kaydolmaktadır. Merak ve ilgi duymadığımız, önemsemediğimiz; kısacası duyguların hareketlenmediği bilgiler düşük frekanslı elektrik sinyalleri şeklindedir. Sonuçta zayıf sinaptik bağlar oluşur ve beyin korteksine kayıt işlemi gerçekleşmez. Çünkü böyle durumlarda “alıcılar” (duygular) harekete geçmemektedir. Duyguların uyandığı olaylarda ise hipokamp hareketlenmekte, beynin en dış tabakasında bulunan “kortekse” kayıt işlemi tamamlanmaktadır.\n\nBeyin görüntüleme yöntemleri, hafızanın oluşum sürecinde beynin frontal bölgesinin aktif olduğunu göstermektedir. Özellikle sözel bilgilerin depolanmasında sol frontal bölgede yer alan “Broca alanı”nın etkin olduğunu göstermiştir.\n\nAyrıca beyin görüntüleme çalışmaları, motor becerilerin depolandığı merkezin ise beyincik olduğunu saptamıştır. Beyincik sadece motor becerilerin değil bilinçsizce öğrenilen bilgilerin depolandığı bellektir. Yapılan çalışmalar 3 yaşından önce hatırlama sürecinin başlamadığını dolayısıyla bilinçli bilgi depolamanın 3 yaşla birlikte gerçekleştirğini belirtmektedir.",
+          "level": 1,
+          "start": 3716.145,
+          "end": 3942.561,
+          "duration": 226.415,
+          "tts_parts": 1,
+          "chars": 4143
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Kendimizi Sınayalım",
+      "start": 3944.161,
+      "end": 4149.399,
+      "chunks": [
+        {
+          "id": "c038",
+          "title": "Kendimizi Sınayalım",
+          "text": "1. Aşağıdaki özelliklerden hangisi öğrenmenin özelliklerinden değildir?\n\nA) Doğuştan getirilmesi\n\nB) Yaşantı sonucu gelişmesi\n\nC) Davranışlarda değişikliğe yol açması\n\nD) Belli bir süre devam etmesi\n\nE) Reflekslerle açıklanmaması\n\nSorunun Yanıtı: A\n\n2. Aşağıdaki öğrenilmiş davranışlardan hangisi diğerlerinden farklıdır?\n\nA) Çocuğun çimlere basmamayı öğrenmesi\n\nB) Yaşlı birine yardım etmeyi öğrenmek\n\nC) Öğrencinin düzenli ders çalışma alışkanlığını öğrenmesi\n\nD) Çocuğun odasını toplamayı öğrenmesi\n\nE) Öğrencinin sınavda kopya çekmeyi öğrenmesi\n\nSorunun Yanıtı: E\n\n3. Aşağıdakilerden hangisi davranışçı yaklaşımın sayıtlılarından biri değildir?\n\nA) Duygu, düşünce, güdülenme gibi özellikler öğrenmede önemlidir.\n\nB) Doğduğunda insan zihni boş bir levhadır.\n\nC) Öğrenme uyarıcı ile tepki arasındaki süreçtir.\n\nD) İnsanlarla hayvanların öğrenmeleri birbirine benzer.\n\nE) Öğrenmede dışsal pekiştirme daha önemlidir.\n\nSorunun Yanıtı: A\n\n4. Aşağıdakilerden hangisi klasik koşulama ilkelerinden sönme olayına bir örnektir?\n\nA) Bir çocuğun küçükken korktuğu maymu-nundan tekrar korkması\n\nB) Ödül alamayan çocuğun dişlerini fırçala-maktan vazgeçmesi\n\nC) Tavukların evin hanımını görünce yem alanına toplanması\n\nD) Ev hanımının hoşlanmadığı sanatçının progra-mını izlememesi\n\nE) Çocuğun babasını görünce gözlerinin içinin gülmesi\n\nSorunun Yanıtı: D\n\n5. LGS sınavında başarısızlık yaşayan öğrencinin ÖSS sınavında kaygı yaşaması hangi öğrenme yaklaşımıyla açıklanabilir?\n\nA) Edimsel Öğrenme Yaklaşımı\n\nB) Sosyal Öğrenme Yaklaşımı\n\nC) Klasik Öğrenme Yaklaşımı\n\nD) Bilişsel Öğrenme Yaklaşımı\n\nE) Premack ilkesi\n\nSorunun Yanıtı: C\n\n6. Ödevlerini zamanında tamamladığı için oyun oynamasına izin verilen çocuk edimsel koşullama ilkelerinden hangisine göre pekiştirilmiştir?\n\nA) Olumsuz pekiştirme\n\nB) 1. Tip ceza\n\nC) 2. Tip ceza\n\nD) Premack ilkesi\n\nE) Simgesel ödülle pekiştirme\n\nSorunun Yanıtı: D\n\n7. Oyun oynarken camı kıran öğrencinin geziye götürülmemesi edimsel koşullama ile öğrenmede hangi kavramla açıklanabilir?\n\nA) Olumsuz pekiştirme\n\nB) 1. Tip ceza\n\nC) 2. Tip ceza\n\nD) Premack ilkesi\n\nE) Simgesel ödülle pekiştirme\n\nSorunun Yanıtı: C\n\n8. Okullarda kırkbeş dakikada bir 10 dakikalık teneffüs verilmesi hangi pekiştirme tarifesi ile adlandırılır?\n\nA) Sürekli pekiştirme\n\nB) Değişken aralıklı pekiştirme\n\nC) Değişken oran aralıklı pekiştirme\n\nD) Sabit oranlı pekiştirme\n\nE) Sabit aralıklı pekiştirme\n\nSorunun Yanıtı: E\n\n9. Aşağıda belirtilen ifadelerden hangisi sosyal-bilişsel öğrenmeye örnektir?\n\nA) Annesinin onayını almak için Ayşe’nin masayı hazırlaması,\n\nB) Ali’nin çocukluğunda yaşadığı gibi oğluna oyuncaklarını kırdığı için tokat atması,\n\nC) Sema’nın derslerinde başarısız olduğu için harçlığının kesilmesi,\n\nD) Veli’nin babasının azarlamasını önlemek için ders çalışması\n\nE) Hakkı’nın kardeşiyle iyi geçinmediği için azarlanması.\n\nSorunun Yanıtı: B\n\n10. Bilişsel öğrenmeye yaklaşımına gore araba kullanmak gibi otomatik tepkilerimiz hangi belleğimizde kayıtlıdır?\n\nA) Kısa sureli bellek\n\nB) İşlemsell bellek\n\nC) Anısal bellek\n\nD) Anlamsal bellek\n\nE) Duyusal bellek\n\nSorunun Yanıtı: B",
+          "level": 1,
+          "start": 3944.161,
+          "end": 4149.399,
+          "duration": 205.239,
+          "tts_parts": 1,
+          "chars": 3168
+        }
+      ]
+    }
+  ]
+}

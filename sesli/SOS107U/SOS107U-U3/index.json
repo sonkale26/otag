@@ -1,0 +1,488 @@
+{
+  "course_title": "Ünite 3: Aile",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.799797257592651,
+    "inRmsDb": -20.37070824934425,
+    "gainDb": -0.098,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.2,
+    "gainMaxDb": 0.268,
+    "targetRmsDb": -10
+  },
+  "total_duration": 4193.804,
+  "tts_engine": "Yerel · Pocket Erkek",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel",
+    "book_type": "eski",
+    "app_version": "ESKİ-Yerel-0.14",
+    "generated_at": "2026-12-17T06:14:55.112Z",
+    "max_chars_per_request": 9500,
+    "model": "pocket_male_1",
+    "voice": {
+      "id": "pocket_male_1",
+      "name": "Pocket Erkek"
+    },
+    "language_code": "tr",
+    "settings": {
+      "seeds": [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ],
+      "sample_rate": 24000,
+      "emotion": "sakin"
+    },
+    "attribution": "wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish",
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 0,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": null
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.098,
+      "gain_min_db": -0.2,
+      "gain_max_db": 0.268,
+      "input_peak_dbfs": -0.8,
+      "input_rms_dbfs": -20.371,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-17T06:14:55.118Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "GİRİŞ",
+      "start": 0.4,
+      "end": 226.788,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "GİRİŞ",
+          "text": "Aile, antropoloji, sosyoloji, psikoloji gibi birçok disiplinin çalışma konusu olup, bireylerin yakından aşina olduğu bir olgudur. İleride de görüleceği üzere aile algısı zaman içinde ve farklı kültürlerde büyük bir çeşitlilik göstermektedir. Buna rağmen genel bir tanımlama yapmak gerekirse aileler; tüm toplumlarda bulunan, bireylerin birbirleri ile dayanışma içinde olduğu ve çocukların bakımını üstlenmek için kurduğu toplumsal kurumlardır ve her ne kadar çeşitlilik gösterse de genelde evlilik ile şekil bulur.\n\nEcevit (1993), sosyoloji ve antropoloji disiplinlerinde oluşan bilgi birikimleri sonucu aile ile ilgili geliştirilen ve kavramı daha net bir şekilde açıklayacak varsayımları şu şekilde sıralamıştır:\n\n- Aile, birlikte yaşayan ebeveyn ve çocuklarının meydana getirdiği bir birimdir.\n\n- Aile, ev içi ilişkilerinin ve toplumsallaşmanın gerçekleştiği bir birimdir.\n\n- Aile üyeleri arasındaki ilişkiler, dışarıdaki ilişkilerden farklı olarak özgül ve tektir.\n\n- Ailede, anne ve çocukların arasında özellikle bebeklik dönemlerinde bağımlı bir ilişki söz konusudur.\n\n- Aile bireyleri arasındaki ilişki karşılıklı bağımlılığa ve mecburiyete dayanır.\n\n- Ailede ensest tabusu söz konusudur.\n\n- Aile içinde mülkiyet ve statü nesiller boyu aktarılır.\n\nYine başka bir tanıma göre, aile, evli bir çiftin ya da aynı meskeni paylaşan yetişkin akraba grubunun ekonomik olarak ve çocukların yetiştirilmesi amacıyla kurdukları işbirliği gruplarıdır. Gough ’a göre tüm toplumlarda aile olgusu belli başlı bazı evrensel unsurları içerir. Bu unsurların başında, yakın akrabalar arasında evliliğin ve cinselliğin yasaklanması gelir. İkinci olarak, aileyi oluşturan çiftler cinsiyete dayalı bir işbölümü çerçevesinde çalışırlar. Üçüncü olarak, aile içinde kadın ve erkek arasındaki toplumca meşru olan ilişki evlilik bağı ile kurulan ilişkidir. Son olarak, genelde erkekler aile içinde statüsü kadınlardan daha üstündür.\n\nGough’un öne sürdüğü, ailenin evrenselliğine dair bu varsayımlar tartışmalıdır. Ne var ki, modern sanayi toplumunun idealleştirdiği klasik çekirdek aile formu; tek ebeveynli aileler, çok eşli aileler, geniş aileler, birlikte yaşayan ebeveynler, eşcinsel evlilikleri gibi farklı aile türlerinden biridir. Örneğin tek ebeveynli ailelerde cinsiyete dayalı işbölümü unsuru bir anlam ifade etmezken, bazı anaerkil toplumlarda, erkeğin aile içinde kadınlardan üstün statüde olma unsuru geçerliliğini yitirir. Görünen o ki, bir yandan aile her toplumda var olan evrensel bir kurumken, yaşanan aile formlarının toplumdan topluma ve farklı kültürlere göre değişiklik göstermesi, bir tek aile tipinin varlığından söz etmeyi zorlaştırmaktadır. Aynı zamanda genel geçer bir aile tanımının yapılmasını da güçleştirir. Bu noktada aile kavramı ile yakından bağlantılı olan hane ve akrabalık kavramları da tanımlanıp sonrasında farklı aile türlerinin açıklanmasına geçilecektir.\n\nMacionis akrabalık kavramını ortak atalara, evlilik bağına ya da evlat edinmeye dayandırılan toplumsal bağ olarak tanımlar. Ebeveynlik ve neslin üremesi akrabalık sistemlerinin temel unsurudur. Akrabalık, bireylerin birbiri arasındaki kan bağından dolayı var olduğu kabul edilen ilişkiler kümesidir.\n\nAile ve mekân/uzam ilişkisi ise hane/ev/yuva kavramları ile kurulur. Yuva, aile yaşamının merkezi olurken, ev de ofis, atölye ve fabrikadan farklı olarak ailenin yaşaması için en uygun, olması gereken mekândır. Hane ise daha teknik bir terim olarak daha çok nüfus ile ilgili çalışmalarda demografi ve ekonomi alanlarında kullanılır. Bu alanlardaki çalışmalarda hane tek bir bütün olarak ele alınır. Örneğin, tüketim alışkanlıkları çalışılırken birim olarak haneler incelenir ve hane içindeki ihtiyaç farklılıkları, güç ilişkileri genelde ihmal edilir. Bunun yanında aile ve hanenin birbiri ile aynı kavramlar olduğu yanılgısına da sıkça düşülür. Bu durumda aynı hane içinde yaşayan bakıcılar ya da yardımcılar kafa karıştırıcı olabilirken, paylaşılan yaşam mekânı yani hanenin dışında yaşayan çocuklar da hanenin üyesi sayılmazken yine de o ailenin çocukları olmaya devam ederler.",
+          "level": 1,
+          "start": 0.4,
+          "end": 226.788,
+          "duration": 226.388,
+          "tts_parts": 1,
+          "chars": 4118
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "AİLE TÜRLERİ",
+      "start": 228.388,
+      "end": 606.03,
+      "chunks": [
+        {
+          "id": "c002",
+          "title": "Evlilik Pratiklerine Göre",
+          "text": "Ekonomik işbirliği, cinsel faaliyet ve çocuğun yetiştirilmesini içeren hukuki bir ilişki olarak evlilik tüm toplumlarda ailenin oluşumu üzerinde belirleyicidir. Therborn’un ifadesiyle evlilik ‘sosyo-cinsel’ bir kurum olup daha geniş bir kurum olan ailenin bir parçasıdır. Farklı kültürlerde farklı şekiller alan evlilik kurumu, aile türlerinin de çeşitliliğine yol açar.\n\nBazı kültürlerde, aynı toplumsal kategorilerdeki bireylerin evlilikleri bir normdur. Endogami kavramı ile ifade edilen bu norm bireyleri, aynı yaş grubuna dahil, aynı dine ya da ırka, aynı toplumsal sınıfa mensup potansiyel eşlerle sınırlar. Egzogamide ise farklı sosyal gruptan insanların evliliği söz konusudur.\n\nAilenin şekillenmesinde önemli bir diğer evlilik türü de eş sayılarına göre değişmektedir. Tek eşlilik (Monogami), iki eşi birleştiren evlilik bağı olup Amerika, Avrupa ve Asya’nın büyük bir bölümünde geçerli olan evlilik türüdür. Çokeşlilik (Poligami) ise bireyi birden fazla eşle birleştiren evlilik bağıdır. Afrika’nın neredeyse tamamı, Ortadoğu, Hindistan, Pakistan ve Endonezya’da bu evlilik türü geçerlidir.\n\nİki farklı çokeşlilik türü vardır: Polijini ve Poliandri. Polijini Yunanca çok kadın anlamına gelir. Bir erkeği iki veya daha fazla kadınla birleştiren evlilik türüdür. Ortadoğu ve Afrika’da birçok ülkede erkekler dört kadına kadar evlenebilirler yine de az sayıda erkeğin birden fazla kadın ve fazla sayıda çocuğa bakabilecek ekonomik gücü vardır.\n\nPoliandri Yunanca’da çok sayıda erkek, çok sayıda koca anlamına gelir. Bir kadını iki ya da daha fazla erkekle birleştiren bu evlilik türüne oldukça ender rastlanır. Tibet’in kırsal kesimlerinde tarımın çok zor olduğu dağlık bölgelerde uygulanan bu evlilik türü ile tarım arazilerinin çok fazla bölünmesinin önüne geçilmekte ve yoğun emek gerektiren tarım faaliyetlerini birden fazla işgücü arasında paylaştırmaya yaramaktadır.\n\nTablo 3.1 Cinsiyete göre evlilik kararı (%)\n\nErkek, Kendi seçimim ailemin onayıyla için 35,2, Kendi kararımla ailemin bilgisi dışında için 1,8, Ailemin karşı çıkmasına rağmen evlendim için 0,6, Görücü usulüyle, benim kararımla için 31,9, Görücü usulüyle, ailemin kararıyla için 24,8, Kaçarak Diğ için 5,7, Töre er evliliği için 0 0,1. Kadın, Kendi seçimim ailemin onayıyla için 27,4, Kendi kararımla ailemin bilgisi dışında için 1,5, Ailemin karşı çıkmasına rağmen evlendim için 0,6, Görücü usulüyle, benim kararımla için 28, Görücü usulüyle, ailemin kararıyla için 36,2, Kaçarak Diğ için 6,1 0, Töre er evliliği için ,1 0,1.\n\nTürkiye İstatistik Kurumu’nun 2006 yılında yaptığı Aile Yapısı Araştırması’na göre, Türkiye’de erkekler evlilik kararını, ailelerinin onayı dahilinde kendileri vermektedir. Tablo 3.1’de görüldüğü üzere, erkeklerin yüzde 35’i kadınların ise yüzde 27’si kendi iradeleriyle seçtikleri kişilerle evlendiklerini belirtmiştir. Kadınlarda ise en yoğun oranda yapılan evlilikler görücü usulüyle ve ailenin kararıyla alınan evliliklerdir (yüzde 36). Erkeklerin yüzde 32’si de görücü usulüyle evlendiklerini bildirseler bile bu evliliklerin kendi kararlarıyla gerçekleştiğini belirtmiştir.",
+          "level": 2,
+          "start": 228.388,
+          "end": 415.739,
+          "duration": 187.352,
+          "tts_parts": 1,
+          "chars": 3384
+        },
+        {
+          "id": "c003",
+          "title": "Hane Halkı Yapısına Göre",
+          "text": "Segalen ’in tanımına göre hane halkı, birlikte yaşayan ve ortak bir yaşam alanını paylaşan bireyler topluluğudur. Bu yaşam alanı aynı zamanda, küçük aile işletmeleri ya da çiftliklerde olduğu gibi çalışma ve üretim mekânı da olabilir. Hane halkı sadece çekirdek aileden oluşabileceği gibi, çekirdek aile ve çiftlerin anne babaları, çocukları ve eşleri, eşlerin kardeşleri şeklinde aynı kan bağından farklı bireyleri de içerebilir. Bunlara ek olarak hane halkına, hizmetçiler, kahyalar, çocuk ve yaşlıların bakıcıları gibi kan bağı taşımayan bireyler de dahil olabilir.\n\nResim 3.1\n\nGeniş aileye örnek olarak Sigmund Freud ve ailesi\n\nSiyah beyaz aile portresinde farklı kuşaklardan kişiler bir arada poz verir.\n\nLaslett (1972), hane halkı kavramını dört madde ile sınıflandırır:\n\n1. Aile içermeyen hane halkı: bu grup ev arkadaşlığı şeklinde bekâr bireyleri içerir.\n\n2. Çekirdek aileler şeklinde basit hane halkı eşler ve çocukları ya da yalnız ebeveynler ve çocuklarını içerir. Başka aile bireyleri ya da dışarıdan bireyler bu gruba dâhil olmazlar.\n\n3. Geniş aileler, çekirdek ailenin yanında eşlerden birinin anne ya da babası, kardeşleri ya da yeğenlerinin bir araya gelerek oluşturduğu hane halkıdır. Geniş ailede, çekirdek ailenin yanına ek olarak yerleşen bir akrabanın varlığı söz konusudur.\n\n4. Çoklu ailelerin oluşturduğu hane halkında ise, birden fazla çekirdek ailenin bir arada yaşaması durumudur. Burada farklı kuşaktan ailelerin bir arada yaşaması gibi kardeşlerin ailelerinin de bir arada yaşaması şeklinde gerçekleşebilir..\n\nTürkiye’de hane yapısına göre aile türlerine baktığımızda, kentte, kırda ve Türkiye genelinde çekirdek aile yapısının yaygın olduğu açıktır. Tablo 3.2’de TÜİK’in Aile Yapısı Araştırması’ndan alınan verilere göre, Türkiye’de haneler yaklaşık yüzde 81 oranında çekirdek ailelerden oluşmaktayken, kentte bu oran yüzde 83’e kadar çıkmaktadır. Kırda öğrenci ve işçilerden oluşan hane bulunmazken, tek kişilik haneden oluşan aileler de pek yaygın değildir. Dikkat çekici bir nokta, kent ve kırda tek kişilik hane oranın birbirine yakın olmasıdır.\n\nTablo 3.2 Kent/Kır ayrımına göre hane yapısı (%)\n\nTürkiye, Tek kişilik hane için 6, Çekirdek aile için 80,7, Geniş aile için 13, Öğrencilerden/ işcilerden oluşan hane için 0,3. Kent, Tek kişilik hane için 6,2, Çekirdek aile için 83, Geniş aile için 10,3, Öğrencilerden/ işcilerden oluşan hane için 0,5. Kır, Tek kişilik hane için 5,7, Çekirdek aile için 76,3, Geniş aile için 18, Öğrencilerden/ işcilerden oluşan hane için 0.",
+          "level": 2,
+          "start": 416.639,
+          "end": 572.841,
+          "duration": 156.202,
+          "tts_parts": 1,
+          "chars": 2726
+        },
+        {
+          "id": "c004",
+          "title": "Soya Göre",
+          "text": "Macionis soyu, bir toplumda bireylerin akrabalık bağlarını nesilden nesile sürdürmelerini sağlayan bir sistem olarak tanımlar. Ataerkil soyda (Patrilineal Descent) da akrabalık erkek tarafından nesilden nesle aktarılır. Burada çocuklar sadece baba tarafından akrabalık kazanırlar ve mülk de babadan oğula geçer. Seyrek de olsa anaerkil soyun (Matrilineal Descent) yani akrabalık ilişkilerinin ve mülkiyetin anneden kıza geçtiği toplumlar da bulunur. Günümüz sanayi toplumlarında ise, akrabalığın ve soyun çocuklara hem anne hem de baba tarafından geçtiği bir sistem vardır.",
+          "level": 2,
+          "start": 573.741,
+          "end": 606.03,
+          "duration": 32.288,
+          "tts_parts": 1,
+          "chars": 600
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "AİLEYE YÖNELİK TEORİK YAKLAŞIMLAR",
+      "start": 607.63,
+      "end": 1292.689,
+      "chunks": [
+        {
+          "id": "c005",
+          "title": "İşlevselci Yaklaşım ve Ailenin Evrenselliği",
+          "text": "Klasik aile teorilerinde toplumun işlevselliği için aileye hayati bir önem atfedilir ve aile toplumun temel yapı taşı olarak ele alınır. Bu klasik yaklaşımlar genellikle ailenin evrenselliği, ailenin işlevselliği ve aile ile sanayileşmenin ilişkisi konularına eğilmişlerdir. İşlevselci yaklaşımın temel argümanı ailenin sanayi toplumunda son derece belirgin ve önemli bir konumu olduğudur. Bu yaklaşımın önde gelen teorisyenlerinden Talcott Parsons’a göre, aile toplum içinde çok çeşitli rolleri yerine getirir. Bu görüşe göre çekirdek aile çocukların sosyalleşmesi, aile üyelerinin duygusal gelişimi ve kişisel ihtiyaçlarının karşılanması açısından önemlidir.\n\nParsons ve Bales’e göre ailenin toplumda dört temel işlevi vardır (1955, akt. Abbott, Wallace ve Tyler, 2005: 146; Macionis, 2008: 468-469). İlk olarak aile toplumsallaşma sürecinin temel taşıyıcısıdır. Aile çocuğun yetişmesinde ilk ve en önemli kurumdur. Ebeveynler çocuklarını topluma faydalı ve toplumla uyum sağlayan bireyler olarak yetişmeleri için eğitirler. Her ne kadar sosyalleşme süreci okulda ve hayatın geri kalan süreçlerinde devam etse de, en önemli temellerin aile içinde atıldığı varsayılır. Bu da kültürün içselleştirilmesi ve kişiliğin yapılanması şeklinde iki temel süreçle gerçekleşir.\n\nİkinci olarak aile, akrabalık ilişkilerinin ve mülkiyetin korunması amacıyla cinsel faaliyetlerin denetim altına alındığı bir kurumdur. Ensest tabusu akrabaların birbiri ile evlenmelerini yasaklayan bir normdur. Ancak hangi akrabaların evliliğe uygun olup olmadığı kültürden kültüre değişir. Örneğin anaerkil Navajo kabilesinde anne tarafından akrabalarla evlilik yasaklanmıştır. Ayrıca antik Mısır, İnka ve Hawai kültürlerinde soylu ailelerde kardeşler arası evlilik normal karşılanırdı. Ensest yasağının sadece insan cinsinde olup doğada olmaması da bunun daha çok toplumsal bir temeli olduğunu gösterir.\n\nParsons ve Bales’e göre ailenin üçüncü işlevi de ailenin toplumsal konumunun sonraki kuşaklara aktarılmasıdır. Irk, cinsiyet gibi doğuştan kazanılan kimliklerin yanında toplumsal sınıf gibi sonradan edinilen kimlikler vardır. Bu sonradan kazanılan kimlikler genelde aile yoluyla bireylere aktarılır. Başka bir ifadeyle ailenin, toplumsal konumunun sürdürülmesi, miras haklarının korunması bu işleve bağlıdır.\n\nSon olarak, aile bireylerin maddi ve duygusal açıdan güvenliğini sağlayan bir kurumdur. Aile, fiziksel korunma, maddi dayanışma ve duygusal destek açısından temeldir. Özellikle ekonomik krizler, doğal afetler, savaş gibi durumlarla aile bağlarının ve aile içi dayanışmanın güçlü olduğu toplumların daha kolay başa çıktığı varsayılır. Evlilik ilişkisinde çiftlerin birbirine sağladığı duygusal güven, gündelik hayatın baskı ve gerilimini azaltır. Özellikle tüm akraba ilişkilerinden ve akraba desteğinden kopmuş çekirdek ailelerde eşler arasındaki duygusal ve maddi destek oldukça önemlidir.\n\nParsons, yukarıda bahsedilen modern ailenin, kentsel-sanayi toplumunda ortaya çıktığını savunur. Daha önce geniş akrabalık gruplarında aileler, toplumsal, siyasi, dini ve eğitim rollerinin üstlenildiği ve aynı zamanda da ekonomik üretimin gerçekleştirildiği kurumlardı.\n\nAile kurumunun evrenselliğine yönelik tartışmalara en büyük katkı antropoloji alanında yapılan çalışmalardan gelmiştir. Murdock ve Malinowski gibi antropologların sanayileşmemiş yerli toplumlar üzerinde yaptığı araştırmalar sonucunda ailenin tüm toplumlarda bulunduğu ve temel biyolojik ihtiyaçların bir ifadesi olduğu savına ulaşılmıştır. Örneğin Malinowski’nin Avustralya’da Trobriand kabileleri ile yaptığı incelemelerde, aile kurumuna duyulan ihtiyacın evrensel olduğunu buna dayanarak evlilik ve aile kurumlarının da evrensel olması gerektiğini öne sürer. Malinowski aileyi, fiziksel bir mekâna sahip olan ve içinde cinsler arası ilişkilerin belirlendiği, duygusal bağlara dayalı bir kurum olarak tanımlarken ailenin en hayati işlevinin de çocukların bakımı olduğunu öne sürer.\n\nToparlamak gerekirse, işlevselci yaklaşıma ve ailenin evrenselliği tartışmalarına göre aile, toplumun ihtiyaç duyduğu hayati fonksiyonları yerine getiren yapı taşı niteliğinde bir kurumdur. Her toplumun ihtiyacına göre şekillenen aile yapısı, modern sanayi toplumlarında çekirdek aile şeklinde kendisini gösterir. Bu model ile aile, modern ekonomik sistemin gerekliliklerine cevap verirken sanayi toplumunda olması gereken ilişkilerin düzenli işleyişinde önemlidir.\n\nİşlevselci yaklaşım, aile içindeki rollerin verili ve olması gerektiği gibi yaşandığını savunması; aileyi kendi başına bir birim olarak ele alması; aile içindeki güç ilişkilerini ve aile içindeki çatışmaları ihmal etmesi açısından eleştirilmiştir. Bu eleştiriler, Çatışmacı Yaklaşım, Radikal Yaklaşım-Eleştirel Okul ve Feminist Yaklaşım olarak sınıflandırılabilir.",
+          "level": 2,
+          "start": 607.63,
+          "end": 877.513,
+          "duration": 269.884,
+          "tts_parts": 1,
+          "chars": 4910
+        },
+        {
+          "id": "c006",
+          "title": "Çatışmacı Yaklaşım",
+          "text": "Bu yaklaşım, aile içinde ve aile kurumunun işleyişi sonucu eşitsizliklerin nasıl sürekli kılındığının üstünde durur. İşlevselciliğe yönelik getirilen eleştirilerin gelişmesinde çatışmacı yaklaşım önemlidir. Bu yaklaşım çerçevesinde Marksist düşünürler, aile kurumunun genel olarak toplumun ihtiyaçlarını değil ama özelde kapitalist sistemin gerekliliklerini yerine getirdiğini savunurlar. Çekirdek aile, bir yandan kapitalizmin ihtiyaç duyduğu işgücü arzını ve devamlılığını sağlarken diğer yandan da bu ekonominin ürün ve hizmetlerinin temel tüketicisidir.\n\nİşlevselcilik, toplumları ve toplumsal kurumları bir arada işleyerek denge yaratan, birbirlerine dayanan kısımlardan oluşan sistemler olarak kabul eder. Çatışmanın mevcudiyetini kabul etseler de, toplumun bunu denetleme yolları geliştirdiğine inanırlar. Çatışma kuramcıları ise aksine, toplulukların güç elde etmek için birbirleri ile mücadele ettikleri ve çatışmanın denetim altına almasını bir topluluğun geçici bir süre için rakiplerini bastırdığı bir arena olarak görürler. Bu yaklaşıma göre aile içi ilişkilerde çatışma doğaldır. Bireyler arasındaki çıkar çatışmaları, başarı, bireylerin birbirlerinden beklentileri arasındaki farklılıklar aile içinde çatışmanın genel kaynağı olarak varsayılabilir.\n\nAslında Marks’ın kendisinin aile ile ilgili fazla çözümlemesi olmasa da, Marksist düşünürlerin aile ile ilgili teorilerini geliştirmelerinde temel aldıkları kaynak, Engels’in 1884’de yayınladığı Aile’nin, Özel Mülkiyet’in ve Devlet’in Kökeni adlı eseridir. Engels, Marks’ın üretimin ve toplumun değişiminde benimsediği tarihsel yaklaşımı aile olgusunun analizine aktarmıştır. Engels, tarihsel süreç içinde toplumlar ilkelden modern üretim biçimlerine geçerken ailenin de nasıl değiştiğini tartışmıştır. Çekirdek ailenin gelişmesini, özel mülkiyetin gelişmesi ve devletin oluşmasına bağlayan Engels, kadın ve erkek arasındaki güç ilişkilerinin kadının aleyhine sonuçlanmasını da yine bu süreçle açıklar.",
+          "level": 2,
+          "start": 878.413,
+          "end": 986.31,
+          "duration": 107.897,
+          "tts_parts": 1,
+          "chars": 2023
+        },
+        {
+          "id": "c007",
+          "title": "Radikal Yaklaşım –Eleştirel Okul",
+          "text": "Radikal yaklaşım, işlevselci yaklaşımın ve Marksist yaklaşımın aile olgusunu bir bütün olarak aldığı ve aile içindeki sorunsal ilişkileri ihmal ettiği eleştirisinden yola çıkar. Eleştirel okulun genel olarak topluma yönelttiği eleştirileri aile düzlemine taşırlar. Geniş ailedeki akrabalık ilişkilerinin modern toplumlarda çözülmesi, psikolojik desteğin ve duygusal dayanışmanın sorumluluğunun sadece eşler ve çocuklar üzerinde kalmasının olumsuz sonuçlarına dikkatleri çekerler. Leach’e göre, akraba çevresinden soyutlanmış çekirdek aile, eskiden aldığı manevi desteği alamayınca, aile içindeki duygusal gerilim yoğunlaşmıştır.\n\nAyrıca radikal yaklaşımlar, işlevselciliğin iddia ettiği gibi aile kurumunun toplumsallaşma sürecini ve kişilik gelişimini olumlu yönde etkilediği savına da karşı çıkar. Örneğin sembolik etkileşimciler aile içi etkileşim süreçleri ve bu süreçlerin etkilerine dikkati çeker.\n\nLaing, bir aileye özgü olan ilişkiler örüntüsünü bağ (nexus) olarak ele alır. Bu bağ içinde aile bireyleri diğer üyelerin görüşlerini içselleştirirler ve bu içselleştirmenin tahrip edici bir etkisi vardır çünkü birey kendi özgün kimliğini ve iradesini tam olarak geliştiremez. Bu ilişkiler içinde gelişen çocuklar anne-baba otoritesi altında onların kimliklerini içselleştirirler ve kendi özgün kimliklerini oluşturamazlar. Ayrıca toplumsallaşma sürecinde otoriteyi sorgulamak, serbestçe kendi kararlarını verebilmek konusunda da yetersiz kalırlar.",
+          "level": 2,
+          "start": 987.21,
+          "end": 1067.592,
+          "duration": 80.381,
+          "tts_parts": 1,
+          "chars": 1503
+        },
+        {
+          "id": "c008",
+          "title": "Feminist Yaklaşım",
+          "text": "Daha çok Marksist görüşlerden etkilenen Feminist yaklaşım, işlevselci yaklaşımın verili ve doğal kabul ettiği aile içi cinsiyet rollerine karşı çıkar. Bu düşünürler işlevselci yaklaşımın aile içindeki iktidar ilişkilerini ve bu ilişkilerde kadının dezavantajlı konumunu görmezden gelmesini eleştirirler. Marksist feministler de daha bütüncül açıdan, ailenin kapitalist sistemin mevcut gereksinimlerine hitap ettiğini, egemen ideolojinin içselleştirilmesinde ve otoriteye uyum sağlayan bireylerin yetişmesinde ailenin büyük bir rolü olduğunu savunurlar.\n\nEv/ iş, özel alan/kamusal alan ayrımları ve cinsiyete dayalı roller, erkeği dışarıda çalışmaya ve para kazanmaya, kadınları da ev içinde ailenin bakımını ve devamlılığını üstlenmeye yöneltir. Bu durum da kadınları ekonomik olarak erkeğe bağımlı hale getirir ve kadınları anne/eş olarak para kazanan/aile reisi erkekler karşısında ikincil bir konuma getirmiştir.\n\nMarksist feministler, kadın emeğinin aile içi sömürüsünün kapitalist sistemin çıkarlarına işlediğini öne sürerler. Bu görüşe göre kadınlar düşük ücretli işlerde çalışmaya, çocuk bakmaya aynı zamanda yaşlı, hasta, özürlü bireylere de bakmaya devam ederek özel hayatın görünmezliği içinde çok önemli bir sosyal hizmet sağlıyorlar. Bu şekilde aile içinde kadın emeği bir karşılık almadan işgücünün-erkeğin- bakımını gerçekleştirir, yeni işgücünün üretimi gerçekleşir. Böylece emeğin maliyeti olabilecek en düşük seviyededir.\n\nBu noktada radikal feministler kadının ev içi emeğinin ücretlendirilmesi gerektiğini savunurlar. Örneğin Christine Delphy (1998) tüm toplumların, çocuk yetiştirilmesi ve ev içi hizmetlerde kadınların karşılıksız emeğine bağımlı olduğunu öne sürer. Bu hizmetler ancak bir bireyle (koca) kurulan özel bir ilişki çerçevesinde sunulabilir. Kadınlar işgücünden dışlandıkları için emekleri de değer taşımazlar, bunlara ücret ödenmez. Bu hizmetlerin karşılığında kadınların eline geçen yaptıkları işten bağımsızdır. Yani, yapılan işin karşılığı olan bir hak gibi değil bağış gibi verilir. Kocanın tek görevi karısının ihtiyaçlarını karşılamak yani onun emek gücünün bakımını sağlamaktır. Kadının ekonomik bağımlılığı ile erkeğin kadına ve çocuklara bakma yükümlülüğü de aslında işgücü piyasasında pazarlık gücünü azaltır, kapitalist sisteme bağımlı kılar..",
+          "level": 2,
+          "start": 1068.492,
+          "end": 1196.196,
+          "duration": 127.705,
+          "tts_parts": 1,
+          "chars": 2346
+        },
+        {
+          "id": "c009",
+          "title": "Aile İdeolojisi",
+          "text": "Aile türlerindeki tüm çeşitliliğe ve aile konusundaki yaklaşımların tüm farklılıklarına rağmen, aile içinde rol dağılımının, aile yapısının nasıl olması gerektiğine dair egemen görüşler varlığını sürdürmektedir. Bu ideolojide ideal aile formunun çekirdek aile olduğu öne sürülür. İdeal iş bölümünün de kadınların ailenin özel alanında ev kadını ve anne olarak kalmaları, erkeklerin yerinin de kamusal alandaki çalışma hayatı olması gerektiği savunulur. Bu aile ideolojisi, ailenin biyolojik olarak belirlendiği varsayımı üzerinden meşruluk kazanır. Gerçekten de erkeklerin dayanıklı, güçlü doğalarının dışarıda çalışıp para kazanmaya ve evin geçindiricisi olmaya daha uygun, kadınların kırılgan, zayıf yapısının da ev içinde eşin ve çocukların bakılmasında daha uygun olduğu görüşü genel olarak kabul edilir. Bu görüşün hâkim olduğu toplumsal ve resmi kurumlar da bireylerin nasıl aile kurmaları ve nasıl bir aile hayatı yaşamaları gerektiğini belirler. İşgücü piyasası, sosyal güvenlik sistemi, eğitim sistemi işleyişlerinde bu aile şeklini temel alır.\n\nBu ideal tip aile modelini yayan ve savunan ideoloji, bu ideolojinin toplumun işleyişini doğrudan etkileyen kurumlarca benimsenmesi, gerçek ailelerin yaşamlarını büyük ölçüde etkilemiştir. İdealleştirilen tek tip aile modelinin yanı sıra gerçekte deneyimlenen çok farklı aile türleri vardır. Aileler ise doğal olduğu iddia edilen bu norma uymadıkları sürece rahatsızlık duyarlar ve kendilerini suçlarlar. Bunun daha da ötesinde bu norma uymayan özellikle tek ebeveynli ailelerde, evi geçindiren bir erkeğin yokluğu, kadınları işgücü piyasasında dezavantajlı bir konuma sokar. Kadınların sosyal güvenceden yoksun kalma tehlikesi ve beraberinde kadının yoksullaşmasını getirebilir.",
+          "level": 2,
+          "start": 1197.096,
+          "end": 1292.689,
+          "duration": 95.592,
+          "tts_parts": 1,
+          "chars": 1767
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "AİLENİN SANAYİLEŞME İLE İLİŞKİSİ",
+      "start": 1294.289,
+      "end": 1562.651,
+      "chunks": [
+        {
+          "id": "c010",
+          "title": "AİLENİN SANAYİLEŞME İLE İLİŞKİSİ",
+          "text": "Sosyologlar ve tarihçiler, 19.yy ortalarını yani 1830-1850 dönemini sanayileşmenin toplumsal ve ekonomik etkilerini gösterdiği ve modern sanayi toplumunun ortaya çıkmaya başladığı dönem olarak kabul ederler. Bu dönüşüm doğal olarak ailelerde de belirgin değişikliklere işaret etmiştir. Örneğin erkeğin evi geçindirip kadının ona bağımlı olması fikri bu süreçte yaygınlaşmıştır. Gelir getiren erkek/koca ve ev içinden sorumlu olan evkadını/ annenin rollerinin keskinleşmesi 1850’lere denk gelir. Liberal ekonomik teorinin aileler için öne sürdüğü bu model, ücretlerin işçi bireylere ödendiği ve kadınlara oranla erkeklerin ücretli emek piyasasına daha yoğun olarak katıldığı dönemde şekillenmiştir.\n\nSanayileşme ev ve işin mekânsal olarak ayrışmasıyla da aile içi ilişkileri etkilemiştir. Üretim sanayi öncesinde ve sanayileşmenin başlarında tüm ailenin katıldığı tarımsal üretim ve aile işletmelerinden oluşan atölyelerde gerçekleşiyordu. Tarımda ve birçok sanayi sektöründe kadın ve çocuklar için çalışma olanakları oldukça daralmaya başladı. Sanayileşmenin getirdiği değişimle evli kadınlar ve çocuklar üretim alanından dışlandılar. Bu dönemde orta sınıfını değerlerine göre, toplumda kadınların dini ve sosyal ahlakı yeni nesillere aktarmak, ailenin bütünlüğünün korunması gibi kutsal ve özel görevleri bulunmaktaydı. Bu görevlerin kutsallığının bozulmadan yerine getirilmesi için de kadınların, kirlenmiş ve rekabetçi erkek egemen dış dünyaya çıkmaması gerektiği görüşü benimsenmekteydi. O dönemde toplumda, özellikle orta sınıf kadınların ücretli çalışma hayatına katılmaları uygunsuz karşılanır, kocaları, erkek akrabaları ve genel olarak mensup oldukları aile içinde küçük düşürücü bir durum olarak değerlendirilirdi. Alanların farklılaşmasının bir diğer sonucu da, iş kavramının piyasada mübadele şansı olan ücretli emek ve istihdamla eşdeğer tutulmasıdır. Erken sanayileşme döneminin liberal ekonomik anlayışı, kamusal ve özel alanların sınırlarını da çok keskin bir şekilde çizip ücretli iş ve ücretsiz ev işini birbirinden ayırmıştır. Toplum için ev içindeki ücretsiz emek her ne kadar hayati önem taşısa da, piyasada mübadele değeri olmadığı sürece mevcut ekonomik modelde değersiz olarak görülmüştür.\n\nResim 3.2\n\n1943 Yapımı “Career Girls” Film Afişi\n\n1943 tarihli film afişinde bir kadın, birbirine ters yönlere bakan iki erkeğin arasında gösterilir.\n\nİşçi sınıfı aileleri için bu süreç daha farklı bir şekilde deneyimlendi. Üretim biriminin aile olduğu sanayileşme öncesinde, cinsiyete dayalı bir işbölümü olsa bile bu durum kadınları erkeklere ekonomik olarak bağımlı kılmamaktaydı. Sanayileşmenin ilk dönemlerinde de erkek, kadın ve çocukların fabrikalarda işgücüne birlikte katılmaları söz konusuydu. Bu dönemde, zorlu çalışma şartları, sağlıksız yaşam koşulları işçi ailelerini olumsuz yönde etkilemekteydi. İngiltere’de işçi nüfusun zor koşullarıyla ilgilenen burjuva sınıfının başlattığı hareket, fabrikalardaki çalışma hayatının işçi ailelerini yıprattığı üzerinde durmuştur. Daha önce bahsedilen orta sınıf ideallerinden yola çıkan bu harekette, çalışan kadının evi ihmal ettiği, bu ihmal sonucu kocanın içkiye alıştığı, çocukların sahipsiz kalıp dağıldığı, genç kızların erkeklerle aynı fabrikalarda çalışmalarının ahlaka uygun olmadığı ve işçi ailesinin dağılma yoluna gittiği düşüncesi hâkim olmuştu. Bu kaygılarla, kadını ve aileyi işgücü piyasasının yıpratıcı etkisinden korumak ve aileyi kadın gelirine olan ihtiyacı ortadan kaldırmak için aile ücreti prensibi öne sürülmüştür.\n\nAile ideolojisinin yaygınlaşması ve toplumun tüm kesimlerince benimsenmesindeki bir önemli faktör aile ücreti uygulamasıdır. Aile ücreti, erkeğin aldığı ücretin bir aileyi geçindirecek miktarda olması gereken ücrettir. Bu ücretlendirme, evin geçindiricisi/ aile reisinin erkek olduğu görüşünü güçlendirdiği gibi kadın ve çocukların dışarıda çalışma şansını da ortadan kaldırmıştır. Zamanla, kadınlar ve çocuklar fabrika işlerinden dışlanıp ekonomik olarak kocaya/babaya bağımlı hale gelmeye başladılar. Bu uygulama kadınları ücretli işgücünün dışında tutmakta ve kadınların kocalarına olan ekonomik bağımlılığının artmasında önemli bir etkendir. Böylece kadın ev işi yükümlülüklerini yerine getirmesinin karşılığında erkek de evin geçimini sağlamakla yükümlü olmuştur.\n\nGünümüzde de halen geçerliliğini koruyan aile ücreti ve erkeğin evin geçindiricisi olduğu ideolojisi kadınların hem aile içindeki konumlarını hem de çalışma hayatını önemli bir şekilde etkilemektedir. Kadınların çalışmasının ve gelirinin aileye ek gelir, ekonomik katkı sağladığı kabul edildiği için genellikle daha düşük ücret ödenir. Ancak, aile ücreti kazanan bir erkeğin olmadığı hanelerde bu sistem kadın yoksulluğunu yaratır ve kadınlar için evliliği zorunlu kılar.",
+          "level": 1,
+          "start": 1294.289,
+          "end": 1562.651,
+          "duration": 268.362,
+          "tts_parts": 1,
+          "chars": 4897
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "AİLE İÇİ İŞ BÖLÜMÜ",
+      "start": 1564.251,
+      "end": 2114.774,
+      "chunks": [
+        {
+          "id": "c011",
+          "title": "AİLE İÇİ İŞ BÖLÜMÜ",
+          "text": "Her ne kadar modern toplumlarda aileler tüketim birimi olarak algılansa da üretim birimi olma özelliklerini de büyük ölçüde devam ettirmektedir. Ev içi bakım ve hizmetlerin yerine getirilmesi, çocukların yetiştirilmesi için çok ve çeşitli görevler vardır. Kadının öncelikli görevi olarak kabul edilen ev işlerinin çok zaman ve emek alması, aile sosyolojisi alanında yapılan çalışmaları aile içinde zamanın kullanımı ve aile içi görevlerin dağılımı meselelerini incelemeye yöneltmiştir.",
+          "level": 1,
+          "start": 1564.251,
+          "end": 1591.542,
+          "duration": 27.291,
+          "tts_parts": 1,
+          "chars": 521
+        },
+        {
+          "id": "c012",
+          "title": "Zamanın Kullanımı",
+          "text": "Kadın ve erkeklerin toplumsallaşma süreçlerindeki farklılık onların zaman algısını ve zaman kullanımını şekillendirir. Kadın ve erkeklerden toplumun farklı beklentileri cinsiyetçi bir zaman algısını da beraberinde getirmektedir. Örneğin, erkekler için gelecekte elde edilecek başarılı bir kariyer vurgusu yapılırken, kadınlar için çevresindekilerin günlük gereksinimlerini gidermenin önemli olduğu vurgusu yapılır. Bu da erkeklerde gelecek odaklı ve gelecek için hazırlığa yönelik bir zaman algısı yaratır. Kadınlarda ise, şimdiki zaman ve gündelik deneyimler çerçevesinde bir zaman algısı oluşur. Maines ve Hardesty çalışmalarında, genç erkeklerin geleceğe dair planlarının eğitim, iş hayatı ve aile kurmak şeklinde doğrusal bir çizgide seyrettiği ortaya çıkmıştır. Diğer yandan genç kadınların geleceğe dair planları ise engeller ve kesintilerle belirlenmiştir. Bu araştırma sonucunda genç kadınların kuracakları ailenin yapılan zaman planlamasında sıkıntı yaratacağı, aile ve iş zamanlarının birbiri ile çatışacağı endişesi ağır basmaktadır.\n\nHall kadın ve erkeğin cinsiyete dayalı farklı zaman deneyimlerini Monokronik ve Polikronik zaman kavramları ile açıklar. Monokronik zaman geleneksel olarak erkek egemen iş dünyası, siyaset alanı ve uzmanlık alanlarında geçerlidir. Polikronik zaman da geleneksel olarak kadınların bulunduğu ev ve aile alanlarında geçerli bir zaman kullanımı olarak ifade edilir. Monokronik zaman daha çok görev odaklı, planlanmış birbirini takip eden davranış kalıplarını içerirken polikronik zaman, birçok işin aynı anda yürütüldüğü, kişiler arası etkileşimlerin devreye girdiği şimdiki zamanı içerir. Bu sınıflandırmayı destekleyen çeşitli çalışmalarda da kadınların bir seferde iki ve daha fazla iş tamamladığı, erkeklerin ise bir kerede sadece bir görevi yerine getirdiği ortaya çıkmıştır.\n\nZaman kullanımının cinsiyete dayalı farklılığı, iş yükünün kadın ve erkekler arasındaki dağılımından kaynaklanır. Günümüzde kadınların işgücüne katılımında yoğun bir artış gözlemlense de geleneksel iş bölümü geçerliliğini korumaktadır. Çalışma hayatına katılmalarına rağmen kadınların birincil sorumluluklarının ev işi olması devam eder. Erkekler halen evin geçindiricisi olarak görülürken, çalışan kadınlar da ücretli iş ve ev işini bir arada yürütme ve bu süreçte ev işini ihmal etme endişesini erkeklerden daha yoğun bir şekilde hissederler. Toplumsal olarak kadınların ailelerine ve erkeklerin de ücretli işlerine önem vermesi yönündeki dayatma, kadının zamanının erkeğin zamanına göre değer kaybetmesi, buna karşılık ücretli ve ücretsiz işlerinin düşük statülü olması sonucunu doğurur.",
+          "level": 2,
+          "start": 1592.442,
+          "end": 1732.387,
+          "duration": 139.946,
+          "tts_parts": 1,
+          "chars": 2649
+        },
+        {
+          "id": "c013",
+          "title": "Ev İşi ve Cinsiyete Dayalı İşbölümü",
+          "text": "Resim 3.3\n\nAile içinde cinsiyete dayalı rollerin çocukluktan itibaren içselleştirilmesi.\n\nÇizimde iki kişi, üst üste yığılmış kitapların ve ev eşyalarının bulunduğu bir ortamda görülür.\n\nAile çerçevesinin dışında kalmak kaydıyla, kadınların üretiminin bir mübadele değeri vardır. Sanayileşmeyle birlikte, aile üretimi ev işiyle sınırlandırılır, kadının buna indirgenmiş karşılıksız üretimine ev işi denir. Günümüzde, kadının emek gücünün bir bölümüne hala el konulmuş durumdadır, aile yükümlülüklerini yerine getirmek zorundadır. Dışarıdaki işi ev işlerinden muaf kılmadığı gibi, ev işlerine zarar da vermemelidir.\n\nDaha önce de belirtildiği üzere, aile içinde görülen ev işinin, kapitalist sistem için gerekli nitelikte işgücünün sağlanmasında maliyeti en aza indirdiği şeklindeki Marksist yaklaşımlar bu alanda ciddi bir yer tutar. Aile içi iş bölümünü sosyolojik olarak araştıran ve ev içi emeği de iş olarak kabul eden ilk feminist sosyolog Ann Oakley, zamanla eşlerin ev işinde ve ücretli işlerde daha eşit ve paylaşımcı bir görev dağılımı benimsemeye bağladığı görüşüne karşı çıkar. Ev işleri eşler arasında paylaşılsa da genelde erkekler kadınlara “yardım” ederler ve eğer önemli bir ev işi yerine getirilmemişse bunun sorumluluğu yine kadında aranır.\n\nToplumsal cinsiyet kavramını ilk kez kullanan feminist akademisyenlerden Ann Oakley’e göre: “Toplumsal cinsiyet bir kültür meselesidir, erkek ve kadınların ‘eril’ ve ‘dişil’ olarak sosyal sınıflandırılmasına işaret eder.. Oakley, günümüz toplumundaki algılanışıyla ev işi ve ev kadınlığı rolünü şu şekilde tanımlar: ev işleri ve ev kadınlığı tamamen kadınlara verilmiş bir rol olup, bu durum kadınların erkeklere ekonomik olarak bağımlı olmasını gerektirir. Ev işi özel alanda, karşılığı ödenmeyen ve görünmez kılındığı gibi, ücretli işle kıyaslandığında ‘iş’ olarak kabul edilmez. Önemli bir zaman ve emek harcanmasına rağmen ev işi tatmin ve prestij sağlamaz..\n\nAslında bu alandaki tartışmaların en büyük katkısı cinsiyete dayalı işbölümünün ve bunun sonucunda kadınların aile içinde ev işleri ile uğraşmalarının doğal olmadığı vurgusudur. Ecevit’in (1993) de belirttiği üzere, cinsiyete dayalı iş bölümü sadece bir görev dağılımından ibaret değildir. Bu iş bölümü, değer yargıları içeren, taktir statü ve ayrıcalık yaratan, buna bağlı olarak bağımlılık ve iktidar ilişkileri kuran bir mekanizmadır. Eskiden ev içi faaliyetlerin bir bölümünü oluşturan ve kadınların karşılıksız yaptığı işlemler artık ev dışında gerçekleşmektedir. Kadınlar tarafından aile dışı hizmetler olarak yapıldığında ücrete tabi olan yemek, temizlik, çocuk bakımı gibi işlerin aile içinde bir karşılığının olmamasının işlerin doğasına bağlı olmadığını gösteriyor.\n\nTablo 3.3 Türkiye’de ev işlerinin genellikle kim tarafından yapıldığı (%)\n\nYemek Yapma, Erkek için 2, Kadın için 87,1, Aile fertleri beraber için 9,5, Hane halkı ferdi olm. akraba için 0,8, Dışarıdan biri ücret karşılığı için 0,4, Evimizde yapılmıyor için 0,2. Ütü, Erkek için 2,2, Kadın için 84,3, Aile fertleri beraber için 9,5, Hane halkı ferdi olm. akraba için 1, Dışarıdan biri ücret karşılığı için 0,9, Evimizde yapılmıyor için 2,2. Çamaşır (Makine bile olsa), Erkek için 1,9, Kadın için 88,7, Aile fertleri beraber için 7,7, Hane halkı ferdi olm. akraba için 1,1, Dışarıdan biri ücret karşılığı için 0,5, Evimizde yapılmıyor için 0,2. Bulaşık (Makine bile olsa), Erkek için 2, Kadın için 87,2, Aile fertleri beraber için 9,4, Hane halkı ferdi olm. akraba için 0,8, Dışarıdan biri ücret karşılığı için 0,4, Evimizde yapılmıyor için 0,2. Evin gün içinde toplanması, Erkek için 2,3, Kadın için 80,2, Aile fertleri beraber için 16,1, Hane halkı ferdi olm. akraba için 0,7, Dışarıdan biri ücret karşılığı için 0,5, Evimizde yapılmıyor için 0,3. Günlük alışveriş, Erkek için 33,3, Kadın için 37,7, Aile fertleri beraber için 26,8, Hane halkı ferdi olm. akraba için 1,3, Dışarıdan biri ücret karşılığı için 0,3, Evimizde yapılmıyor için 0,6. Aylık faturaların ödenmesi, Erkek için 69,1, Kadın için 17, Aile fertleri beraber için 10,2, Hane halkı ferdi olm. akraba için 2,8, Dışarıdan biri ücret karşılığı için 0,4, Evimizde yapılmıyor için 0,5. Küçük bakım onarım tamir, Erkek için 68,4, Kadın için 6,7, Aile fertleri beraber için 6,4, Hane halkı ferdi olm. akraba için 4, Dışarıdan biri ücret karşılığı için 13,5, Evimizde yapılmıyor için 1,2. Evin badanası, Erkek için 37,7, Kadın için 10, Aile fertleri beraber için 13,3, Hane halkı ferdi olm. akraba için 4,4, Dışarıdan biri ücret karşılığı için 32,9, Evimizde yapılmıyor için 1,7.\n\nTürkiye’de ev içi iş bölümünün ve aile içinde cinsiyet rollerinin nasıl dağıldığını, TÜİK’in Aile Yapısı Araştırması bulguları çarpıcı bir şekilde ortaya koymaktadır. Tablo 3.3’te de görüleceği üzere, yemek, ütü, çamaşır/bulaşık yıkama, evin toplanması gibi ev içini ilgilendiren ve ev içine bağımlı kılan işler yüzde 80 hatta 90’lara varan oranla kadınlar tarafında gerçekleştirilmektedir. Yüzde 8’den yüzde 15’e kadar değişen bir oranda da bu işler ailenin diğer fertleriyle –büyük bir ihtimalle ailedeki diğer kadınlar ve çocuklarla- birlikte yapılmaktadır. Erkeğin ise bu işlere katılım oranı yüzde 2 civarında seyrettiği görülmektedir.\n\nErkek ve kadınların, günlük alışveriş gibi evin dışını yani kamusal alanı içeren ev işi faaliyetini gerçekleştirme oranları ise görece birbirine yakındır (yüzde 33,3 erkekler, yüzde 33,7 kadınlar). Ancak konu faturaların yatırılması, gibi mali işlere gelince ailede erkeklerin maddi kaynakların yönetimi konusunda kontrolü ellerinde bulundurduğu söylenebilir. Faturaların ödenmesi hem evin dışına çıkmayı hem de hane içi gelir ve giderlerin denetimini içerir, bu durumda faturaların yüzde 70 oranında erkekler tarafından ödenmesi anlamlıdır. Bunun dışında tamirat ve evin badanası gibi cinsiyetçi iş bölümünde erkeklere atfedilmiş görevler Türkiye’deki ailelerde de yüksek oranda erkekler tarafından gerçekleştirilmektedir.",
+          "level": 2,
+          "start": 1733.287,
+          "end": 2114.774,
+          "duration": 381.487,
+          "tts_parts": 1,
+          "chars": 6723
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "AİLEDE GÜÇ İLİŞKİLERİ",
+      "start": 2116.374,
+      "end": 2346.749,
+      "chunks": [
+        {
+          "id": "c014",
+          "title": "AİLEDE GÜÇ İLİŞKİLERİ",
+          "text": "Hem toplumda hem de aile içinde kadın erkek arasındaki güç ve tahakküm ilişkisini açıklamadaki kilit kavram ataerkilliktir (patriyarki). İleride feminist teorileri açıklarken daha detaylı olarak ele alınacak bu kavram, erkeklerin tarih boyunca kadınlar üzerinde egemenlik sağlayıp bunu sürdürmelerinin mekanizmalarını, ideolojisini ve toplumsal yapılarını kapsar.Erkek egemenliği ortak paydasında ataerkilliği ortaya çıkaran etkenler toplumsal, kültürel, ideolojik, politik, ekonomik, cinsiyetçi ve biyolojik olarak oldukça geniş bir çerçeveye yayılır. Cinsiyetçi iş dağılımı, kadına ve erkeğe biçilen farklı roller ataerkillik sistemini yeniden üretir ve kadınları erkeklere bağlı ve pasif bireylere dönüştürür. Kültürel olarak belirlenen normlar bu sistemi meşrulaştırır. Kendi rollerinin dışına çıkan kadınlar cezalandırma ya da baskı gibi toplumsal tepkilere maruz kalırlar. Annelik, ya da evin geçindiricisi gibi kadınlara ve erkeklere atfedilen roller de bu ataerkil ideolojiye dayanır. Yine bu roller, kimin çalışıp para kazanacağını kimin evde kalıp aile üyelerinin bakımını sağlayacağını belirler. Aile içindeki ilişkilere bakıldığı zaman, kadınlar eşlerinin ve çocuklarının ihtiyaçlarını önceledikleri, ekonomik olarak sıkıntılı dönemlerde aile üyelerinden kadınların giyim ve beslenme gibi ihtiyaçlarını erteledikleri görülmektedir. Aile içi maddi kaynakların (para, bilgisayar, araba gibi) kullanımında erkek ve çocukların önceliği ve kadınların bunlar üzerindeki eşit derecede kontrol sahibi olamaması yine cinsiyetçi rol dağılımıyla ilgilidir. Bu rollerin içselleştirilmesi sonucu, erkek dışarıda çalışıp para kazandığı için evin kaynaklarının kontrolünde ve kullanılmasında öncelik hakkı olduğu düşünülür. Kadın ise eve para getirmediği için yaptığı işler çalışma olarak algılanmaz. Kadının ekonomik olarak bağımlı konumu da maddi kaynaklar üzerinde hak ve kontrol talep etme şanslarını azaltır.\n\nResim 3.4\n\nAile içinde güç ilişkileri ile ilgili temlisi bir çalışma\n\nÇizim, elini öne uzatan bir kişinin yanında kadın ve erkek simgelerini kullanarak aile içindeki güç ilişkilerini örnekler.\n\nAile içindeki statü ve maddi kaynakların tüketimi ile ilgili olarak, Delphy (1999: 63-\n\n80) 19. yy’da Fransa’da dar gelirli köylü ailelerin gıda tüketiminin bireyin aile içindeki konumuna göre nasıl değiştiğini ortaya koyar. Delphy, aile içindeki güç ilişkilerinin, kaynakların paylaşımı ve tüketim pratiklerine nasıl yansıdığı açısından çarpıcı bir tablo çizer. Örneğin et, reçel gibi lüks gıda tüketimi ya da yemeğin en iyi kısımları evin reisi için ayrılırken kadınlar, çocuklar ve yaşlılar buna dokunamazlar. Tüketme hakkı olmadığı halde bu yiyeceklerin hazırlanmasından sorumlu olan kadın, erkeğin çıkarlarını koruyan fedakâr anne ve eş rolünü içselleştirerek bu tüketim pratiğine uyar.\n\nKonuyla ilgili alanyazında, Türkiye’de tarihsel olarak aile içi güç ilişkilerini belirleyen ve otoriteyi erkek soyuna veren ataerkil aile anlayışının hakim olduğu vurgulanır. Türkiye’deki ataerkil aile yapısında kadın ve erkekler için farklı statüler söz konusudur. Ayrıca, kadınların üreme kapasiteleri ve emeğine koca ve kocanın ailesi tarafından el konulur. Osmanlı’daki evlilik pratikleri, kadını ev içinde ve ev dışında sıkı bir denetim altında tuttuğu gibi erkeğe de birden fazla kadınla evlenebilme ve istediği zaman karılarını boşayabilme gibi çok geniş haklar veriyordu. Cumhuriyet reformları, kadınların statüsü ve toplumsal yaşama katılımı konusunda değişiklikler getirse de, bu değişiklikler sadece belirli kentli nüfusla sınırlı kalmıştır.\n\nKandiyoti, toplumun geri kalanında ve özellikle geniş kırsal kesimde geleneksel ataerkil yapının şekil değiştirme sürecini 1950’lere sermayenin kırsal alana girişine bağlar. Artık kırsal bölgelerde erkeklerin aile reisliği statüsü, dışarıdaki sermaye, eğitim, siyasi kaynaklar gibi dış kaynaklara ulaşma yeteneklerine bağlı hale gelmişti. Türkiye’nin modernleşme sürecini, geleneksellikten modernliğe doğru bir süreç olarak açıklayan modernleşme teorisine göre, kırsal ve geleneksel geniş aileden modern ve kentsel çekirdek aileye doğru bir dönüşüm gözlenmektedir.",
+          "level": 1,
+          "start": 2116.374,
+          "end": 2346.749,
+          "duration": 230.374,
+          "tts_parts": 1,
+          "chars": 4224
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "KADIN İLE İLGİLİ TEORİK YAKLAŞIMLAR",
+      "start": 2348.349,
+      "end": 2755.944,
+      "chunks": [
+        {
+          "id": "c015",
+          "title": "KADIN İLE İLGİLİ TEORİK YAKLAŞIMLAR",
+          "text": "Feminizm hakkında kesin ve net bir tanım yapmak zordur. Tarih boyunca kadınların mücadelesi çok farklı yöntemler izledi ve çeşitli anlamlar geliştirdi. Doğal olarak kadınlar için mücadele edenlerin düşünceleri ve amaçları da zaman içinde değişti. Bu bölümde, kadın çalışmalarında yer alan belli başlı teoriler ele alınacaktır. Kısaca, feminizm, kadınların toplum içindeki konumunu, kadınların yalnızca kadın olmalarından dolayı yaşadıkları sorunları yani açıkça kadınların ezilmişliğini sorgulayan, tarih boyunca kadınların mücadelelerine temel oluşturup yön veren düşünceler akımı şeklinde ifade edilebilir.\n\nRamazanoğlu’na göre feminizm, toplumda cinsler arası ilişkileri ve erkekle kadın deneyimlerinin farklılıklarını açıklayan çeşitli toplumsal teorilerdir. İleride görüleceği üzere feminizminin birçok türü ve çok farklı yaklaşımları vardır. Yine de belirli ortak özelliklerini sıralamak gerekirse:\n\n- Feminizmin tüm türleri kadınları erkeklere bağımlı kılan ilişkilerin değiştirilmesini savunur.\n\n- Çeşitli toplumlarda, normalleştirilen, doğal sayılan ve arzu edilir bulunan birçok durumu sorgular.\n\n- İnsanlığın tüm tarihini ve geleceğini sorgular.\n\n- Politik pratiği vardır.\n\n- Erkek-kadın ilişkilerinin dönüştürülmesini, herkesin olanaklarını geliştirebilme fırsatına sahip olabilmesi için dünyanın değiştirilmesini savunur.\n\n- Politik pratikler: kadınların kendi yaşamlarına hâkim olmasını ve kadın-erkek ilişkilerini değiştirmeyi hedefler.\n\n- Bu hedeflere yönelik çağrıları her zaman direnişle karşılanır.\n\n- Kadın-erkek ilişkilerinin niteliği açısından tarafsız değillerdir.\n\n- Bildiğimizi sandığımız şeyleri nasıl bildiğimiz konusunda ciddi sorular ortaya atar..\n\nBu ortak özellikleri taşıyan feminist yaklaşımlar liberal feminizm, radikal feminizm, Marksist feminizm olmak üzere ele alınacaktır.",
+          "level": 1,
+          "start": 2348.349,
+          "end": 2448.348,
+          "duration": 100,
+          "tts_parts": 1,
+          "chars": 1845
+        },
+        {
+          "id": "c016",
+          "title": "Liberal Feminizm",
+          "text": "Bir toplumsal grup bilinci olarak feminizmin önkoşulu eşitlik kavramı şeklinde ifade edilebilir. Eşit yurttaşlık ilkesinin tüm toplum için geçerli olduğu savunulunca, kadınlar bu ilkenin toplumun birçok alanında kendilerini kapsamadığının farkına varmaya başladılar. Liberal feminizmin öncülerinden, Marry Wollstonecraft’ın 1792’de yazdığı Kadın Haklarının Doğrulanması adlı yapıtı, feminizmin ilk temel ürünü olarak bilinir. Rousseau’nun eşitliği ve hümanizmi vurgulayan siyasal düşüncesinden etkilenen Wollstonecraft, kadın ve erkeklerin doğal kapasitelerinin farklı olmadığı halde, toplum içindeki eşitsizliklerinin temelini eğitimde bulur.. Wollstonecraft, kadınların ezilmişliğini eğitimdeki fırsat eşitsizliğine dayandırır. Wollstonecraft, 18. yy Aydınlanma ideallerinin erkek özellikleri olarak ussallık ve eğitimi yüceltirken, kadınların yetiştirilme tarzında bu özelliklerin eksik kaldığını vurgulamıştır. Kadınların durumundan duyduğu memnuniyetsizliğini şu şekilde dile getirir; “Bir yandan tutkular böylesine pohpohlanırken, öte yandan yargı yetisi de hiç biçimlendirilmeyince sonuç ne olabilirdi ki? Kuşkusuz çılgınlık, delilik karışımı bir şey.”. Anlaşılıyor ki bu görüşte, erkek becerilerinin önemi ve kadınların da eşit haklara sahip olabilmesi için bu becerilerin eğitim yoluyla kazanılması gerektiği düşünülmekteydi. Ancak erkeklere özgü bu becerilerin neden üstün olduğu hatta neden kişisel özelliklerin belli cinsiyetlere atfedildiği sorgulanmamıştır.\n\nResim 3.5\n\nKadınların Oy Hakkı Talebi\n\nKadınlar “Votes for Women” yazılı pankartı tutar.\n\n18. ve 19. yy feminist hareketler daha çok kamusal alandaki eşitsizliklere odaklanır. Yasal düzenlemelerin kadınları sınırlandırdığı, kadınlara fırsat eşitliği sunulmadığı vurgusu hâkimdir. Bu yüzden bu dönem kadın hareketleri mülkiyet, seçme seçilme, velayet hakları, eğitim ve çalışma alanında birtakım kazanımlar için mücadeleleri kapsamıştır.\n\nGörüleceği üzere, liberal feminizm, toplumun var olan yapısını fazla sorgulamadan eşit haklar ve olanaklar etrafında kampanyalar yürütmüştür. Cinsiyet rolleri ve eşitsizliğin kökeninde yatan nedenler de liberal feministlerce sorgulanmamış, kamusal alanda eşit haklar için mücadele ile sınırlı kalınmıştır. Liberal feminist hareketler, kadınların daha iyi yaşam koşulları için mücadele verirken sorunların kökenine inip, bu eşitsizliğe neden olan anlayışları sorgulamamışlardır.",
+          "level": 2,
+          "start": 2449.248,
+          "end": 2584.162,
+          "duration": 134.914,
+          "tts_parts": 1,
+          "chars": 2484
+        },
+        {
+          "id": "c017",
+          "title": "Radikal Feminizm",
+          "text": "Liberal feminizmden farklı olarak, kamusal alanda hak ve eşitlik arayışının ötesine geçip kadınları, erkek egemen dünyada evrensel olarak ezilen bir kız kardeşlik olarak tanımladı. Radikal feministler, erkek egemen toplumda kadınların ortak bir ezilmişlik deneyimlediğini vurguladılar. Bunun yanı sıra ‘kişisel olan politiktir’ sloganıyla en mahrem insan ilişkileri, şiddet ve cinsellik politik alana taşındı. Tecavüz ve kadına yönelik şiddetin kamu politikalarına dönüştürülmesi sağlandı.\n\nRadikal feministler, kadınların aşağı konumunu meşrulaştıran tüm erkek egemen söylemleri ve kadının ezilmesine yol açan toplumsal düzenin meşruluğunu sorguladı. Kadınların ezilmişliğini kadın-erkek arasındaki iktidar ilişkisi olarak açıklayan ve bunu da toplumda egemen olan ataerkillik (patriyarki) düzenine dayandıran Millett, Morgan ve Firestone gibi yazarlar, ilk bütüncül ataerkillik tahlillerini yapmaları açısından da önemlidir. Firestone’a göre ataerkillik, toplumdaki tüm iktidar ilişkilerini kapsayan ve onun kaynağı olan bir düzen, Millet’a göre ise, ekonomik ve siyasal çelişkilerin öncesinde var olan bir düzendir.\n\nHartmann ataerkilliği, “maddi temeli olan ve hiyerarşik olsa da erkekler arasında, onların kadınlara egemen olmalarını sağlayan bir karşılıklı bağımlılık ve dayanışma kuran ya da yaratan erkekler arası toplumsal ilişkiler dizisi” olarak tanımlar. Erkeğin kadının emek gücü üzerinde denetim kurması ataerkilliğin maddi temelini oluşturur.\n\nAtaerkillik aynı zamanda erkek iktidarının doğal, normal doğru ve haklı olduğunu ileri süren ideolojik meşrulaştırmaları da kapsamaktadır. Bu açıdan hayatın her alanındaki güç ilişkilerine bakan radikal feministler, ataerkillik kavramıyla, kadın-erkek arasındaki güç ilişkisinin sadece kamusal alanda değil özel hayatın tüm alanlarında olduğunu gösterdiler. Bu sayede kişisel deneyimlerin politikanın bir parçası olabileceğini ve kadınların ortak deneyimlerinden meydana gelen ortak çıkarların fark edilmesini sağladılar.",
+          "level": 2,
+          "start": 2585.062,
+          "end": 2692.311,
+          "duration": 107.249,
+          "tts_parts": 1,
+          "chars": 2014
+        },
+        {
+          "id": "c018",
+          "title": "Marksist Feminizm",
+          "text": "Radikal feminist hareketlerden etkilenen sosyalist feministler, solcu örgütlerdeki ikincil rollerinin bilincine vardılar. Radikal feministler, kadınların sırf kadın olduğu için ezildiğini savunurlar. Bundan etkilenen Marksist feministler, kendi politik örgütlerinde ve hareketlerinde erkeklerin arkasında kaldıklarını ve ikincil roller oynadıklarını fark ettiler. Bu cinsiyetçiliğe karşı oluşan tepkide kadın-erkek arasındaki çıkar çatışmaları gündeme geldi. Sosyalizmin, erkek egemenliği sorununa bir çözüm getiremediğini anlayan bu grup feministler, Marksist teori ve uygulamalarının yeterliliğini sorguladılar.\n\nMarksist feministler, kadınların ezilmişliğini ataerkil düzen ve sonrasında da kapitalist sisteme dayandırdılar. Sosyalist feministlere göre kapitalist toplum, kendisinden önceki ataerkil düzene yaslanarak gelişmiştir. Bu gelişme sırasında da cinsiyete dayalı ev işi/ücretli iş paylaşımı giderek yerleşmiştir. Üretimin ev dışında bir alanda yer alması, aileyi ekonomiden kopuk bağımsız bir dünya olarak yaşanmasına yol açmıştır. Böylelikle bu düşünürler özel alan, aile alanını kadınla ilişkilendirilmesinin sebebini kapitalist sistemde ararlar.",
+          "level": 2,
+          "start": 2693.211,
+          "end": 2755.944,
+          "duration": 62.733,
+          "tts_parts": 1,
+          "chars": 1195
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "KADIN EMEĞİ",
+      "start": 2757.544,
+      "end": 2991.261,
+      "chunks": [
+        {
+          "id": "c019",
+          "title": "Ev İçi Emek",
+          "text": "Kadın/ev ilişkisi ve kadınların ev içi emeği ile sorumlu tutulmasını Molyneux (1992: 118-\n\n120) kapitalist sistemin ücret biçimine, cinsiyete dayalı işbölümüne, kadın işsizliğinin yüksek olmasına ve çoğu toplumlarda kadınların yeniden-üretim rollerine verilen değere bağlar. Aile ücreti uygulaması yani erkeklerin tüm ailenin bakımını sağlayacak ücret almaları kadınların tam gün ev kadını olmalarını ekonomik olarak mümkün kılar. Bu aile ücreti prensibi, cinsiyete dayalı işbölümüne dayandırılır. Kadını ekonomik olarak erkeğe bağımlı kılan bu işbölümü beraberinde tahakküm ilişkilerini de dayatır. Aile ücreti kadınlarda işsizlik oranının yüksek olmasında etkilidir. Ekonomik kriz dönemlerinde, erkeklerin evin geçindiricisi olduğu ve ailenin geçiminin kocanın ekonomik faaliyetine bağlı olduğu gerekçesiyle işyerlerinde ilk işten çıkarılanlar kadınlar olur. Son olarak kadınların birincil rollerinin annelik olması ve doğurganlık özelliklerine toplum tarafından verilen değer, kadınların dışarıda çalışmasını kısıtlayıcı bir etken haline gelir.. Sanayileşmeyle birlikte, aile üretimi ev işiyle sınırlandırılır, kadının buna indirgenmiş karşılıksız üretimine ev işi denir. Delphy, ev işini; ev içinde ev kadını tarafından yapılan çalışma: yemek, çamaşır yıkama, ütü, dikiş, alış veriş, temizlik anlamında evin ve çocukların bakımı şeklinde tanımlar. Delphy’e göre, tüm toplumlar, çocuk yetiştirilmesi ve eviçi hizmetlerde kadınların karşılıksız emeğine bağımlıdır. Bu hizmetler ancak bir bireyle (koca) kurulan özel bir ilişki çerçevesinde sunulabilir. Yine bu hizmetler ekonomi alanından dışlandıkları için değer taşımazlar, bunlara ücret ödenmez. Bu hizmetlerin karşılığında kadınların eline geçen yaptıkları işten bağımsızdır. Yani, yapılan işin karşılığı olan bir hak gibi değil bağış gibi verilir. Kocanın tek görevi karısının ihtiyaçlarını karşılamak yani onun emek gücünün bakımını sağlamaktır. Aslında bu hizmetlerin ekonomi alanında dışlanması, ev içi üretimin doğasından kaynaklanmaz. Zira, aynı hizmetler evin dışında yapıldığı zaman lokantada çalışanlar, çocuk bakıcıları, hizmetliler emeklerinin karşılığını alırlar.\n\nResim 3.6\n\nCinsiyet Rolleri\n\nToplumsal cinsiyet rolleri, “Masculine” ve “Feminine” yazıları altında ayrı figür kümeleriyle gösterilir.",
+          "level": 2,
+          "start": 2757.544,
+          "end": 2888.175,
+          "duration": 130.63,
+          "tts_parts": 1,
+          "chars": 2341
+        },
+        {
+          "id": "c020",
+          "title": "Ücretli Emek",
+          "text": "Aile çerçevesinin dışında kalmak kaydıyla, kadınların üretiminin bir mübadele değeri vardır. Ecevit, kadının cinsel iş bölümü sürecini iki durumda yaşadığını söyler: ev işi ve çocuk bakımı; ev dışında ücret karşılığı çalışma. Yazara göre kadının toplumsal konumunu belirleyen de cinsiyete dayalı olarak verilen kadının ‘ikili emeğidir’. Ücretli kadın emeğinin özelliklerini Ecevit şu şekilde sıralar:\n\n- Ekonomik yapı içinde bazı sektörler ve bazı sektörler içinde belirli meslekler kadınlaşmıştır. Örneğin hizmet sektörü, sağlık sektöründe hemşirelik gibi kadınlar belirli alanlarda yığılmıştır.\n\n- İşyerlerinde de kadınlar daha çok, en düşük ücretli ve en az beceri gerektiren bölümlerde çalışırlar.\n\n- Kadınların çalıştıkları işler yükselme imkanı vermez, kadınlar başladıkları statünün çok az üstüne çıkabilirler. Kadınlar karar verici, sorumluluk gerektiren pozisyonlardan çok yönetilen, emir alan konumundadır.\n\n- Kadınlar, aynı işte çalışan erkeklere göre daha düşük ücret alırlar.\n\n- Çoğunlukla yarı-zamanlı olarak çalışan kadınların istihdam edildiği hizmet sektörü, genelde düşük ücretlidir, örgütsüzdür ve sosyal güvencesi yoktur.\n\n- Kadınların örgütlenme ve sendikalaşma oranları düşüktür.\n\n- Ailenin temel geçindiricisi sayılmadıkları için işten çıkarılma riskleri daha fazladır..\n\nGörüldüğü üzere, kadınlar çalışma hayatına girip ekonomik alanda yer edinseler de bu durum, onları ezilmişlikten ve ev işi sorumluluklarından kurtarmamıştır. Buna ek olarak, cinsiyetçi iş bölümünün kendisini ekonomik alanda da gösterdiği açıktır. Erkek işi/erkek mesleği, kadın işi/kadın mesleği ayrımının yapılması, kadın yoğun işlerin düşük statüde, daha düşük ücretli olması, işsiz kalma riskinin daha yüksek olması kadının ikincil toplumsal konumunun ve bunun sebebi olarak cinsiyetçiliğin toplumun her alanına nüfuz ettiğinin bir göstergesidir.",
+          "level": 2,
+          "start": 2889.075,
+          "end": 2991.261,
+          "duration": 102.187,
+          "tts_parts": 1,
+          "chars": 1860
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "KADINA YÖNELİK ŞİDDET",
+      "start": 2992.861,
+      "end": 3605.325,
+      "chunks": [
+        {
+          "id": "c021",
+          "title": "KADINA YÖNELİK ŞİDDET",
+          "text": "Kadına yönelik şiddet, bireyin sadece kadın olmasından ötürü, aile içinde, işyerinde ya da çevresindeki kişilerden gördüğü bedensel bütünlüğüne, hayatına, onuruna, özgürlüğüne ve güvenliğine yönelik her türlü saldırıdır. Bu saldırı, kadınları bastırma, cezalandırmak, fiziksel ve psikolojik bütünlüklerini bozmak amacıyla, tehdit ve zor yoluyla fiziksel, cinsel ve psikolojik acı veren tüm eylemleri kapsar.\n\n1993 yılında Viyana’da düzenlenen Birleşmiş Milletler Dünya İnsan Hakları Konferansı’nda, kadın hakları insan hakları olarak kabul edilmiştir. Birleşmiş Milletler Genel Kurulu’nda 20 Aralık 1993’te kabul edilen “Kadınlara Yönelik Şiddetin Ortadan Kaldırılması Bildirisi”nin ikinci maddesine göre kadına yönelik şiddet:\n\n“Aile içinde cereyan eden ve dayak atmayı, evdeki küçük kız çocuklarına yönelik cinsel suiistimali, çeyize ilişkin şiddeti, evlilikte ırza geçmeyi, kadınların sünnet edilmesini ve kadınlara zarar verici her türlü geleneksel uygulamaları, eş dışındakilerin şiddetini ve suiistimale yönelik şiddeti de içeren fiziksel, cinsel ve psikolojik şiddettir.”. Bildiri’de bu tanıma, kamusal alandaki her türlü cinsel taciz, kadın ticareti ve fahişeliğe zorlamayı içeren her türlü şiddet, devlet tarafından uygulanan fiziksel, cinsel ve psikolojik şiddet de dâhil edilmektedir.\n\nResim 3.7\n\nKadına yönelik şiddet ile ilgili temsili bir çalışma\n\nBir kadın yüzü ile başka insan ve nesne figürleri, üst üste gelecek biçimde çizilmiştir.\n\nBaşbakanlık Kadının Statüsü Genel Müdürlüğü’nce 2009 yayınlanan Türkiye’de Kadına Yönelik Aile İçi Şiddet araştırması, Türkiye’de kadınların maruz kaldığı şiddeti tüm boyutlarıyla ele alarak, mevcut durumu tanımlayıcı ve açıklayıcı bir bilgi sunmaktadır. Bu rapora göre, kadınlar şiddeti sadece eşlerinden ya da birlikte oldukları erkeklerden değil, baba evinden başlayarak yaşamaktadır. Bu çalışmada şiddete maruz kalan kadınların fiziksel ve ruhsal sağlıklarının da ciddi düzeyde etkilendiği ortaya çıkmıştır. Şiddet, her toplumsal gruptan kadını etkilemektedir. Başka bir ifadeyle, her yaş ve eğitim düzeyinden, her gelir grubundan kadınlar şiddeti deneyimlemektedir. Bu raporun ortaya koyduğu diğer bir çarpıcı sonuç da şiddetin kuşaktan kuşağa aktarılmasıdır. Şiddet yaşayan kadınlar ve şiddet uygulayan erkekler kendi ailelerinde de şiddet olduğunu belirtmişlerdir.\n\nTablo 3.4’te Türkiye’de evlenmiş kadınların eşleri ya da birlikte yaşadığı kişiler tarafından fiziksel veya cinsel şiddete uğramalarının yüzdesi, yerleşim yeri, eğitim durumu ve refah düzeyine göre verilmiştir. Türkiye geneline bakıldığında söz konusu kadınların yüzde 41,9’u yaşamlarının herhangi bir döneminde fiziksel ya da cinsel şiddete maruz kalmıştır.\n\nEğitim düzeyinin artmasıyla fiziksel ya da cinsel şiddetin yaşanma oranının da azaldığı görülmektedir. Eğitimi olmayan ve ilkokulu bitirmemiş kadınların yaklaşık yüzde 56’sı yaşamlarının herhangi bir döneminde fiziksel veya cinsel şiddete maruz kalırken, bu oran lise ve üzeri eğitim almış kadınlarda yüzde 27’e düşmektedir. Benzer şekilde refah düzeyi düşük olan kadınların yarısı hayatlarının bir döneminde fiziksel ve cinsel şiddet yaşarken, gelir seviyesi yüksek kadınların yaklaşık yüzde 29’u şiddete maruz kalmaktadır. Her ne kadar eğitim ve refah seviyesi arttıkça kadınlar daha az oranda şiddet mağduru olsalar da, iyi eğitimli ya da yüksek gelirli her 10 kadından neredeyse 3’ünün fiziksel veya cinsel şiddete maruz kalıyor olması ayrıca düşündürücüdür.\n\nTablo 3.4 Eşi veya birlikte olduğu kişi(ler)den fiziksel veya cinsel şiddet yaşamış kadınların yüzdesi\n\nYerleşim yeri, Kent, Yaşamın herhangi bir döneminde için 40,3, Son 12 ayda için 13,5, Evlenmiş kadın sayısı için 7,981. Kır, Yaşamın herhangi bir döneminde için 46,6, Son 12 ayda için 14,1, Evlenmiş kadın sayısı için 2,817. Eğitim, Eğitimi yok/ ilköğretimi bitirmemiş, Yaşamın herhangi bir döneminde için 55,8, Son 12 ayda için 17,4, Evlenmiş kadın sayısı için 2,741. İlköğretim birinci kademe, Yaşamın herhangi bir döneminde için 42,2, Son 12 ayda için 13,1, Evlenmiş kadın sayısı için 5,237. İlköğretim ikinci kademe, Yaşamın herhangi bir döneminde için 38,4, Son 12 ayda için 15,4, Evlenmiş kadın sayısı için 872. Lise ve üzeri, Yaşamın herhangi bir döneminde için 27,2, Son 12 ayda için 10, Evlenmiş kadın sayısı için 1,948. Refah Düzeyi, Düşük, Yaşamın herhangi bir döneminde için 49,9, Son 12 ayda için 18, Evlenmiş kadın sayısı için 4,189. Orta, Yaşamın herhangi bir döneminde için 41,6, Son 12 ayda için 12,7, Evlenmiş kadın sayısı için 4,631. Yüksek, Yaşamın herhangi bir döneminde için 28,7, Son 12 ayda için 8,3, Evlenmiş kadın sayısı için 1,978. Türkiye, Yaşamın herhangi bir döneminde için 41,9, Son 12 ayda için 13,7, Evlenmiş kadın sayısı için 10,798.\n\nTürkiye’de kadınların toplumsal cinsiyet rolleri ve kadına yönelik şiddet algıları ile ilgili TÜİK’ten alınan veriler Tablo 3.5’te sunulmuştur. Kadının eşiyle tartışmaması; bazı durumlarda erkeklerin eşlerini dövmesi, bazı durumlarda çocuğun dövülmesi, kadının davranışlarından erkeğin sorumlu olması, kadının istemediği halde eşiyle cinsel ilişkiye girmesi gibi geleneksel cinsiyet algısını yansıtan ifadelerin kadınlar tarafından onaylanma yüzdeleri bölge, yaş grubu ve çalışma durumuna göre sunulmuştur.\n\nTablo 3.5 Toplumsal cinsiyet rolleri ve şiddete ilişkin belirtilen görüşlere katılan/katılmayan kadınların yüzde dağılımı\n\nKadının eşiyle tartışmaması için Katılıyor. Yerleşim yeri, Kent, Kadının eşiyle tartışmaması için 44,2, Bazı durumlarda erkeklerin eşlerini dövmesi için 10,6, Bazı durumlarda çocuğun dövülmesi için 31,1, Kadının davranışlarından erkeğin sorumlu olması için 42,7, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 25,4. Kır, Kadının eşiyle tartışmaması için 64,5, Bazı durumlarda erkeklerin eşlerini dövmesi için 24,9, Bazı durumlarda çocuğun dövülmesi için 47,7, Kadının davranışlarından erkeğin sorumlu olması için 61,2, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 45,6. Eğitim, Eğitimi yok/ ilköğretimi bitirmemiş, Kadının eşiyle tartışmaması için 70,2, Bazı durumlarda erkeklerin eşlerini dövmesi için 28,7, Bazı durumlarda çocuğun dövülmesi için 51,4, Kadının davranışlarından erkeğin sorumlu olması için 68,5, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 54,3. İlköğretim birinci kademe, Kadının eşiyle tartışmaması için 55,0, Bazı durumlarda erkeklerin eşlerini dövmesi için 28,7, Bazı durumlarda çocuğun dövülmesi için 36,4, Kadının davranışlarından erkeğin sorumlu olması için 50,2, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 30,7. İlköğretim ikinci kademe, Kadının eşiyle tartışmaması için 35,0, Bazı durumlarda erkeklerin eşlerini dövmesi için 7,2, Bazı durumlarda çocuğun dövülmesi için 24,9, Kadının davranışlarından erkeğin sorumlu olması için 37,7, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 18,1. Lise ve üzeri, Kadının eşiyle tartışmaması için 17,6, Bazı durumlarda erkeklerin eşlerini dövmesi için 2,9, Bazı durumlarda çocuğun dövülmesi için 19,0, Kadının davranışlarından erkeğin sorumlu olması için 20,5, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 8,9. Refah Düzeyi, Düşük, Kadının eşiyle tartışmaması için 64,6, Bazı durumlarda erkeklerin eşlerini dövmesi için 24,1, Bazı durumlarda çocuğun dövülmesi için 48,8, Kadının davranışlarından erkeğin sorumlu olması için 61,5, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 45,2. Orta, Kadının eşiyle tartışmaması için 46,9, Bazı durumlarda erkeklerin eşlerini dövmesi için 10,6, Bazı durumlarda çocuğun dövülmesi için 31,6, Kadının davranışlarından erkeğin sorumlu olması için 45,8, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 26,3. Yüksek, Kadının eşiyle tartışmaması için 27,8, Bazı durumlarda erkeklerin eşlerini dövmesi için 4,6, Bazı durumlarda çocuğun dövülmesi için 19,6, Kadının davranışlarından erkeğin sorumlu olması için 26,2, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 13,7. Türkiye, Kadının eşiyle tartışmaması için 49,3, Bazı durumlarda erkeklerin eşlerini dövmesi için 14,2, Bazı durumlarda çocuğun dövülmesi için 35,3, Kadının davranışlarından erkeğin sorumlu olması için 47,4, Kadının istemediği halde eşiyle cinsel ilişkiye girmesi için 30,5.\n\nTürkiye geneline bakıldığında, kadınların yarıya yakını “kadınların erkeklerle tartışmaması” ya da “kadınların hareketlerinden erkeklerin sorumlu olduğu” ifadelerine katılırken, kadınların sadece yüzde 14’ü fiziksel şiddeti onaylamaktadır. Dikkatli incelendiğinde bu tablo ile önceki verilerin paralellik gösterdiği açıktır. Eğitim ve refah düzeyleri yüksek olan kadınlardan fiziksel şiddeti onaylayanların oranı, düşük olanlardan daha azdır. Eğitim görmemiş kadınların yüzden 70’i fiziksel şiddeti onaylarken bu oran lise ve üzeri eğitim gören kadınlarda yüzde 3’e düşmektedir. Benzer şekilde refah düzeyi düşük olan kadınların yüzde 65’i fiziksel şiddeti onaylarken, refah seviyesi yüksek olanların yüzde 4,6’sı onaylamaktadır.\n\nGörünen o ki, eğitim ve refah düzeyi arttıkça kadınların fiziksel ve cinsel mağduriyeti azalsa ve şiddet algısı değişse de, kadına yönelik şiddet Türkiye’nin bir gerçeği olmaya devam etmektedir. Bu durumun önüne geçebilmek ve şiddete maruz kalan kişileri korumak amacıyla yapılan yasal düzenlemelere de değinmekte fayda vardır.",
+          "level": 1,
+          "start": 2992.861,
+          "end": 3605.325,
+          "duration": 612.464,
+          "tts_parts": 2,
+          "chars": 10819
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "AİLE VE KADININ YASALAR KARŞISINDAKİ KONUMU",
+      "start": 3606.925,
+      "end": 3913.44,
+      "chunks": [
+        {
+          "id": "c022",
+          "title": "Ailenin Korunmasına Dair 4320 Sayılı Kanun",
+          "text": "4320 Sayılı Kanun dört tür şiddet tanımlar:\n\n- Fiziksel şiddet, vücut bütünlüğüne zarar veren her türlü davranışı içerir.\n\n- Duygusal şiddet, ruhsal açıdan acı ve zarar veren her türlü söz ve davranıştır.\n\n- Ekonomik şiddet, maddi açıdan kişiyi ve emeğini sömüren her türlü davranıştır.\n\n- Cinsel şiddet, kişinin isteği dışında ilişkiye zorlanması, ilişki sırasında fiziksel ve duygusal zarar verilmesidir..\n\nBu yasa ile beraber yaşayan herhangi bir aile bireyinin şiddetine maruz kalan kişileri korumak amaçlanmıştır. Şiddete maruz kalan kişi, Cumhuriyet Savcılığına ya da doğrudan Aile Mahkemesine bir dilekçe ile başvurarak yasanın korumasından faydalanabilir.\n\nBu başvuruyu sadece şiddete uğrayan değil, durumu bilen diğer kişiler de yapabilirken, tedbir kararı da Türkiye’nin her yerindeki Aile Mahkemesinden alınabilir.\n\nBu yasa, şiddeti uygulayan eşe ya da aile bireyine yönelik aşağıdaki düzenlemeleri getirmiştir (4320 Sayılı Kanun Madde 1);\n\n- Aile bireylerine karşı şiddete veya korkuya yönelik söz ve davranışlarda bulunmaması,\n\n- Müşterek evden uzaklaştırılarak bu evin diğer aile bireylerin tahsisi ile bu bireylerin birlikte ya da ayrı oturmakta olduğu eve veya işyerlerine yaklaşmaması,\n\n- Aile bireylerinin eşyalarına zarar vermesi,\n\n- Aile bireylerini iletişim araçları ile rahatsız etmemesi,\n\n- Varsa silah veya benzeri araçlarını genel kolluk kuvvetlerine teslim etmesi,\n\n- Alkollü veya uyuşturucu herhangi bir madde kullanılmış olarak şiddet mağdurunun yaşamakta olduğu konuta veya işyerine gelmemesi veya bu yerlerde bu maddeleri kullanmaması,\n\n- Bir sağlık kuruluşuna muayene veya tedavi için başvurmasını sağlayıcı tedbirler getirir.\n\nŞiddete uğrayan kişi, önce en yakın polis ya da jandarma karakoluna başvurup avukat talep etmeli ya da Cumhuriyet Savcılığına dilekçeyle suç duyurusunda bulunmalıdır. Eğer kişide darp izleri varsa Adli Tıp’tan rapor almak istediğini bildirmelidir.",
+          "level": 2,
+          "start": 3606.925,
+          "end": 3716.598,
+          "duration": 109.673,
+          "tts_parts": 1,
+          "chars": 1997
+        },
+        {
+          "id": "c023",
+          "title": "Boşanma",
+          "text": "Boşanma, toplumda evliliğin ve dolayısıyla kadının başarısızlığı olarak algılanır ve hoş karşılanmaz. Ne var ki, kadına yönelik şiddetin en fazla aile içinde yaşandığı ve en yakınlarından geldiği de bir gerçektir. Ayrıca Delphy’nin de vurguladığı üzere boşanma, değer yargısız bir şekilde ele alınırsa, sadece bir anlaşmanın feshi olarak doğal bir süreçtir. Bu durumda, kadının aile içinde kocasından gördüğü şiddet onun kaderi, katlanması gereken bir durum değildir ve zorunluluk hallerinde boşanma yolu seçilebilir.\n\nHangi durumlarda boşanma yoluna gidilebileceği kanunda belirtilmektedir:\n\n- Eşlerden biri kötü muamele ediyorsa;\n\n- Hayata kast edecek ya da onur kırıcı davranışlar varsa;\n\n- Küçük düşürücü bir suç işlenmiş ya da haysiyetsiz bir yaşam sürdürülüyorsa;\n\n- Evlilik dışı ilişki varsa;\n\n- Eşlerden biri evliliğin yükümlülüklerini yerine getirmemek için evi terk etmişse\n\n- Tedavisi imkansız akıl hastası ise ve bu durum evliliği çekilmez hale getirmişse;\n\n- Evlilik birliği, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede sarsılmışsa eşler boşanma davası açabilir.",
+          "level": 2,
+          "start": 3717.498,
+          "end": 3779.077,
+          "duration": 61.579,
+          "tts_parts": 1,
+          "chars": 1100
+        },
+        {
+          "id": "c024",
+          "title": "Türk Medeni Kanunu",
+          "text": "Ocak 2002’de yürürlüğe giren Medeni Yasa’nın evlilik içinde kadın ve erkeklere getirdiği hak ve yükümlülükler şu şekilde sıralanabilir:\n\n- Kadın ve erkekler 17 yaşını doldurmadan evlenemezler. Ancak çok önemli durumlarda ve hakim kararıyla 16 yaşını dolduran bireylerin evlenmesine izin verilebilir.\n\n- Kadınlar evlendikten sonra eşlerinin soyadları ile birlikte önceki soyadlarını da kullanabilirler.\n\n- Yeni yasa ile koca artık oturulacak konutu tek başına seçme hakkına sahip değildir, eşler oturacakları konutu birlikte seçerler. Aile konutu şerhi, eşlere oturulacak konuttan yararlanma ve bu konutu kullanma konusundaki hukuki işlemlerde beraber hareket etme hakkı verir.\n\n- Meslek seçiminde eşin izni alınması zorunlu değildir.\n\n- Çocuğun velayetinde kadınlar ve erkekler eşit haklara sahiptir.\n\n- Eşler beraber ya da ayrı yaşarken (boşanma davası açmadan) nafaka talep edilebilir.\n\nEşlerden biri diğer eşin açık rızası olmadan aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu satamaz veya aile konutu üzerindeki hakları sınırlayamaz. Eğer ev eşinin adına kayıtlıysa ve kişi konutun satılmasını istemiyorsa, tapu kütüğüne aile konutu şerhi koydurarak evin satışı engellenebilir.\n\nYeni Medeni yasa, kadının ev içi emeğini ailenin geçimine katkı olarak kabul etmiş ve ailenin geçimine katkıda bulunmayan erkekten beraber de otursalar ayrı da yaşasalar nafaka talep etme hakkı getirmiştir.",
+          "level": 2,
+          "start": 3779.977,
+          "end": 3860.329,
+          "duration": 80.352,
+          "tts_parts": 1,
+          "chars": 1450
+        },
+        {
+          "id": "c025",
+          "title": "Türk Ceza Kanunu",
+          "text": "Türk Ceza Yasası’nın kadının ve çocuğun bedensel ve cinsel bütünlüğünü korumaya yönelik maddeleri:\n\n- Töre sebebiyle işlenen cinayetler kasten adam öldürmek suçu kapsamında değerlendirilip, bu cinayetlerde verilecek ceza arttırılır.\n\n- Çocuklara karşı işlenen her türlü cinsel davranış, çocuğun rızası olsa da suçtur.\n\n- Birden çok kişi ile evlenmek ve resmi nikah olmaksızın imam nikahı yapmak yasaklanmıştır.\n\n- Beraber yaşayan kişilerin birbirlerine kötü muamelesi cezalandırılmaktadır.\n\nEkonomik açıdan mağdur olan, şiddete uğrayan kadını korunması açısından önemli olan bu yasal düzenlemelerin uygulamada ne kadar etkili olduğu tartışmalıdır. Ayrıldığı ya da boşandığı eşi tarafından şiddete uğrayan ve hatta öldürülen kadınların haberlerinin artması toplumsal bir gerçeği yansıtır. Ayrılmanın ve boşanmanın bile kadınlar için hayati bir risk taşıdığı bir ortamda, şiddet mağduru kadınların yasal tedbirlere başvurma şanslarını çok zayıf olduğu söylenebilir.",
+          "level": 2,
+          "start": 3861.229,
+          "end": 3913.44,
+          "duration": 52.211,
+          "tts_parts": 1,
+          "chars": 989
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Kendimizi Sınayalım",
+      "start": 3915.04,
+      "end": 4193.204,
+      "chunks": [
+        {
+          "id": "c026",
+          "title": "Kendimizi Sınayalım",
+          "text": "1. Farklı sosyal gruplardan bireylerin yaptıkları evlilik aşağıdaki hangi kavramla ifade edilir?\n\nA) Tekeşlilik\n\nB) Ataerkillik\n\nC) Egzogami\n\nD) Çekirdek aile\n\nE) Endogami\n\nSorunun Yanıtı: C\n\n2. Aşağıdakilerden aileye işlevselci yaklaşımın bir ifadesidir?\n\nA) Aile kurumu mevcut ekonomik sistemin çıkarlarına hizmet eder.\n\nB) Aile içindeki cinsiyetçi roller özünde kadın erkek arasında bir güç ilişkisi barındırır.\n\nC) Aile içinde toplumsallaşan birey kendi özgün kimliğini gerçekleştiremez.\n\nD) Kadın ve erkeğin doğalarından gelen ve topluma karşı sorumlu oldukları birtakım rolleri vardır.\n\nE) Akraba ilişkilerinden soyutlaşan çekirdek aile bireyleri arası duygusal gerilim artar.\n\nSorunun Yanıtı: D\n\n3. Aileye yönelik feminist yaklaşım için aşağıdakilerden hangisi söylenemez?\n\nA) Aile içi cinsiyet rollerini verili ve doğal kabul ederler\n\nB) Otoriteye uyum sağlayan bireyler yetişmesinde ailenin büyük rolü olduğunu savunurlar\n\nC) Kadınlar, anne/eş olarak para kazanan/evi geçindiren erkek karşısında ikincil bir konuma sahiptir.\n\nD) Kadının aile içi sömürüsü kapitalist sistemin çıkarına işler.\n\nE) Cinsiyete dayalı roller kadını erkeğe bağımlı kılmaktadır.\n\nSorunun Yanıtı: A\n\n4. Aile ideolojisi için aşağıdakilerden hangisi söylenemez?\n\nA) İdeal iş bölümünün de kadınların ailenin özel alanında ev kadını ve anne olarak kalmaları, erkeklerin yerinin de kamusal alandaki çalışma hayatı olması gerektiği savunulur.\n\nB) Aile ideolojisine göre cinsiyete dayalı roller toplumsal ve kültürel olarak belirlenmiştir.\n\nC) Aile ideolojisini benimseyen toplumsal ve resmi kurumlar, bireylerin nasıl aile kurmaları ve nasıl bir aile hayatı yaşamaları gerektiğini belirler.\n\nD) Aileler doğal olduğu iddia edilen bu norma uymadıkları sürece rahatsızlık duyarlar ve kendilerini suçlarlar.\n\nE) Bu ideolojisinin toplum ve resmi kurumlar tarafından benimsenmesi kadınların yoksullaşmasına yol açabilir.\n\nSorunun Yanıtı: B\n\n5. Bir kadın “ben hem öğretmenim, hem anneyim, hem şoför hem de hemşireyim” diyerek aşağıdakilerden hangisine göndermede bulunur?\n\nA) Kadınlar erkeklerden fazla olarak aynı anda birden fazla işi yapabilirler/yapmak zorundadırlar.\n\nB) Kadınlar düşük ücretli işlerde istihdam edilmektedir.\n\nC) Mevcut sistemde kadınların dışarıda çalışması oldukça zordur.\n\nD) Aile ücreti kadını ekonomik olarak erkeğe bağımlı kılar\n\nE) Kadınların emeği ev içine kapatılıp değersizleştirilmektedir.\n\nSorunun Yanıtı: A\n\n6. Aşağıdakilerden hangisi monokronik zaman kullanımına bir örnek teşkil etmez?\n\nA) Ev almak için mali planlar yapmak.\n\nB) Beş ay sonrası için tatil planlamak.\n\nC) Çocuğu okula bırakmak.\n\nD) Araba kullanırken telefonda bir iş görüşmesi gerçekleştirmek.\n\nE) Evi toplayıp düzenlemek.\n\nSorunun Yanıtı: D\n\n7. 19. yy sanayi toplumunda orta sınıf mensubu bir erkeğin aile ile ilgili görüşü aşağıdakilerden hangisi olabilir?\n\nA) Kadının görevi özel alanda kalıp ailenin bütünlüğünü korumaktır.\n\nB) Kadın erkeklerle eşit koşullarda çalışma hakkına sahip olmalıdır.\n\nC) Kadının önemli görevlerinden birisi de ücretli işgücüne katılıp ailenin gelirine katkıda bulunmaktır.\n\nD) Kadının dış dünyaya çıkması, kadının özgürleşmesi için önemlidir.\n\nE) Erkekler de ev işlerinden ve çocuk bakımından kadınlar gibi sorumludur.\n\nSorunun Yanıtı: A\n\n8. Aşağıdakilerden hangisi feminist teorilerin ortak özelliklerinden biri değildir?\n\nA) Çoğu toplumlarda doğal sayılan ve arzu edilir bulunan birçok durumu sorgular.\n\nB) Çekirdek ailenin oluşumunu, kadın erkek eşitliği açısında önemli bir gelişme olarak kabul eder.\n\nC) Kadın erkek ilişkilerini değiştirmeyi hedefler.\n\nD) Politik pratiği vardır.\n\nE) Kadınların kendi yaşamlarına hakim olması gerektiğini savunur.\n\nSorunun Yanıtı: B\n\n9. Aşağıdakilerden hangisi radikal feministlerin savunduğu bir görüş olamaz?\n\nA) Aile içi şiddete karşı ortak bir hareket başlatmak gerekir.\n\nB) Kadının ev içi emeği ücretlendirilmelidir.\n\nC) Kadınların çocuklarıyla daha fazla vakit geçirmeleri için yarı-zamanlı iş imkânları artmalıdır.\n\nD) Aile içinde eşler arasındaki erkek egemen güç ilişkilerinin dönüştürülmesi gerekir.\n\nE) Kadınların, kendilerini erkeklerden ayıran ortak deneyimleri ve ortak çıkarları vardır.\n\nSorunun Yanıtı: C\n\n10. İşten çıkarma durumunda öncelikle kadınların işten çıkarılmasının altında yatan sebep nedir?\n\nA) Aile ücreti alan erkeğin evin geçindiricisi sayılması, kadının çalışmasının fazladan görülmesi.\n\nB) Kadınların ev işi sorumlulukları yüzünde işlerini ihmal etmeleri.\n\nC) Erkeklerle yaptıkları aynı iş için işverenden daha yüksek ücret istemeleri\n\nD) Kadınların doğası gereği rekabet gerektiren iş hayatında başarı gösterememeleri.\n\nE) Eşlerin kıskançlığı.\n\nSorunun Yanıtı: A",
+          "level": 1,
+          "start": 3915.04,
+          "end": 4193.204,
+          "duration": 278.164,
+          "tts_parts": 1,
+          "chars": 4711
+        }
+      ]
+    }
+  ]
+}

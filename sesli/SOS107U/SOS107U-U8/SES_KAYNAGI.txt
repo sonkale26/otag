@@ -1,0 +1,2 @@
+wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish
+Hazır sesle sentez, kırpma, seviye ayarı ve birleştirme.

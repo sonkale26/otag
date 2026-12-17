@@ -1,0 +1,627 @@
+{
+  "course_title": "Ünite 7: Güdüler ve Duygular",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.7622464406990447,
+    "inRmsDb": -20.104221382820796,
+    "gainDb": -0.02,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.238,
+    "gainMaxDb": 3.228,
+    "targetRmsDb": -10
+  },
+  "total_duration": 3230.874,
+  "tts_engine": "Yerel · Pocket Erkek",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel",
+    "book_type": "eski",
+    "app_version": "ESKİ-Yerel-0.14",
+    "generated_at": "2026-12-17T06:34:41.452Z",
+    "max_chars_per_request": 9500,
+    "model": "pocket_male_1",
+    "voice": {
+      "id": "pocket_male_1",
+      "name": "Pocket Erkek"
+    },
+    "language_code": "tr",
+    "settings": {
+      "seeds": [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ],
+      "sample_rate": 24000,
+      "emotion": "sakin"
+    },
+    "attribution": "wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish",
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 3,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": "a. = a\nABD = a be de\nb. = b"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.02,
+      "gain_min_db": -0.238,
+      "gain_max_db": 3.228,
+      "input_peak_dbfs": -0.762,
+      "input_rms_dbfs": -20.104,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-17T06:34:41.457Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "GİRİŞ",
+      "start": 0.4,
+      "end": 129.267,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "GİRİŞ",
+          "text": "Hayatımızın birçok alanında güdüler ve duygular iç içe geçmiştir ki bu nedenle bu kavramları ayırt etmek bazen güçleşmektedir. Güdü organizmayı uyaran ve belli bir davranışa yönlendiren bir güç, belli bir ihtiyaçtır. Güdüler bazen açlık, susuzluk gibi fizyolojik ihtiyaçlarımız, bazen başarı, onay alma gibi sosyal ihtiyaçlarımız, bazen korku, kıskançlık, suçluluk, öfke gibi duygularımız olabilir. Güdü ve duygu arasındaki ilişkiyi, neden sonuç ilişkisi içinde açıklamak oldukça zor görünmektedir. Çünkü bazen duygular davranışın ortaya çıkmasında güdü olarak hizmet ederken, bazen de amacına ulaşan ya da ulaşamayan davranışlardan sonra duygu yaşanabilmektedir.\n\nPek çok araştırmacı duygularla güdüler arasındaki ilişkiye değinmişlerdir. Huit (2004), bir hedefe yönelik davranışın başlatılması ve sürdürülmesinde duyguların ve duygusal durumların etkisi olduğunu belirtmiştir. Wittig (2001), bireyin yaşadığı duygusal tepkilerin onun davranışlarını yönlendirebileceğini belirterek, duygu ve davranış arasındaki etkileşimin dört aşamadan oluştuğunu vurgulamaktadır. Birinci aşamada duygusal uyaran ikinci aşamadaki duygusal tepkinin yaşanmasına neden olmaktadır. Oluşan duygusal tepki üçüncü aşamada davranışın ortaya çıkmasını sağlamaktadır ve sonunda ise tekrar duygusal tepki yaşanmaktadır. Örneğin, kütüphaneye gittiğinizde aradığımız kitabın sayfalarının koparılmış olduğunu görünce engellenmişlik yaşar ve öfkelenirsiniz. Bu öfke duygusu sizi bir davranış yapmaya güdüler. Eğer aradığınız sayfa sizin için çok önemli ise başka kitaplardan bulmaya ya da görevlilere sormaya çalışırsınız. Sonunda aradığınızı bulduğunuzda rahatlama duygusu yaşarsınız. Ya da bulamadığımızda kaygılanırsınız. Amacımıza ulaşmamız bizde sevinç ve mutluluk duyguları uyandırır. Tabi bunun tam tersi de olabilir. Bir hedefe ulaşamadığımız zaman bu bizi üzer, kaygılandırır, öfkelendirir ve korkutur. Duygularımız yalnızca güdüsel davranışlarımıza etki etmez, aynı zamanda bu tür davranışların başlamasına da neden olabilir. Görüldüğü gibi güdüler ve duygular iç içe geçmiş kavramlar olduğundan bu kavramların neden sonuç ilişkisini belirlemek oldukça güç görünmektedir.\n\nBu ünitede davranışlarımızın nedenlerini daha iyi anlayabilmek için önce güdülerden sonra ise duygulardan söz edilecektir.",
+          "level": 1,
+          "start": 0.4,
+          "end": 129.267,
+          "duration": 128.867,
+          "tts_parts": 1,
+          "chars": 2363
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "GÜDÜLER",
+      "start": 130.867,
+      "end": 738.905,
+      "chunks": [
+        {
+          "id": "c002",
+          "title": "GÜDÜLER",
+          "text": "İnsanlar farklı sebeplerle pek çok farklı davranış sergilemektedirler. Kimisi oldukça ileri yaşına rağmen maratonlarda koşmakta, bazı insanlar çok yüksek dağlara tırmanmakta, bazı insanlar çok uzak ülkelerden yollar aşıp başka ülke insanlarına yardıma gelmekte, bazı insanlar zamanının büyük kısmını güzellik salonlarında ya da kahve köşelerinde geçirmektedirler. Dışarıdan bakıldığında herkesin hangi davranışı yaptığını gözlemleyebiliriz ama bu davranışları hangi amaçla, hangi sebeple yaptığını söyleyemeyiz. İşte insanların yaptığı davranışları niçin yaptığının cevabı güdüleri oluşturmaktadır. Öyleyse güdü ne demektir?\n\nİngilizce’de “motive” kelimesine karşılık gelen güdü kelimesi, Türkçe’de harekete geçirici güç anlamına gelmektedir. Feldman (2002)’a göre güdü; bireyleri bir davranışa yönlendiren ve harekete geçiren faktördür. Güdü ve güdülenmenin pek çok tanımı yapılmıştır. Güdü belli durumlarda belli amaçlara ulaşmak ve gerekli davranışların yapılabilmesi için organizmayı harekete geçiren, enerji veren, duyuşsal bir yükselime neden olan davranışları yönlendiren itici güçtür. Güdülenme belli amaçlara ulaşmak için bir güç kazanma halidir. Güdüsel süreçler davranışlarımıza enerji ve yön vermektedir. Bu enerji, davranışları güçlü, yoğun ve sürekli hale getirirken, yön ise belli bir amaca götürmektedir. Güdülenme kuramcılarının ortak görüşü, güdülenmenin, bütün öğrenilen tepkilerin performansa dönüştürülmesini sağlamasıdır. Ekolojik yaklaşıma göre, davranış değişimi üzerinde çevresel faktörler, bilişsel gelişim, algılar, duygular etkili ise de onları harekete geçiren güç güdülenmedir.\n\nGüdülenmenin üç ayrı yönü vardır:\n\n1. Kişiyi belli bir hedefe iten güdüleyici durum\n\n2. Hedefe ulaşmak için yapılan davranış\n\n3. Hedefe ulaşmak.\n\nBir davranışa güdülenebilmek için öncelikle birey için çok önemli hedefin olması gerekir. Bu hedefler dünya olimpiyatlarında yarışmayı kazanmak, yurtdışında eğitim alabilmek, en çok istediği bilgisayarı alabilmek gibi maddi ve manevi değeri olabilen hedefler olabilir. Güdülenmenin ön koşulu, seçilen hedeflerin kişiye özel anlamı ve önemi olan hedefler olmasıdır. İkinci aşamada hedefe ulaşmak için yoğun çaba sarfetmek gerekir. Olimpiyatlarda derece yapmak isteyen bir atletin günlerce düzenli olarak koşması gerekebilir. Her gün yaptığı koşularını değerlendirip eksiklerini düzeltmek için yeniden planlamasını yaparak daha kısa zamanda koşması için planlar yapması gerekir. Yurt dışında eğitim almak isteyen öğrenci yararlanacağı programın gerekliliklerini yerine getirmek için düzenli ve planlı çalışması ve yabancı dili öğrenebilmesi gerekir. Bilgisayar almak isteyen öğrenci ise gerekirse özel dersler vererek, derslerinden arta kalan zamanlarında çalışarak, harcamalarını kısarak para biriktirmesi gerekebilir. Güdülenmenin üçüncü adımı ise başlangıçta belirlenen ve davranışlarımıza yön veren hedefe ulaşmaktır. Hedefe ulaşıldığında ise alınan doyumdan dolayı olumlu duygular yaşanmaktadır.\n\nİnsanların davranışlarının yoğunluğu farklı zamanlarda değişiklik gösterir. Bazen bir öğrenci okulda çok aktif soru sorarken bazen de pasif dinleyici kalabilmektedir. Bazen insanlar başkalarına yardım etmek için gece gündüz çabalarken bazen seyirci kalabilmektedirler. İşte davranışlarımıza yön veren güdülerin yoğunluğu azaldığında ya da arttığında davranışlarımızda da değişiklikler oluşmaktadır.\n\nGüdülenme ile performans arasındaki ilişkiye bakıldığında, düşük ya da yüksek düzeydeki güdülenme, davranışlarda düşük performansa yol açabilmektedir. Optimum düzeyde bir güdülenme davranışlarda istenilen performansı yaratabilmektedir. Öğrenciler, bir sınava yönelik düşük düzeyde güdülendiklerinde o dersle ilgilenmeyeceklerdir. Yüksek düzeyde güdülendiklerinde ise bu motivasyonlarını kontrol edemeyecekleri için kaygılanacaklar ve yine düşük düzeyde performans göstereceklerdir. Oysa optimum düzeyde güdülendiklerinde üst düzeyde performans gösterebileceklerdir.\n\nGüdü organizmanın hareketini başlatan, yönlendiren ve sürdüren güçtür. Güdüler bir kez ortaya çıkıp doyuruldukları zaman tamamen ortadan kalkmazlar, bir süre sonra yeniden ortaya çıkarlar. Buna güdülerin döngüsel olma özellikleri denir.",
+          "level": 1,
+          "start": 130.867,
+          "end": 361.39,
+          "duration": 230.523,
+          "tts_parts": 1,
+          "chars": 4185
+        },
+        {
+          "id": "c003",
+          "title": "Güdülenme Kaynakları",
+          "text": "Davranışsal, sosyal, biyolojik, bilişsel ve duygusal alanlarda davranışlarımızı yönlendiren farklı güdüleme kaynakları vardır. Farklı alanlara yönelik güdüleme kaynakları tabloda verilmiştir.\n\nTablo 7.1 Farklı alanlara yönelik güdüleme kaynakları\n\nDavranışsal ve Sosyal, Güdülenme kaynakları için Tercih edilen ve hoşa giden sonuçlara ulaşmak Olumlu modelleri taklit etmek Hayatının amacını anlamak. Biyolojik, Güdülenme kaynakları için Uyaranlarda artma/ azalma Açlığın, susuzluğun, rahatsızlığın, vb. artması Homeostatik dengenin devam ettirilmesi. Bilişsel, Güdülenme kaynakları için İlginç ve tehlikeli uyaranlara ilişkin dikkatin sürdürülmesi Anlama ve anlam üretmenin gelişmesi Bilişsel belirsizliğin artması ya da azalması Problem çözmek ve karar vermek Keşfetmek Tehlike ve riskleri azaltmak. Duygusal, Güdülenme kaynakları için Duygusal tutarsızlığın artması /azalması İyi hissetmenin azalması Kötü hissetmenin artması Özsaygının, güvenliğin tehlikeye düşmesi İyimserlik düzeyinin korunması.",
+          "level": 2,
+          "start": 362.29,
+          "end": 421.853,
+          "duration": 59.563,
+          "tts_parts": 1,
+          "chars": 1056
+        },
+        {
+          "id": "c004",
+          "title": "Güdülerin Sınıflaması",
+          "text": "Davranışa yol açan güdüler ile ilgili farklı sınıflandırmalar yapılmaktadır. Güdüler, güdüleme faktörlerinin kaynağına göre içsel ve dışsal güdüler, temellerine göre birincil ve ikincil güdüler, sürekliliklerine göre durumluk ve sürekli güdüler; kaynaklarına göre biyolojik ve sosyal güdüler, doğuştan ya da sonradan öğrenilmelerine yönelik öğrenilmiş ve öğrenilmemiş güdüler olarak sınıflandırılmaktadır.",
+          "level": 2,
+          "start": 422.753,
+          "end": 445.469,
+          "duration": 22.716,
+          "tts_parts": 1,
+          "chars": 444
+        },
+        {
+          "id": "c005",
+          "title": "İçsel ve Dışsal Güdüler",
+          "text": "İçsel güdü, bireyin içinden gelen ihtiyaçlarına yöneliktir. Merak, bilme ihtiyacı, yeterli olma isteği, gelişme arzusu, doyum sağlama isteği içsel güdülere örnek gösterilebilir. İçsel güdülenme, ödül, para gibi dışsal kaynaklı güdüler için değil birey için zevk ve tatmin sağlayan işin kendisi ve içeriği için davranışta bulunmaktır. İçsel güdüler, davranışlara hem enerji hem de yön verir. İçsel güdüler, ihtiyaçlar, bilişler ve duygulardan oluşur. İhtiyaçlar, bireyin yaşamının devamı, büyüyüp gelişmesi ve iyilik hali için temel gerekliliklerdir. Her türlü güdü, bir ihtiyacı karşılamak için ortaya çıkar. Bilişler, bireyin yaptığı davranışa yönelik düşünsel süreçleridir. İçsel güdülenmede birey yapılan işin kendisinden doyum almaktadır. Duygular, ihtiyaçları karşılamak için yapılan davranışlardan sonra duyulan hislerdir. İçsel güdülenen birey davranışları yaptıktan sonra genellikle olumlu duygular hisseder.\n\nDışsal kaynaklı güdüler, davranışa yön veren bireyin dışından gelen para, ödül, onay, not gibi güdülerdir. Dışsal güdülenmede davranışın gerçekleşmesi para, onay almak gibi dışarıdan verilen bir ödülü elde etmeye bağlı gerçekleşir. İşin kendisinden çok işi yaptıktan sonra elde edilecek dışsal ödüller kişiye zevk verir. Bir öğrencinin öğretmeni ve ebeveynleri tarafından onay almak için ders çalışması, bir çalışanın işyerinde sadece prim ve yan ödemeler almak için fazla mesaiye kalması, bir kişinin gruba kabul edilmek için kendinden ödün vermesi dışsal güdülenmeye örnektir.\n\nİçsel güdünün dışsal güdüye göre daha avantajlı olduğu yönünde görüş vardır. İçsel olarak güdülenen öğrencilerin, bir ödeve kendi istekleri ile başkalarının etkisi olmadan başladıklarını, daha zor konular seçtiklerini, ezberleyerek değil de anlayarak öğrendiklerini, yaptıkları işte yaratıcılık gösterdiklerini, başarısızlık durumunda ısrarcı olduklarını, işleri zevk alarak yaptıklarını ve yüksek düzeylerde başarı gösterdiklerini gösteren araştırmalar mevcuttur. Dışsal olarak güdülenenler ise derste öğrendiklerinden zevk aldıklarından değil de dersin sonunda iyi bir not alacaklarından, ebeveynlerinin, öğretmenlerinin onayını alacaklarından, sınıfta arkadaşlarının ilgisini çekeceklerinden derse çalışırlar. Dışsal güdülenenler ufak bir zorlanmada ders çalışmayı bırakabilmektedirler. İçsel güdülenenler de davranışın yapılması süreklilik gösterirken, dışsal güdülenenlerde ödül olmadığı zaman davranış süreklilik göstermemektedir.",
+          "level": 2,
+          "start": 446.369,
+          "end": 584.518,
+          "duration": 138.149,
+          "tts_parts": 1,
+          "chars": 2475
+        },
+        {
+          "id": "c006",
+          "title": "Birincil ve İkincil Güdüler",
+          "text": "Organizmayı herhangi bir davranış yapma yönünde harekete geçiren doğuştan gelen ya da sonradan öğrenilen güdüler bu adla tanımlanır. Birincil güdüler, açlık, susuzluk gibi biyolojik bir gereksinim, buna denk düşen merak, araştırma, sıkıntı gibi psikolojik bir gereksinim gibi öğrenmeye bağlı olmayan güdülerdir. Birincil güdüler, organizmanın varlığını devam ettirmek için gerekli olup herkes için aynı anlama gelir ve benzer davranışlar yapmaya yönlendirir.\n\nİkincil güdüler, doğuştan sahip olmadığımız, içinde yaşadığımız çevre tarafından bize öğretilen ve bir davranışa götüren güdülerdir. İkincil güdüler organizmanın devamı için birincil derecede önemli değildir ama mutluluğu için gereklidir. Saldırganlık, başarı, güç kazanma, bir arada bulunma gibi güdüler ikincildir. İkincil güdüler her bireyde farklı davranışlara neden olabilir. Örneğin başarı güdüsü bazı bireylerin daha çok çalışmasına neden olurken bazı bireylerin hırs yapmasına ve başkalarına çamur atmasına kadar gidebilmektedir.",
+          "level": 2,
+          "start": 585.418,
+          "end": 640.363,
+          "duration": 54.946,
+          "tts_parts": 1,
+          "chars": 1042
+        },
+        {
+          "id": "c007",
+          "title": "Durumluk ve Sürekli Güdüler",
+          "text": "Uzun süreli olmayıp belirli bir durumun etkisiyle ortaya çıkan güdülere durumluk güdüler denir. İşinde yükselmek için belirli bir dönem yabancı dil sınavına çalışan ve geçer not aldıktan sonra yabancı dil çalışmayı bırakmak durumluk güdülere örnektir.\n\nSürekli güdüler ise belirli bir duruma özgü olmayıp davranışlarımıza süreklilik kazandıran güdülerdir. Yabancı dil öğrenmeyi seven bu nedenle üçüncü dilini öğrenmek için çalışmak sürekli güdülere örnektir. Durumluk güdülere karşın sürekli güdüler davranışlarımızın daha uzun süreli olmasını sağlarlar.",
+          "level": 2,
+          "start": 641.263,
+          "end": 672.32,
+          "duration": 31.057,
+          "tts_parts": 1,
+          "chars": 599
+        },
+        {
+          "id": "c008",
+          "title": "Biyolojik ve Sosyal Güdüler",
+          "text": "Biyolojik güdüler, açlık, susuzluk gibi bütün insanlarda ortak güdülerdir. Ancak bunların karşılanma şekilleri topluma, kültüre, çevreye göre değişir. Örneğin susuzluk ihtiyacı Türk toplumunda genellikle su ile giderilirken Almanlarda bira, Fransızlarda şarap ile karşılanmaktadır.\n\nSosyal güdüler, biyolojik gereksinimlerden etkilenmelerine rağmen toplum değerlerinin, yaşantısının etkisiyle şekillenmiş güdülerdir. Örneğin insanların bağlılık ihtiyacını karşılamak için evlenmeleri, toplumda saygınlık elde etmek için meslek sahibi olmaları sosyal güdülere örnektir.",
+          "level": 2,
+          "start": 673.22,
+          "end": 706.554,
+          "duration": 33.334,
+          "tts_parts": 1,
+          "chars": 613
+        },
+        {
+          "id": "c009",
+          "title": "Öğrenilmiş ve Öğrenilmemiş Güdüler",
+          "text": "Öğrenilmiş güdüler, daha çok sosyal çevre ile etkileşim sayesinde geliştiklerinden sosyal güdüler de denir. Başarı güdüsü, arkadaşlık ya da yakınlık güdüsü, baskınlık güdüsü gibi öğrenilmiş güdüler toplumsal ödül ve cezalar sonucu öğrenilmektedir. Başarı güdüsü, öğrenilmiş güdülerden biridir. Öğrenilmemiş güdüler ise doğuştan getirilmiş güdülerdir. Açlık, susuzluk gibi güdüler sosyal etkileşim sonucu değil doğuştan getirilmiştir. Yalnız, doğuştan getirilen güdülerin nasıl ve ne ile giderileceği sonradan öğrenilmektedir.",
+          "level": 2,
+          "start": 707.454,
+          "end": 738.905,
+          "duration": 31.451,
+          "tts_parts": 1,
+          "chars": 577
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "GÜDÜLERİ AÇIKLAYAN KURAMLAR",
+      "start": 740.505,
+      "end": 1635.837,
+      "chunks": [
+        {
+          "id": "c010",
+          "title": "GÜDÜLERİ AÇIKLAYAN KURAMLAR",
+          "text": "İnsanların neden çabaladığı, davranışlarını etkileyen faktörlerin neler olduğuna ilişkin sorular güdü kuramlarının açıklamaya çalıştığı sorulardır. Güdüye ilişkin beş genel yaklaşım vardır. Bunlar: (a) İç güdü kuramı, dürtü azalma kuramı ve optimum uyarılma kuramı ve beynin ödül ve zevk merkezini kapsayan biyolojik güdü kuramları b) Davranışçı Güdü Kuramı c) Sosyal Öğrenme Güdü Kuramı d) Hümanistik (İnsancıl) Güdü Kuramı\n\ne) Yükleme Kuramı ve Beklenti Kuramını kapsayan Bilişsel Güdü Kuramı.",
+          "level": 1,
+          "start": 740.505,
+          "end": 770.406,
+          "duration": 29.901,
+          "tts_parts": 1,
+          "chars": 540
+        },
+        {
+          "id": "c011",
+          "title": "Biyolojik Güdü Kuramları",
+          "text": "Biyolojik Güdü Kuramları",
+          "level": 2,
+          "start": 771.306,
+          "end": 772.724,
+          "duration": 1.418,
+          "tts_parts": 1,
+          "chars": 25
+        },
+        {
+          "id": "c012",
+          "title": "İç Güdü Kuramı",
+          "text": "Psikologlar, yirminci yüzyılın başında, davranışı belli bir türün tümüne özgü, doğuştan gelen özgül davranış örüntüleri olan belli iç güdülerle açıklama eğilimindeydiler. İçgüdü, davranışları belirleyen doğuştan gelen eğilimler ya da biyolojik güçler olarak tanımlanmaktadır. Hayvan iç güdülerine örnek olarak, somonların yumurtlama amacıyla nehirlerin başına doğru akıntının ters yönünde yüzmeleri, örümceklerin ağ örmesi gibi davranış örüntüleri sıralanabilir. Bu kurama göre, insanlar yeni doğan bebeklerin emme refleksi gibi doğuştan getirdikleri belirli içgüdülerle donanık doğarlar. James, avlanma, yarışma, merak, utanç ve nefret gibi insana özgü çeşitli içgüdülerin varlığından söz etmiştir. Bu içgüdülerin, insanları belirli şekilde davranması yönünde güdülediğine inanılmaktadır.\n\nKuramı geliştiren McDougall, canlının davranışlarına yön veren dövüş, merak, sempati ve kendini kanıtlama gibi bir dizi içgüdüden bahsetmiştir. Psikologlar insan davranışlarını tek bir içgüdü ile açıklanamayacağını bir çok içgüdü ile açıklanabileceğini belirtmişlerdir.\n\n1920’lerde, içgüdü kuramı iki nedenle insan davranışını açıklama gücünü kaybetmiştir. Birincisi, insan davranışlarının çoğu doğuştan gelmemekte, yaşantılarla öğrenilmektedir. İkincisi, insan davranışlarının az bir kısmı iç güdü kavramı ile açıklanabildiği için akla gelebilecek her insan davranışını iç güdü ile açıklamak mümkün değildir. İçgüdü kuramı insan davranışlarını açıklamakta yetersiz kaldıysa da hayvan davranışlarını açıklamakta başarılı olmuştur. Güçlü ve yırtıcı hayvanlar karşısında daha güçsüz hayvanların kendini ya da yavrularını koruma içgüsüdüsü ile savaşması bu kuramla açıklanmaktadır.",
+          "level": 3,
+          "start": 773.624,
+          "end": 866.69,
+          "duration": 93.066,
+          "tts_parts": 1,
+          "chars": 1715
+        },
+        {
+          "id": "c013",
+          "title": "Dürtü Azalma Kuramı",
+          "text": "Bu kurama göre davranışların amacı, organizmanın sahip olduğu içsel biyolojik dengeyi devam ettirmektir. Organizma içsel biyolojik ihtiyaçlara sahiptir. Açlık ya da susuzluk gibi bedensel gereksinimler, gerginlik veya uyarılma durumuna yol açarak insanları belirli davranışlar yönünde güdülemektedir. Canlının belirli şekilde davranabilmesi için bu ihtiyaçların gerilimlerinin azaltılması gerekir. Dürtü azalma kuramına göre, güdülenen davranış, olumsuz bir bedensel gerilimi azaltma ve bedeni biyolojik denge durumuna döndürme çabasıdır. Örneğin temel ihtiyacımız olan açlık ya da susuzluk bizi yemek yeme ya da su içmeye yönlendirecektir. Bu kurama göre insanlar homeostatik dengeyi devam ettirmek, ihtiyaçların gerilimini azaltmak için harekete geçmek duru-mundadır.\n\nDürtü azalma kuramına göre fizyolojik ihtiyaçlar bazı işaretlerle kendini belli eder. İhtiyaçlar fark edildiğinde organizma bu ihtiyaçları karşılamak için harekete geçer. Örneğin aç olan bir insanın kan şekerinin düşmesi baş ağrısı, mide kazınması gibi uyarıcılar gönderir. Bireyin kan düzeyinde ve sindirim sisteminde oluşan uyarıcılar organizmayı ihtiyacı karşılama yönünde harekete geçirir. Organizma açlığını gidermek için daha önceki öğrenmelerinden yararlanarak et, ot, kemik vs. yiyeceklerle açlığını gidermeye çalışır. Sonuç olarak, dürtü azalma kuramı, canlının sağlıklı şekilde davranabilmesi için gerekli ihtiyaçların fizyolojik sinyallerinin algılanması ve ihtiyaçların karşılanması için öğrenme deneyimlerinden faydalanarak harekete geçmeyi vurgulamaktadır.",
+          "level": 3,
+          "start": 867.59,
+          "end": 953.159,
+          "duration": 85.569,
+          "tts_parts": 1,
+          "chars": 1583
+        },
+        {
+          "id": "c014",
+          "title": "Optimum Uyarılma Kuramı",
+          "text": "Bazı güdülenmiş davranışlar belirli düzeyde uyarılmışlık gerektirir. Örneğin, iyi beslenmiş farelerin kafesin etrafında dışarı çıkmak için keşifte bulundukları, 9 aylık bebeklerin evin ulaşabildikleri köşelerini araştırdıkları görülmüştür. İnsanlar yüksek sesli müzik dinlemek, riskli davranışlarda bulunmak, dağın tepesine tırmanmak gibi davranışları belli düzeyde uyarılmışlık yaşamaktan hoşlandıkları için gerçekleştirebilirler.\n\nBu kurama göre organizma, uyarılmışlık düzeyini asgari düzeyde tutumak için davranışta bulunur. Sıkıldığımız zaman gerilim ve uyarılmışlık durumunu artıracak etkinlikler ararız. Örneğin bazıları paraşütle atlar, oldukça yüksek mesafeden bungy jumping yapar, korku filmlerine gider. Heyecan arayan bu kişiler, normal uyarılma düzeyinin üstünde durumlar yaşarlar, tehlikeli etkinliklerin içinde kendilerini özellikle daha canlı hissederler. Organizmanın belirli bir davranış için güdülenmesi belirli düzeyde uyarılmayı gerektirir. İnsanlar asgari bir uyarılmışlık düzeyi tutturmayı hedeflemektedir. Yüksek düzeyde uyarılma da düşük düzeyde uyarılma da güdülenmeyi olumsuz etkilemektedir. Yüksek düzeyde uyarılma organizmada kaygı yaratacağından organizmanın davranışa odaklanmasını engellemektedir. Düşük düzeyde uyarılma ise can sıkıntısına neden olduğu için davranışa odaklanmayı engellemektedir. Yüksek kaygılı öğrencilerin ve düşük kaygılı öğrencilerin ders çalışamaması gibi. Kısacası bu kurama göre, insanlar uyarılmışlık düzeylerini optimum düzey dediğimiz belirli bir düzeyde tutmak için davranışta bulunmaya güdülenmişlerdir.",
+          "level": 3,
+          "start": 954.059,
+          "end": 1039.723,
+          "duration": 85.664,
+          "tts_parts": 1,
+          "chars": 1610
+        },
+        {
+          "id": "c015",
+          "title": "Beynin Ödül/ Zevk Merkezi",
+          "text": "Bu kurama göre insan davranışlarının pek çoğu beyindeki ödül/haz merkezini uyarmaktadır. Dolayısıyla insanlar haz verdiği için pek çok davranış sergilemektedir. İnsan vücudu beyne biyolojik işaretler göndermek üzere programlanmıştır. Beyin vücuttan gelen biyolojik işartleri yorumlayıp açlık ve susuzluk hissi uyandırarak insanı yemek ve içmek konusunda motive etmeye genetik olarak programlanmıştır. Araştırmalar yeme, içme gibi pek çok davranışın beynin haz merkezini uyandırdığını bu nedenle devam ettirildiğini belirtmektedirler. Araştırmalar, sadece yeme içme değil çeşitli maddelerin kullanımı, dağa tırmanma, yüksekten atlama gibi davranışların da beynin haz merkezini uyandırdığını tespit etmişlerdir. Bazıları için korkutucu olabilen paraşütle atlama, bungy jumping yapma, sarp dağlara tırmanma gibi davranışlar gibi romantik bağlılıklar geliştirmek, kumar oynamak, müzik dinlemek gibi davranışların da beynin haz merkezini uyardığı ve kişilere haz verdiği için tekrarlandığı ifade edilmektedir.",
+          "level": 3,
+          "start": 1040.623,
+          "end": 1097.371,
+          "duration": 56.748,
+          "tts_parts": 1,
+          "chars": 1047
+        },
+        {
+          "id": "c016",
+          "title": "Davranışçı Güdü Kuramı",
+          "text": "Davranışların nasıl güdülendiği davranışçı öğrenme kuramcılarının belirlediği ilkelerle açıklanmaktadır. Kurama göre, davranışların ortaya çıkması ve tekrar etmesi pekiştirmesi sayesinde gerçekleşmektedir. Klasik koşullama yaklaşımına gore, davranışlar, pekiştirilen uyarıcılarla ilişkilendirilerek güdülenir. Edimsel koşullama yaklaşımına gore, davranışlar, ödüle ulaşmak ya da cezadan kaçınmak için yapılır. Organizmanın davranışı sonucunda alacağı tepkiye göre davranışı ya tekrarlayacak ya da tekrarlamayacaktır. Canlının davranışları sonucu karşılaştığı sonuçları onun davranışlarını güdüleyici rol oynamaktadır. Bu kanuna göre, canlı kendine mutluluk veren davranışları tekrarlar fakat acı veren davranışlardan kaçınır.\n\nDavranışçı yaklaşıma göre öğrenme dışarıdan verilen pekiştireçlere dayalı olduğundan, davranışların tekrar edebilmesi dışsal güdülenmeye bağlıdır. Bu yaklaşıma göre birey, kendini ödüle götüren amaçlara yönelir. Davranışçı yaklaşıma göre bireylerin güdülenebilmesi için kişiye özel doğru pekiştireçlerin kullanılması önemlidir. Sınıfta sorulan sorulara doğru cevap veren ilköğretim öğrencilerine kurdele, çikolata, aferim gibi pekiştireçler, ergenlere ise övgü dolu sözler davranışlarının devamını sağlayacaktır. İş yerinde görevini aksatmadan yapan çalışana prim, ikramiye verilmesi bu davranışı devam etmesini sağlayacaktır.",
+          "level": 3,
+          "start": 1098.271,
+          "end": 1174.189,
+          "duration": 75.918,
+          "tts_parts": 1,
+          "chars": 1393
+        },
+        {
+          "id": "c017",
+          "title": "Sosyal Öğrenme Güdü Kuramı",
+          "text": "Bu yaklaşım, davranışçı ve bilişsel yaklaşımların özelliklerini birlikte içerir. Sosyal öğrenme yaklaşımında öğrenme, model alınan kişilerin davranışlarının bilişsel süzgeçten geçirilerek davranışlara yansıtılması ile gerçekleşir. Bu yaklaşıma göre davranış sadece dışsal uyarıcılardan etkilenmediği gibi yalnızca içsel etkilerle de güdülenmez. Aynı zamanda çevresel değişkenler ve bilişsel özellikler kadar bireyin öz-yeterlilik özellikleri de öğrencilerin davranışlarını etkiler.\n\nSosyal öğrenme kuramcılarına göre güdülenmeyi etkileyen üç temel unsur vardır. Bunlar; bireyin amacına ulaşma beklentisi, amacın birey için değerli ve bireyin yapılan işe yönelik duygusal tepkisidir. Birey, ilk iki maddeye olumlu cevaplar verirse öz-yeterlilik duygusu gelişir. Öz-yeterlilik, bireyin belirli bir işi başaracak yeteneğe sahip olduğuyla ilgili algısıdır. Özyeterlilik algısı yüksek olan bireyler, gözlemledikleri ve model aldıkları davranışları yapma yönünde daha güdülüdürler. Özyeterlilik algısı düşük olan bireyler ise model aldıkları davranışları yapma yönünde daha az güdüleneceklerdir.",
+          "level": 2,
+          "start": 1175.089,
+          "end": 1235.23,
+          "duration": 60.141,
+          "tts_parts": 1,
+          "chars": 1133
+        },
+        {
+          "id": "c018",
+          "title": "Humanistik Güdü Kuramları",
+          "text": "Bu kuramın öncüleri Rogers ve Maslow’dur. Humanistik kurama göre, insan davranışlarının odak noktasını, kişisel özgürlük, seçim, kendi kendine karar verme ve kişisel gelişme için savaş verme ya da kısaca Maslow’un deyimiyle “kendini gerçekleştirme” oluşturur. Hümanistik psikologlar insan davranışlarının daha çok içsel süreçler tarafından yönlendirildiğini, bu nedenle içsel motivasyonun önemli olduğunu vurgulamaktadırlar. Hümanistik kuramcıların bir çoğunda gereksinmelerin rolü çok önemlidir.\n\nMaslow’un ihtiyaçlar hiyerarşisi kuramına göre; insanın her davranışı belli bir ihtiyacını gidermeye yöneliktir ve hiyerarşik olarak sıralanan bu ihtiyaçlardan biri tatmin edilmeden diğerleri insanı yönlendiremez. Davranışlara yön veren insan ihtiyaçları şöyle sıralanır:\n\n1. Fizyolojik ihtiyaçlar: Yeme, içme, uyuma, cinsellik.\n\n2. Güvenlik ihtiyacı: Barınma, can güvenliği.\n\n3. Ait olma ve sevgi ihtiyacı: Başkaları ile ilişki kurmak, kabul edilmek, ait hissetmek, arkadaşlık.\n\n4. Özsaygı ihtiyacı: Tanınma, prestij\n\n5. Kendini tamamlama ihtiyacı: Yetenek geliştirme..\n\n6. Estetik ihtiyaçlar: Bakışım, Güzellik.\n\n7. Kendini gerçekleştirme: Potansiyelini ortaya koyma.\n\nBu ihtiyaçların davranışlarımızı güdüleme önceliği, fizyolojik ihtiyaçlardan kendini gerçekleştirme ihyiyacına doğrudur. Fizyolojik ihtiyaçlar ve güvenlik ihtiyacı birincil güdüler olup davranışlarımızı öncelikle güdüleyen ihtiyaçlardır. Ait olma ve sevgi ihtiyacı, öz saygı ihtiyacı, kendini tamamlama, estetik ihtiyaçlar ve kendini gerçekleştirme ihtiyacı daha üst düzey ihtiyaçlardır. Üst düzey ihtiyaçlar alt düzey ihtiyaçlardan sonra bireyin davranışlarını güdüleme özelliğine sahiptir.\n\nŞekil 7.1\n\nGereksinim piramidinin tabanında fizyolojik, ardından güvenlik, ait olma ve sevgi, saygınlık, bilme ve anlama ve estetik ihtiyaçlar yer alır. En üstte kendini gerçekleştirme vardır.\n\nHumanistik yaklaşıma göre kişi, ihtiyaçlarını en alt düzeyden üst düzeye doğru tatmin etmeye çalışacaktır. Dolayısıyla bireyin gereksinimlerine göre davranışlarına yön veren güdüler belirlenecektir. Örneğin depremde aç, evsiz kalmış bir insanın önce psikolojik ihtiyaçlarını karşılayarak güdülemek mümkün olmayacaktır. Alt düzeylerdeki ihtiyaçlar karşılanmadan daha üst düzeydeki ihtiyacın düşünülmesi mümkün değildir.\n\nMaslow’un ihtiyaçlar hiyerarşisinin avantajı, biyolojik ve sosyal ihtiyaçları tek bir çerçeve altında toplayıp çeşitli biyolojik ve sosyal ihtiyaçların giderilmesinde bazı öncelikler önermesidir. Sınırlı yönü ise, ihtiyaçlar sırasının doğru olup olmadığının tespit edilmesinin zor olduğu ve az sayıda kişinin ulaştığı kendini gerçekleştirme ihtiyacının nasıl değerlendirileceğinin bilinememesidir.",
+          "level": 2,
+          "start": 1236.13,
+          "end": 1392.998,
+          "duration": 156.869,
+          "tts_parts": 1,
+          "chars": 2737
+        },
+        {
+          "id": "c019",
+          "title": "Bilişsel Güdü Kuramları",
+          "text": "Bilişsel yaklaşım, davranışçı yaklaşıma tepki olarak gelişmiştir. Bilişsel kuramcıların temel varsayımlarından birisi, insanların dışsal ödüller yerine kişisel inanışları, beklentileri veya hedefleri nedenyle çeşitli davranışlarda bulunduklarıdır. Bu nedenle bilişsel kuramcılar dışsal güdülenme yerine içsel güdülenmenin insanları güdüleyebildiğini belirtmektedirler. Bilişsel yaklaşımda bireyin düşünceleri, tutumları, ve davranışlarını etkileyen çevresel faktörleri yorumlaması önemlidir. Bilişsel kuramlarda güdü, kişinin duygu ve düşüncelerinin, beklentilerinin davranışlarına yansıması olarak açıklanmaktadır. Binlerce insanın sadece dereceye girenlere para ödülü verildiği geri kalanların ise sadece tişörtle ödüllendirildiği uzun maratonlara katılmaları, maddi getirisi olmayan hobilerine uzun zaman ayırmaları bilişsel güdülenme kuramları ile açıklanabilir. Bu kurama göre insanlar dışsal ödül kazanmaktan çok faaliyeti yapmaktan zevk almaktadırlar. Diğer deyişle faaliyetin kendisi ödüllendirici olmaktadır.",
+          "level": 2,
+          "start": 1393.898,
+          "end": 1449.909,
+          "duration": 56.01,
+          "tts_parts": 1,
+          "chars": 1058
+        },
+        {
+          "id": "c020",
+          "title": "Yükleme Kuramı",
+          "text": "Bu kuram insanın doğası gereği hem kendi içinde hem de çevresinde meydana gelen olayların nedenlerini tahmin etmeye çalıştığını, nedenlerle ilgili olarak yapılan çıkarımların davranışları etkileyeceğini vugulamaktadır. Bu nedenleri tahmin etmeye çalışmak ve yapılan çıkarımların davranışları yönlendirmesi bu kuramın en önemli noktasıdır.\n\nKuramın öncülerinden Heider ve Weiner, insanların başarı ya da başarısızlıklarının nedeninin üç özelliğe göre belirlendiğini vurgulamaktadır. Bunlar; yükleme odağı, süreklilik-durağanlık ve kontrol edilebilirlik-kontrol edilemezlik boyutlarıdır. Yükleme odağı, herhangi bir görevin başarılmasında bireye ait ya da ona ait olmayan özellikleri ifade etmektedir. Örneğin, bir görevin başarılı olabilmesi için bireyin yetenekli, becerikli olması, emek harcaması bireye ait nedenler iken, görevin zorluğu, yardım eden birilerinin olması, şans faktörleri bireyin dışındaki nedenlerdir. Süreklilik-durağanlık, bir görevin başarılmasında rol oynayan faktörlerin uzun ya da kısa süreli olmasını nitelendirmektedir. Örneğin yetenek, beceri daha uzun sürekli faktörler iken şans ve ruh hali daha kısa süreli durağan faktörlerdir. Kontrol edilebilirlik-kontrol edilemezlik faktörü ise bir görevin başarılmasında bireyin kendi çabaları ile değiştirebileceği ya da kendi çabaları ile değiştiremeyeceği etkenleri nitelemektedir. Örneğin emek harcamak, sorumluluk almak kontrol edilebilirken, şans, genetik faktörler kontrol edilemez faktörlerdir.\n\nYükleme kuramının en önemli varsayımı, insanların olumlu benlik imajını koruyacak şekilde çevrelerini yorumlamalarıdır. Bu durumda insanlar başarılı olduklarında bunun sebebi olarak kendi özelliklerine atıfta bulunacaklardır, başarısız olduklarında ise çevresel faktörlere atıfta bulunacaklardır. Yükleme kuramının en önemli prensibi, kişinin başarı ya da başarısızlığına yaptığı atıfın, onun gelecekte nasıl çaba göstereceğinin de belirleyicisi olmasıdır. Genellikle başarısızlık için içsel ve kontrol edilebilir süreçlere atıfta bulunanlar, ilerde başarılı olmak için daha çok çalışacaklardır. Dışsal ve kontrol edilemez süreçlere atıfta bulunanlar ise gelecekte başarılı olmak için çaba göstermeyeceklerdir. Eğer birey başarısızlığını yetersiz çabaya bağlarsa, gelecek öğrenim yaşantılarında daha fazla emek ve çaba harcayarak başarılı olmayı hedefleyecektir; fakat başarısızlığının sebebini kendindeki yetenek eksikliğine bağladığında, birey kendini yetersiz hissedecek ve öğrenme hevesi kırılmış olacaktır.",
+          "level": 2,
+          "start": 1450.809,
+          "end": 1583.285,
+          "duration": 132.476,
+          "tts_parts": 1,
+          "chars": 2516
+        },
+        {
+          "id": "c021",
+          "title": "Beklenti- Değer Kuramı",
+          "text": "Brophy’ ye (2004) göre davranışlara yön veren iki temel faktör şunlardır: Verilen bir göreve yönelik bireyin başarı beklentisi ve bireyin bu görevde başarılı olmaya verdiği değerdir. Algılanmış başarı olasılığı ve amacın harekete geçirici değeri ne kadar yüksek ise, bireyin olumlu güdülenme derecesi de o kadar yüksek olacaktır.\n\nÖzet olarak insanların neyi neden yaptığının tek bir açıklaması yoktur. Bazı davranışlara dürtülerimizi karşılamak, uyarılmanın etkisiyle, beynin ödül-zevk merkezini tetiklediği için güdülenmiş olabiliriz. Bazı davranışlara dışsal ödüllere ulaşmak için, bazıları onaylanan davranışları kendimize uygun bulduğumuz için odaklanırız. Bazı davranışlara ise davranışın kendisi haz verdiği için güdüleniriz. Bazen de hissettiğimiz duygular davranışlarımıza yön verecektir. Bu bölümden itibaren yaşadığımız duygulara ve duyguların davranışlarımızı nasıl yönlendirdiğine yer verilecektir.",
+          "level": 2,
+          "start": 1584.185,
+          "end": 1635.837,
+          "duration": 51.652,
+          "tts_parts": 1,
+          "chars": 959
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "DUYGULAR",
+      "start": 1637.437,
+      "end": 1737.83,
+      "chunks": [
+        {
+          "id": "c022",
+          "title": "DUYGULAR",
+          "text": "İnsanların yaşadığı çok farklı duygu repertuvarı olduğu için duyguları tanımlamak zor bir kavramdır. Bazı duygular evrensel, diğerleri sadece belirli kültürlere özgüdür. Bazı duygular çok yoğun, diğerleri hafiftir, bazıları olumlu, diğerleri olumsuzdur. Bazıları bizi harekete geçirir bazıları bir şey yapmamızı engeller. Duygunun tanımlanmasında ve açıklanmasında çok farklı kuramsal görüşlerin olması ve bu bakış açılarının çoğu zaman birbirleriyle örtüşmemesi de duygunun tanımı konusundaki problemleri beraberinde getirmektedir. Duyguları açıklarken duygularla ilgili yaşanan kavram karmaşaları da duyguların tanımlanmasını zorlaştırmaktadır. Çoğu zaman duygu yerine his, duyuş gibi kavramlar kullanıldığı görülmektedir. Bu kavramların duygulardan ayrılan yönlerine baktığımızda, hisler daha çok bireyin vücudundaki anlık değişikliklere karşılık gelen, bedensel değişimlerin ön planda olduğu özel ve öznel deneyimlerdir. Duygu bir his ve bu hisse özgü belirli düşünceler, psikolojik ve biyolojik haller ve bir dizi hareket eğilimi belirli bir uyarıcıya verilen yapılandırılmış tepkilerdir. Örneğin, bize doğru koşan kocaman bir köpeği gördüğümüzde kalbimizin hızla çarpması, gözlerimizin büyümesi, kaskatı kesilmemiz his olarak adlandırılırken, tehlikenin geldiğine dair içimizi korkunun kaplaması ise duygu olarak ifade edilmektedir.\n\nDuygu ile duygu hali arasındaki farka baktığımızda; duygular daha çok belirli bir uyarıcıya gösterilen kısa süreli amaçsal tepkileri ifade ederken, duygu halleri daha düşük yoğunlukta yaşanan ve uzun süreli durumlardır. Ayrıca duyguda, ağırlıklı olarak dışsal bir uyarıcıyı değerlendirme söz konusu iken, duygu halini tetikleyici dışsal uyarıcılar bulunsa bile daha çok duygusal yaşantıların toplamını yansıtmaktadır. Bu nedenle duygu hali içsel uyarıcılardan daha fazla etkilenmektedir.",
+          "level": 1,
+          "start": 1637.437,
+          "end": 1737.83,
+          "duration": 100.392,
+          "tts_parts": 1,
+          "chars": 1853
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "DUYGULARIN İŞLEVLERİ",
+      "start": 1739.43,
+      "end": 1864.309,
+      "chunks": [
+        {
+          "id": "c023",
+          "title": "DUYGULARIN İŞLEVLERİ",
+          "text": "Duygular, hayatımızda pek çok işleve sahiptir. Passons’a göre duygular iki amaca hizmet ederler Bunlardan birincisi, kişinin harekete geçmesi için enerji temin etmeleridir. İkincisi ise, kişinin kendi gereksinimlerini karşılayabilmesi için çevreyi manipüle edebilmesi ya da bu gereksinimleri karşılayacak uygun davranışları yapabilmesi için, yönlendirici ya da değerlendirici bir fonksiyon göstermeleridir. Bu enerji kişiye gereksinimlerini karşılamak için harekete geçiriyor ya da çevreyi manipüle etmesine fırsat veriyorsa olumlu duygular ortaya çıkar. Eğer enerji, gereksinimlerin karşılanmasında etkisi olmayan ya da zararlı etkisi olan unsurlara yöneltilirse olumsuz duygular ortaya çıkar. Kısacası duygular dış dünya hakkında bilgiler sağlayarak bizim davranışlarımıza yön verirler Ekman’a (1992) göre duygular, tehlike, acı, kayıp, zorluklara karşın bir hedefe doğru ilerleme, eşine bağlanma, bir aile kurma gibi yalnızca akla bırakılamayacak durum ve görevlerde yol göstericidir. Her duygu bizi bir şekilde hareket etmeye hazırlar, ve insanı hayatında tekrarlanan güçlüklerle baş edebilecek şekilde yönlendirir. Herhangi bir tehlike anı gibi ani ve hızlı hareket etmemiz gereken zamanlarda duygular bize bilişten önce rehberlik eder ve davranışlarımızı yönlendirir. Tehlikeli bir hayvanı gördiğimizde çok hızlı bir şekilde kaçmaya karar vermemiz ya da saldırmamız önce duygularımız aracılığıyla yapılan davranışlarımızdır.\n\nDuyguların önemli işlevlerinden bir tanesi de, nesnelerin, insanların ve durumların sağlığımıza ve hayatta kalmamıza ne kadar yardımcı olduğunu değerlendirmemize yardım etmesidir. Duygular insanlara ya da nesnelere yaklaşmak ya da kaçınmak için ipucu verirler. Bizde olumsuz anıları olan kişi ve durumlar olumsuz duygular uyandırıken, bizim için yararlı olanlar ise olumlu duygular uyandırır. Bizler de ne hissettiğimize bakarak davranışlarımızı düzenleyebiliriz.\n\nDuygularımızı genellikle mimik, jest ve vücut dilimizle yansıtırız. Duygularla beraber gelen yüz ifadeleri nasıl hissettiğimizle ilgili sosyal işaretler gönderebileceği gibi ne yapmak üzere olduğumuzla ilgili sosyal işaretler de gönderebilirler. Örneğin bir bebeğin gülümsemesi onun ihtiyaçlarının karşılandığı, mutlu olduğu mesajı verirken, tanımadığımız sınıf arkadaşımızın bize gülümsemesi ise dost canlısı olduğunun göstergesi olabilir.",
+          "level": 1,
+          "start": 1739.43,
+          "end": 1864.309,
+          "duration": 124.88,
+          "tts_parts": 1,
+          "chars": 2395
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "DUYGULARIN BİLEŞENLERİ",
+      "start": 1865.909,
+      "end": 2049.425,
+      "chunks": [
+        {
+          "id": "c024",
+          "title": "DUYGULARIN BİLEŞENLERİ",
+          "text": "Duygular bilişsel, davranışsal ve fizyolojik bileşenlerden oluşur:\n\nŞekil 7.2\n\nDuygular üç bileşene ayrılır. Bilişsel, fizyolojik ve davranışsal bileşenler aynı düzeyde gösterilir.",
+          "level": 1,
+          "start": 1865.909,
+          "end": 1879.116,
+          "duration": 13.207,
+          "tts_parts": 1,
+          "chars": 231
+        },
+        {
+          "id": "c025",
+          "title": "Duyguların Bilişsel Bileşeni",
+          "text": "Duyguların bilişsel bileşenini çalışan araştırmacılar, bireylerin ne yaşadıklarının sözel ifadesine dayanarak bilgi toplamaktadırlar. Bazı araştırmacılara göre, bireyin yaşadığı olaylar hakkındaki bilişsel değerlendirmeleri, hissettiği duygular için belirleyici olabilmektedir. Bu değerlendirmeler sonucu duygular hoş ve hoş olmayan olarak karakterize edilir. Bu değerlendirmeli tepkilerimiz otomatik ve bilinç altı olabilir.\n\nResim 7.1\n\nPaul Ekman\n\nPaul Ekman konuşurken bir elini kaldırmış hâlde görülür.",
+          "level": 2,
+          "start": 1880.016,
+          "end": 1910.753,
+          "duration": 30.737,
+          "tts_parts": 1,
+          "chars": 563
+        },
+        {
+          "id": "c026",
+          "title": "Duyguların Fizyolojik Bileşeni",
+          "text": "Duygusal tepkiler karmaşık fizyolojik süreçlere bağlıdır. Duyguların biyolojik temelleri, beyin alanları, çeşitli nörotransmitterlerin yanı sıra otonom sinir sistemi ve endokrin sistemini içeren çok yönlü yapı gösterir. Duygularla ilgili fizyolojik uyarılma daha çok otonom sinir sistemi aracılığıyla gerçekleşir. Bu sistem adrenalin salgılayarak kaç ya da savaş tepkisi için organizmayı uyarır.",
+          "level": 2,
+          "start": 1911.653,
+          "end": 1935.318,
+          "duration": 23.665,
+          "tts_parts": 1,
+          "chars": 443
+        },
+        {
+          "id": "c027",
+          "title": "Duyguların Davranışsal Bileşeni",
+          "text": "Hangi duyguyu hissetiğimiz yüz ifadesinden anlaşılabilir. Bu konuda uzman olan Ekman (1992), insanların duygu ifadelerinin evrensel olduğunu belirtmiştir. Tüm kültürlerde gülümsemek mutluluk, kaş çatmak üzüntünün işareti olarak algılanmaktadır. Ekman ve arkadaşları (1997) dünya çapında insanların yedi temel duyguyu tanıdıklarını belirtmişlerdir. Bunlar, üzüntü, korku, öfke, tiksinti, horlanma, şaşırma ve mutluluktur. Yalnız kültürler arasında bu duyguların ifade biçimleri farklılık göstermektedir. Örneğin Asya kültürlerinde çocukluktan itibaren duyguların kontrol edilmesi öğretilirken, batı kültürlerinde özgürce yaşaması öğretilmektedir. Duygular evrensel olsa da ifade şekilleri kültürden kültüre farklılık gösterebilir.\n\nKaç Tür Duygu Vardır?\n\nDuygular ve ifade şekilleri ile çalışan Paul Ekman (1992), yedi temel duygudan bahsetmiştir. Bu duygular üzüntü, korku, öfke, tiksinti, horlanma, şaşırma ve mutluluktur. Sevgi duygusunun temel duygular listesinde olmadığını fark eden Ekman, sevginin evrensel bir ifadesinin olmadığını belirtse de, bazı araştırmacılar sevginin birincil duygu olduğunu ifade etmişlerdir. Pluchik (1980), sekiz temel duygunun olduğunu iddia etmiştir. Bunlar, sevinç, umma, öfke, korku, üzüntü, şaşkınlık, kabul ve tiksintidir. Aynı zamanda Pluchik, bu temel duyguların birleşiminden de yan duygular oluştuğunu belirtmiştir. Örneğin kabul+sevinç=sevgi, beklenti+sevinç=iyimserlik, umma+öfke=saldırganlık, şaşkınlık+üzüntü=hayal kırıklığı, üzüntü+tiksinti=pişmanlık, tiksinti+öfke=küçük görme, kabul+korku=sinme, korku+şaşkınlık=huşu gibi duygular yan duyguları oluşturmaktadır.\n\nŞekil 7.3\n\nTemel duygular çember üzerinde sıralanır. Komşu duygular arasında oklarla bağlantılar gösterilir.",
+          "level": 2,
+          "start": 1936.218,
+          "end": 2049.425,
+          "duration": 113.207,
+          "tts_parts": 1,
+          "chars": 1857
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "DUYGULARLA İLETİŞİM",
+      "start": 2051.025,
+      "end": 2333.111,
+      "chunks": [
+        {
+          "id": "c028",
+          "title": "DUYGULARLA İLETİŞİM",
+          "text": "Duyularımızı kelimeler yerine ses tonu, vücut hareketleri, jestler, mimikler, kişisel mesafe ile ifade ederiz. Bunların içinde en dikkat çekeni yüz ifadeleridir. Araştırmacılar yüz mimiklerini kullanarak yaklaşık 20.000 duygu ifade edebileceğimizi belirtmişlerdir. Insanların duygusal durumlarını gülme, ağlama, kaş çatma gibi yüz ifadelerine bakarak anlayabiliriz. Vücut dili de duyguları ifade etmede bazen bilinçsiz olarak kullanılmaktadır. Kollarımızın duruşu, ayaklarımızın ve bacaklarımızın duruşu, başımızın vücudumuza olan açısı duygularımızın ifadesi olabilmektedir.\n\nAraştırmacılar, bazı duygu ifadelerinin genetik olarak getirildiği ve bazılarının ise kültüre gore değişen ifade şekilleri olduğunu belirtmişlerdir. Bebeklerin yaklaşık 4-6 aylıkken gülümsemeye başlamaları, dünyaya kör olarak gelen bebeğin yaklaşık aynı aylarda gülümsemesi duyguların genetik kodlarla getirildiği görüşünü desteklemektedir. Yapılan araştırmalar pek çok ülkede gülümsemenin mutluluk olarak yorumlandığını göstermektedir. Farklı kültürlerde duyguların benzer yüz ifadeleri ile gösterilmesi evrensel yüz ifadeleri olarak tanımlanmaktadır. Belli duyguları ve duygusal durumları işaret eden miras alınmış bir dizi yüz ifadelerine evrensel yüz ifadeleri denmektedir. Bununla birlikte duyguların farklı kültürlerde farklı ifade edilmesi de kültürel yönüne kanıttır. Batı kültürleri ile ilkel kültürlerde yapılan duygu ifadeleri ile ilgili çalışmada, mutluluk, üzüntü, kızgınlık ifadelerinin evrensel olarak her iki kültürde de benzer ifade edildiğini, şaşkınlık gibi duyguların ise farklı ifade edildikleri tespit edilmiştir.\n\nResim 7.2\n\nFarklı kültürlerde duygu ifadeleri\n\nDört siyah beyaz portre, farklı kişilerin yüz ifadelerini karşılaştırır.\n\nKişisel mesafe ayarlarımız da duygusal durumumuz hakkında bilgi veren sözel olmayan ipuçlarıdır. Mesafenin yakınlığı kızgınlık ya da sevinçli ruh durumunu, mesafenin uzaklığı korku ya da hoşlanmamayı ifade eder. Kişisel mesafe kültürden kültüre de farklılık gösterebilir. Duygularımız yansıtan hareketler de kültürden kültüre değişse de duygusal durumumuz hakkında bilgi verebilir. Tokalaşma, kuçaklaşma, öpüşme, başı iki yana sallama, başı yukardan aşağıya sallama, işaret parmağını sallama gibi hareketler duygusal ifadeleri barındırır. Yapılan çalışmada işaret ve baş parmağı birleştirerek yapılan işaretin, farklı kültürlerde farklı anlamlar ifade ettiği tespit edilmiştir. Bu hareketin Amerika’da tamam, Japonya’da para, Brezilya’da hakaret, Fransa’da sıfır anlamlarında kullanıldığı görülmüştür.",
+          "level": 1,
+          "start": 2051.025,
+          "end": 2194.414,
+          "duration": 143.389,
+          "tts_parts": 1,
+          "chars": 2597
+        },
+        {
+          "id": "c029",
+          "title": "Harekete Yönelten Duygular",
+          "text": "Duygu sözcüğünün kökü Latince “motere” kelimesinden gelmekte ve hareket etmek anlamında kullanılmaktadır. Araştırmacılar her duygunun bedeni birbirinden farklı tepkilere nasıl hazırladığına ilişkin artan sayıda fizyolojik ayrıntılar keşfetmekteler. Bu ayrıntılara aşağıda yer verilmiştir:\n\n- Öfke hissedildiğinde, kan akışı bir silahı tutmayı ya da düşmana vurmayı kolaylaştırıcı şekilde ellere yönelir, kalp atışı hızlanır, adrenalin gibi hormonların hızla salgılanmasıyla birlikte çevikçe hareket etmeye yetecek güçte enerji meydana gelir.\n\n- Korku hissedildiğinde ise, kan, kaçmayı kolaylaştırmak için bacaklardaki gibi büyük iskelet kaslarına yönelir ve sanki yüzdeki kan çekilir, bu da kanın “donduğu” hissini verir. Beynin duygusal merkezlerindeki devreler onu alarma geçirip harekete hazırlamak üzere hormon salgılamasını başlatır. Dikkat, nasıl tepki verilmesi gerektiğini değerlendirmek için yaklaşan tehlikeye odaklanır.\n\n- Mutluluğun oluşturduğu başlıca biyolojik değişiklikler arasında, beyin merkezinde olumsuz duyguları engelleyip bir enerji artışına yol açarak kaygı verici düşünceleri durduran bir etkinlik yer alır. Bedeni rahatsız edici duyguların yarattığı biyolojik uyarılmadan kurtaran sukünet hali bedene genel bir dinlenme sağlar.\n\n- Sevgi, sevecen duygular ve cinsel tatmin, parasempatik uyarılmayı sağlar. Bu ise korku ve öfkede görülen “savaş ya da kaç” durumunun fizyolojik karşıtıdır. Gevşeme tepkisi denen parasempatik model, işbirliğini kolaylaştıran genel bir huzur ve tatmin hali yaratan bedenin her yerine yayılmış tepkileri kapsar.\n\n- Şaşkınlıkla kalkan kaşlar, görüş alanının büyüyüp retinaya daha fazla ışık girmesini sağlar. Bu beklenmedik durum hakkında daha fazla bilgi edinip çevrede neler olup bittiğini anlayarak en uygun davranışın yapılmasına olanak verir.\n\n- Tiksinme, tüm dünyada aynı şekilde ifade edilmektedir ve aynı mesajı gönderir. Bir şeyin kendisi ya da fikri tat veya koku olarak iğrenç gelmektedir. Tiksintinin yüz ifadesi, kötü kokuya karşı burun deliklerini kapama veya zehirli yiyeceği tükürmeye yönelik ilk çabadır.\n\n- Üzüntünün esas işlevi, yakın birinin ölümü veya büyük bir hayal kırıklığı gibi önemli kayıplara uyum sağlamaya yardımcı olmaktır. Üzüntü enerjiyi azaltır, derinleşip depresyona yaklaştıkça da metabolizmayı yavaşlatıp zevk alınan şeylerden uzaklaşmaya yol açar.\n\nBizi eyleme geçiren bu biyolojik eğilimler, deneyimler kültür tarafından şekillendirilir. Yasın, sevincin yaşanma şekli farklı kültürlerde farklıdır.",
+          "level": 2,
+          "start": 2195.314,
+          "end": 2333.111,
+          "duration": 137.798,
+          "tts_parts": 1,
+          "chars": 2519
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "DUYGULARI AÇIKLAYAN KURAMLAR",
+      "start": 2334.711,
+      "end": 3057.682,
+      "chunks": [
+        {
+          "id": "c030",
+          "title": "DUYGULARI AÇIKLAYAN KURAMLAR",
+          "text": "Duygular, biyolojik, mental, davranışsal ve sosyo-kültürel ögelerin etkileşimiyle oluşmaktadır. Duygulara eşlik eden fiziksel tepkileri anlamak kolay görünmektedir ama fizyolojik tepkileri anlamak o kadar kolay değildir. Duyguların nasıl oluştuğunu, hangi ögelerin duyguları başlattığını araştıran kuramcılar kendi isimleriyle anılan çeşitli görüşler öne sürmüşlerdir. Psikolojide duygu araştarımacıları ve kuramcıları; duygunun nasıl tanımlandığı ve nasıl açıklandığı konusunda farklı kuramsal görüşler öne sürmüşlerdir. Bu kuramlar James-Lange kuramı, Cannon-Bard kuramı, Schachter-Singer kuramı, yüz geri bildirim kuramı, Lazarus kuramı ve duygusal nörobilim kuramıdır.",
+          "level": 1,
+          "start": 2334.711,
+          "end": 2373.688,
+          "duration": 38.976,
+          "tts_parts": 1,
+          "chars": 718
+        },
+        {
+          "id": "c031",
+          "title": "James-Lange Kuramı",
+          "text": "William James ve Carl Lange, duyguların, vücutta meydana gelen fizyolojik uyarılmadan sonra oluşan özel duyumlar sonucu oluştuğunu öne sürmüşlerdir. Bu kurama göre herhangi bir olay öncelikle vücutta fizyolojik uyarılma oluşturur. Bu uyarılma sonucu vücudumuzda fark ettiğimiz değişiklikleri yorumladığımızda yaşadığımız şey duygudur. Kısacası duygulara neden olan durum fizyolojik uyarılmadır. James, bu durumu “Ayı gördüğünüzde kaçtığınız için korkarsınız. Korktuğunuz için kaçmazsınız” diye açıklamıştır. Herhangi bir olay sonucu fizyolojik uyarılma olsa da biz bunu fark etmediğimizde duyguyu ifade edemeyiz. Her duygu ayrı bir fizyolojik örüntüye sahiptir. Örneğin, gece geç saatte karanlıkta yürürken arkamızdan gelen ayak seslerini duyduğumuzda kalbimiz hızlı hızlı çarpar, soluk alış verişimiz derinleşir ve oradan uzaklaşmak için koşmaya başlarız. Vücudumuzda oluşan fizyolojik değişikliklerin korkulu bir durum için oluştuğunu anlarız ve yaşadığımız duygunun korku olduğunu yorumlarız.\n\nŞekil 7.4\n\nJames-Lange kuramında uyaranı fizyolojik uyarılma ve değişim, ardından duygu izler.",
+          "level": 2,
+          "start": 2374.588,
+          "end": 2436.899,
+          "duration": 62.311,
+          "tts_parts": 1,
+          "chars": 1139
+        },
+        {
+          "id": "c032",
+          "title": "Cannon-Bard Kuramı",
+          "text": "Walter Cannon ve Philip Bard, üç gerekçeyle James-Lange Kuramının duyguları açıklayamayacağını öne sürmüşlerdir. Bu gerekçelerin birincisi; yalnızca bedensel duyumların duygu üretemez olmalarıdır. İnsanlara mutluluk veren epinefrin hormonu enjekte edildiğinde vücutlarında enerji artışı olduğunu ama hiçbir duygu yaşamadıklarını belirtmişlerdir. İkinci gerekçeye göre; insanların bazen vücutları tepki vermeden önce de duygu yaşadıklarını ifade etmiştir. Üçüncüsü ise vücudumuzda olan fiziksel değişimlerin bazen çok genel olduğunu bu nedenle duyguları ayırt etmede işe yaramadığını öne sürmüşlerdir. Örneğin öfkelendiğimizde de korktuğumuzda da heyecanlandığımız da da aşık olduğumuz da da kalbimizin hızla çarptığını belirtmektedirler.\n\nBu gerekçelerle Cannon-Bard, duyguların beynin bir parçası olan talamustan kaynaklandığını ve buradan üretilen mesajların aynı anda otonom sinir sistemi, beynin serebral korteksine ve iskelet kaslarına gönderildiğini öne sürmüşlerdir. Kısacası Cannon-Bard, fizyolojik uyarılma ve duyguların beyinde aynı anda üretildiğini vurgulamaktadırlar.",
+          "level": 2,
+          "start": 2437.799,
+          "end": 2497.291,
+          "duration": 59.492,
+          "tts_parts": 1,
+          "chars": 1116
+        },
+        {
+          "id": "c033",
+          "title": "Schachter-Singer Kuramı",
+          "text": "Şekil 7.5\n\nCannon-Bard kuramında uyaran, fizyolojik uyarılma ve duyguyu iki ayrı koldan başlatır.\n\nSchacter ve Singer, duygusal yaşantıların gerisinde bilişsel etkinliklerin rol oynadığını ileri sürmüşlerdir. Schacter’e göre, çevremizi algılamamız ve anlamlandırmamız sonucunda, içimizdeki fizyolojik değişikliklerle ilgili duygulara belli adlar veririz. Yani bilişsel yaşantılarımız doğrultusunda duygusal yaşantılarımızı adlandırırız. Dolayısıyla farklı ortamlarda benzeri uyarıcılara farklı tepkiler vermemizin ve birtakım çatışmalara girmemizin nedeni duygularımızı farklı şekillerde yönlendiren, farklı bilişsel yaşantılar geçirmemizdir.\n\nBu kurama göre duygularda bilişin rolü vardır. Duyguların oluşumunda ilk olarak, bireyin aldığı duyum sonucu vücudunda fizyolojik değişiklikler olur. Daha sonra vücudunda meydana gelen fizyolojik uyarılmayı anlamlandırma ve etiketleme ihtiyacı hisseder. Bedeninde meydana gelen uyarılmayı yorumladığında hissettiği duyguyu da belirlemiş olur. Düşünme ile bir durumun yorumlanması ya da değerlendirilmesi gibi bilişsel süreçlerin duyguları tetiklediği bulgusu bu kuramın getirisidir.\n\nŞekil 7.6\n\nSchachter-Singer kuramında uyaran, fizyolojik uyarılma, yorumlama ve duygu sırasıyla gösterilir.",
+          "level": 2,
+          "start": 2498.191,
+          "end": 2568.236,
+          "duration": 70.045,
+          "tts_parts": 1,
+          "chars": 1299
+        },
+        {
+          "id": "c034",
+          "title": "Yüz Geri Bildirim Kuramı",
+          "text": "Bu kuram yüz kaslarının yaşadığımız duyguyu belirlediğini vurgulamaktadır. Herhangi bir duyguyu yaşamadan önce yüz kaslarımız gerilir. Gerilen yüz kaslarımız beyne sinyaller gönderir ve beyne gönderilen bu sinyaller yaşadığımız duyguları tanımamızı sağlar. Kısacası yüz kaslarımızdaki değişim beynimize hangi duygunun yaşanacağına yönelik ipucu verir. Sonra yaşadığımız duyguyu tanımlarız. Önce güleriz sonra mutlu olduğumuzu anlarız, önce ağlarız sonra üzüntü yaşadığımızı anlarız.\n\nŞekil 7.7\n\nYüz geri bildirim kuramında uyaranın ardından kaslardaki değişim ve duygu gelir.",
+          "level": 2,
+          "start": 2569.136,
+          "end": 2603.141,
+          "duration": 34.005,
+          "tts_parts": 1,
+          "chars": 629
+        },
+        {
+          "id": "c035",
+          "title": "Günümüzde Duyguyu Açıklayan Yaklaşım: Lazarus Kuramı",
+          "text": "Richard Lazarus’un öne sürdüğü bu kurama göre bilişsel süreç duyguları belirlemede önemli rol oynar. İnsanlar aynı durum karşısında farklı duygular yaşayıp farklı tepkiler verebilmektedirler. Bu durum duygusal yaşantıda algılamanın rolüne işaret etmektedir. Bu yaklaşım, duyguları kontrol etmenin en iyi yolunun, algılarımızı belirlemek olduğunu vurgulamıştır.\n\nLazarus’un yaklaşımına göre, insanlar önce var olan durumu bilişsel olarak değerlendirirler. Durum değerlendirmesine göre vücutta fizyolojik uyarılma ve bilişsel isimlendirme gerçekleşir. Yüz ve vücut kaslarında duygunun ifadesi gerçekleştikten sonra yaşanılan duygu hissedilir. Örneğin, üzerimize hızla gelen köpeği tehdit olarak algıladığımzde vücudumuzda kan akımı kol ve bacak kaslarına yönelir. Hızla oradan uzaklaşmaya çalışırız. Aynı zamanda yüzümüzde korkulu bir yüz ifadesi oluşur ve tüm değişimleri düşündüğümüzde yaşadığımız duygunun korku olduğunu anlarız.\n\nŞekil 7.8\n\nLazarus’un kuramında uyaranı bilişsel değerlendirme izler. Bunun ardından fizyolojik uyarılma, davranış, duygusal hâl ve duygu gösterilir.",
+          "level": 2,
+          "start": 2604.041,
+          "end": 2668.427,
+          "duration": 64.386,
+          "tts_parts": 1,
+          "chars": 1164
+        },
+        {
+          "id": "c036",
+          "title": "Duygusal Nörobilim Yaklaşımı",
+          "text": "Bu yaklaşım duyu organları aracılığı ile elde edilen dış uyarıcıların beynin belli bölgeleri tarafından yorumlanması, duygusal ve davranışsal tepkilere dönüştürülmesi sürecine odaklanır. Duygusal durumların nörofizyolojik temelinde limbik sistem, otonom sinir sistemi ve endokrin sistemin rolü olduğu bilinmektedir. Tüm bu işlemlerin yapılmasından sorumlu beyin yapıları talamus, hipokampüs, amigdala ve kortekstir. Dış çevreden algılanan yılan, vahşi kurt, hızla gelen araba gibi uyarıcılar gözler aracılığıyla ilk olarak talamusa gönderilir.\n\nŞekil 7.9\n\nŞemada beyin korteksi, talamus, hipokampus ve amigdala bağlantılıdır. Uyarandan talamusa, amigdaladan ise merkezî sinir sistemi değişiklikleri ile davranışsal, otonomik ve hormonal tepkilere bağlantılar çizilir.\n\nTalamus, gelen duyusal uyarıların, ilgili üst korteks merkezlerine iletilmeden önce toplandığı, bir duyusal iletim istasyonudur. Talamus gelen bilgileri, nöral sinyalleri vahşi kurt, hızla gelen araba, yılan gibi görüntüye dönüştüren görsel kortekse gönderir. Görsel korteks “kurt, yılan, araba” bilgisini tehlikeli bir durum olup olmadığını test etmek için amigdalaya aktarır. Nöral bilgi yorumlanarak tehlikenin varlığını işaret eder ve sonuç olarak korku duygusu ile beraber ürkek yüz ifadesi, çığlıklar ve tehlikeden kaçmak için koşma davranışı meydna gelir.\n\nAmigdalanın işlevi, çevresel uyaranlara duygusal birer damga basmaktır. Amigdala uyarıcı olayların duygusal etiketlemesini yapmada önemli bir role sahiptir. Duygular bilişsel süreci birkaç yoldan etkilemektedir. Yeni bir uyarana ilişkin bilgi, beyin korteksinin duyu merkezlerinden, amigdala ve yakın komşusu hipokampus’a ulaşır. Hipokampus’un işlevi genel olarak bellekle ilgilidir. Duyu merkezlerinden ve hipokampus’tan gerekli bilgiyi alan amigdala, onu hızlı bir değerlendirmeye tabi tutarak, beynin ilgili bölgelerine, uyaranın niteliğiyle ilgili geribildirim yapar. Uyaran, herhangi bir tehlikeyi mi temsil ediyor, yoksa canlı için bir avantaj mı vaad ediyor? Sonuçta amigdala, belirli bir uyaranı, beraberinde getirebileceği olumlu ya da olumsuz duygularla ilişkilendirme ayrıcalığına sahiptir. Uyarıcıları tehlikeli olarak belirlediyse, hormonların salınımı için uyarıcı gönderir. Hormonlar beyne ulaştığında hipokampüsün işlevini engeller ve amigdalaya bağlı otonom sinir sistemi devreye girerek ani tepkiler gösterilir. Kısacası amigdala, tehlikeyi bilinçli beyinden önce fark edip canlının devamı için harekete geçmesini sağlamaktadır.",
+          "level": 2,
+          "start": 2669.327,
+          "end": 2808.833,
+          "duration": 139.505,
+          "tts_parts": 1,
+          "chars": 2538
+        },
+        {
+          "id": "c037",
+          "title": "Korku ve Amigdala",
+          "text": "Duygusal nörobilim yaklaşımı ile ilgilenen araştırmacılar sosyal fobide amigdalanın işlevine odaklanmışlardır. İncelenmekten, utandırılmaktan ve küçük düşürülmekten korktukları için toplum içine grimekten kaçınan sosyal fobiklere ve sağlıklı bireyler araştırmaya alınmıştır. Araştırmacılar sosyal fobik bireylere ve normal bireylere renkli fotoğraflar göstermişler ve sadece fotoğraftaki kişilerin cinsiyetini tanımlamaları istenmiştir. Aynı esnada araştırmacılar beyin taraması kullanarak amigdaladaki hareketliliği kaydetmişlerdir. Deneklerden yüzlereki farklılığa dikkat etmeleri ve yorumlamaları istenmediği halde sosyal fobiklerin özellikle fotoğrafların arasında korkmuş, kızgın, aşağılayıcı yüz ifadelerine odaklandıkları ve beyin görüntülerinde sol amigdalalarında fazla hareketlilik olduğu tespit edilmiştir. Bu ve benzeri araştırmalardan da görüldüğü gibi duyguların oluşumunda amigdalanın önemli rolü vardır.",
+          "level": 2,
+          "start": 2809.733,
+          "end": 2860.442,
+          "duration": 50.71,
+          "tts_parts": 1,
+          "chars": 954
+        },
+        {
+          "id": "c038",
+          "title": "Duygusal Zeka",
+          "text": "Duyguların, insanın hayatta kalmasını kolaylaştırma, davranışlarına yön verme, hayatı daha eğlenceli ve renkli hale getirme işlevleri vardır. Ayrıca duygular insanların birbirini anlama, düşünce ve davranışlarını anlamlandırmada çok önemli role sahiptirler. Bazı insanların, insan ilişkilerinde daha iyi olduğu, kendi duygularını kontrol etme ve yönetme becerilerine sahip olduğunun gözlenmesi ve bunun nedenlerinin araştırılması sonucu 1980’lerden sonra “duygusal zeka” kavramı ortaya çıkmıştır. Duygusal zeka kavramını ilk olarak ortaya koyan Salovey ve Mayer (1990) olmakla birlikte Goleman (1998) “Duygusal Zeka” adlı kitabında insanın iki tür zihne sahip olduğundan söz etmiştir. Bu zihinlerden biri IQ olarak bilinen akılcı zihin, ikincisi ise EQ olarak adlandırılan duygusal zihindir. Birbirinden tamamen farklı bu iki kavrama tarzı, insanın zihinsel yaşantısını oluşturmak için etkileşim halindedirler. Akılcı zihin, çoğunlukla farkında olunan bir kavrama tarzı iken; duygusal zihin ise fevri ve güçlü, bazen de mantıksız olan bir kavrama sistemine karşılık gelir.\n\nSalovey ve Mayer (1990) duygusal zekanın kapsamını 5 ana başlık altında toplamışlardır:\n\n1. Duygularının farkında olma: Belirli bir durumda ya da anda ne hissettiğinin farkına varabilmek duygusal zekanın temelidir. Duygularını tanıyan kişiler, ruh hallerinin farkındadırlar. Kişisel karar gerektiren konularda daha sağlıklı kararlar verebilirler, daha özerk davranabilirler, kendi sınırlarından emindirler ve hayata olumlu bir gözle bakabilirler.\n\n2. Duygularla başa çıkabilmek: Farkına varılan duygularla uygun biçimde başaçıkabilmek duygusal zekanın temel özeliklerinden biridir. Kendini yatıştırma, yoğun endişelerden, karamsarlıktan, alınganlıklardan kurtulma yeteneği gibi yetenekleri kapsar. Bu yeteneği zayıf olan kişiler sürekli huzursuzlukla mücadele ederken, kuvvetli olanlar ise hayatın tatsız sürprizleri ve terslikleriyle karşılaştıktan sonra kendilerini daha kolay toparlayabilmektedirler.\n\n3. Kendini motive etmek: İnsanın kendini motive edebilmesi için öncelikle duygularını bir amaç etrafında toplayabilmesi gerekir. Duygusal özdenetim yani doyumu erteleyebilme ve fevri davranışları engelleyebilme her başarının altında yatan çok önemli bir özelliktir. Kendini motive edebilme yeteneğine sahip kişiler yaptıkları herşeyde çok daha üretken ve etkili olurlar.\n\n4. Başkalarının duygularını farketmek: Başkalarının duygularını farkedebilmek ya da başka bir deyişle empati kurabilmek, duygusal zekanın vazgeçilemez özelliklerinden bir diğeridir. Empatik kişiler başkalarının neye ihtiyacı olduğunu, ne istediğini gösteren sinyallere karşı daha duyarlıdırlar.\n\n5. İlişkileri yürütebilmek: Duygusal zekanın bir diğer özelliği de diğer insanlarla olan ilişkileri yürütebilmektir. Bu beceriler popüler olmanın, liderliğin, kişilerarası etkililiğin altında yatan unsurlardır.\n\nGörüldüğü gibi özellikle insan ilişkilerinin önemli olduğu mesleklerde başkalarına yararlı olabilmek, işinden doyum alabilmek ve başarılı olabilmek için duygusal zeka önemli role sahiptir. Duygusal zekası yüksek olan bireyler önce kendilerini tanır, sonra başkalarını anlayabilirler. Davranışlarını kendi amaçlarına ve başkalarının yararına düzenleyebilir ve harekete geçmek için içten güdülenebilirler.\n\nDaniel Goleman’ın (1998) yazdığı “Duygusal Zeka” adlı kitabı bu konuda daha ayrıntılı bilgiler içermektedir.",
+          "level": 2,
+          "start": 2861.342,
+          "end": 3057.682,
+          "duration": 196.34,
+          "tts_parts": 1,
+          "chars": 3512
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Kendimizi Sınayalım",
+      "start": 3059.282,
+      "end": 3230.274,
+      "chunks": [
+        {
+          "id": "c039",
+          "title": "Kendimizi Sınayalım",
+          "text": "1. Davranışlarımıza yön veren güdülerden hangisi diğerlerinden farklıdır?\n\nA) Açlık\n\nB) Susuzluk\n\nC) Cinsellik\n\nD) Bir arada bulunma\n\nE) Uyuma\n\nSorunun Yanıtı: D\n\n2. Aşağıda verilen güdülerden hangisi dışsal kaynaklı güdüdür?\n\nA) Merak\n\nB) Bilme ihtiyacı\n\nC) Yeterli olma isteği\n\nD) Gelişme arzusu\n\nE) Onay alma isteği\n\nSorunun Yanıtı: E\n\n3. Canlı davranışlarının doğuştan getirilen güdülere dayandığını vurgulayan güdüleme kuramı hangisidir?\n\nA) Davranışçı güdü kuramı\n\nB) İç güdü kuramı\n\nC) Biyolojik güdü kuramı\n\nD) Humanistik güdü kuramı\n\nE) Sosyal öğrenme güdü kuramı\n\nSorunun Yanıtı: B\n\n4. Acıktığımız zaman bedenimizden gelen sinyaller sonucu açlığımızı farkederek bu ihtiyacımızı gidermek için yiyecek aradığımızı savunan güdüleme kuramı hangisidir?\n\nA) Davranışçı güdü kuramı\n\nB) İç güdü kuramı\n\nC) Dürtü azalma kuramı\n\nD) Humanistik güdü kuramı\n\nE) Optimum uyarılma kuramı\n\nSorunun Yanıtı: C\n\n5. Humanistik güdü kuramına gore bireyin yaşamı boyunca davranışlarını güdüleyen en üst düzey ihtiyacı hangisidir?\n\nA) Fizyolojik ihtiyaç\n\nB) Ait olma ihtiyacı\n\nC) Güvenlik ihtiyacı\n\nD) Saygınlık ihtiyacı\n\nE) Kendini gerçekleştirme ihtiyacı\n\nSorunun Yanıtı: E\n\n6. Yaşadığı olay sonucu hissettiği duyguyu “olumsuz” olarak tanımlayan kişi duygunun hangi bileşenine yönelik cevap vermiştir?\n\nA) Bilişsel\n\nB) Fizyolojik\n\nC) Davranışsal\n\nD) Güdüsel\n\nE) İçsel\n\nSorunun Yanıtı: A\n\n7. Gülümsemenin mutluluğu ifade etmesi gibi bütün kültürlerde belli duyguları veya duygusal durumları belirten yüz ifadelerine ne denir?\n\nA) Duygu ifadeleri\n\nB) Güdü ifadeleri\n\nC) Kültürel yüz ifadeleri\n\nD) Evrensel yüz ifadeleri\n\nE) İç güdüsel yüz ifadeleri\n\nSorunun Yanıtı: D\n\n8. Duyguların vücudumuzda meydana gelen fizyolojik değişikliklerden kaynaklandığını ve her duygunun ayrı bir fizyolojik örüntüsünün olduğunu savunan duygu kuramı hangisidir?\n\nA) James-Lange kuramı\n\nB) Cannon-Bard Kuramı\n\nC) Yüz geri bildirimi kuramı\n\nD) Lazaruz kuramı\n\nE) Schachter-Singer Kuramı\n\nSorunun Yanıtı: C\n\n9. Yüz kaslarından ve deriden gelen geri bildirimlerin beyin tarafından yorumlanarak duygulara dönüştürüldüğünü savunan kuram hangisidir?\n\nA) James-Lange kuramı\n\nB) Cannon-Bard Kuramı\n\nC) Yüz geri bildirimi kuramı\n\nD) Lazaruz kuramı\n\nE) Schachter-Singer Kuramı\n\nSorunun Yanıtı: C\n\n10. Özellikle tehdit edici uyarıcıları tespit edip değerlendiren ve duygusal içerikli hatıraları depolayan beyin bölgesinin adı nedir?\n\nA) Amigdala\n\nB) Talamus\n\nC) Korteks\n\nD) Hipokampüs\n\nE) Prefrontal korteks\n\nSorunun Yanıtı: A",
+          "level": 1,
+          "start": 3059.282,
+          "end": 3230.274,
+          "duration": 170.992,
+          "tts_parts": 1,
+          "chars": 2543
+        }
+      ]
+    }
+  ]
+}

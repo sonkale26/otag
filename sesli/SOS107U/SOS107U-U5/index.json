@@ -1,0 +1,755 @@
+{
+  "course_title": "Ünite 5: Psikolojiye Giriş",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.81649439840859,
+    "inRmsDb": -20.01075201007209,
+    "gainDb": -0.112,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.184,
+    "gainMaxDb": -0.039,
+    "targetRmsDb": -10
+  },
+  "total_duration": 2887.856,
+  "tts_engine": "Yerel · Pocket Erkek",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel",
+    "book_type": "eski",
+    "app_version": "ESKİ-Yerel-0.14",
+    "generated_at": "2026-12-17T06:20:18.149Z",
+    "max_chars_per_request": 9500,
+    "model": "pocket_male_1",
+    "voice": {
+      "id": "pocket_male_1",
+      "name": "Pocket Erkek"
+    },
+    "language_code": "tr",
+    "settings": {
+      "seeds": [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ],
+      "sample_rate": 24000,
+      "emotion": "sakin"
+    },
+    "attribution": "wite-tech / Pocket TTS Turkish • CC BY 4.0 • https://huggingface.co/wite-tech/pocket-tts-turkish",
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 0,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": null
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.112,
+      "gain_min_db": -0.184,
+      "gain_max_db": -0.039,
+      "input_peak_dbfs": -0.816,
+      "input_rms_dbfs": -20.011,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-17T06:20:18.160Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "GİRİŞ",
+      "start": 0.4,
+      "end": 78.187,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "GİRİŞ",
+          "text": "Psikolojinin konusu insanın davranışlarının anlaşılması ve çevreye uyumu olduğundan hayatımızın her alanında bu bilimin bilgilerine ihtiyaç duyarız. Yaşamın her alanında psikoloji biliminin ilgilendiği temel konular şunlardır:\n\n- Hastanın psikolojisi, kanser, aids ölümcül hastalığın seyrini nasıl etkilemektedir?\n\n- Annenin psikolojisi, anne karnındaki çocuğun kişilik özelliklerini nasıl belirlemektedir?\n\n- Tv programları çocukların bilişsel gelişimlerini ve psikolojisini nasıl etkilemektedir?\n\n- Anne-babanın ve öğretmenlerin davranışları ergenlerin ve çocukların davranışlarını nasıl etkilemektedir?\n\n- Beynin hangi merkezi davranışlarımızdan ve duygularımızdan sorumludur?\n\nKısacası psikoloji, anne karnından ölünceye kadar yaşamımızın her alanında insanı ve davranışlarını anlamaya çalışmaktadır. Dünya çapında bile ilgiyle izlenen ülkemizde tıp alanında gerçekleşen yüz nakli ameliyatında, uzmanlar, ameliyat sonrası başarının hastanın yeni yüzüne psikolojik uyumunun belirleyeceğini vurgulamaktadırlar. Görüldüğü gibi artık psikoloji biliminin çok geliştiği ve elde ettiği bilgilerin yaşamın tüm alanlarında kabul edilir bilimsel bilgiler sunduğu kabul görmektedir. Bu bölümde psikolojinin tanımı ve amacı, diğer bilim dalları ile ilişkisi, tarihçesi, psikolojik yaklaşımlar, çalışma alanları, uzmanlaşmış alt dalları, psikolojik araştırmalar ve etik konularına değinilecektir.",
+          "level": 1,
+          "start": 0.4,
+          "end": 78.187,
+          "duration": 77.787,
+          "tts_parts": 1,
+          "chars": 1446
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "PSİKOLOJİNİN TANIMI VE AMACI",
+      "start": 79.787,
+      "end": 344.324,
+      "chunks": [
+        {
+          "id": "c002",
+          "title": "PSİKOLOJİNİN TANIMI VE AMACI",
+          "text": "İnsan olmak çevremiz ve kendimiz hakkında meraklı olmayı gerektirir. Bu amaçla MÖ. 300 yılında Aristotales, öğrenme, hafıza, motivasyon, duygu, algı ve kişilik hakkında kuramlar geliştirmiştir. Geçmişten bugüne psikologlar hala bu konular hakkında kafa yormaktadırlar. Psikoloji kelimesinin kökenleri de anlamı gibi binlerce yıl öncesine dayanmaktadır. Psikoloji kelimesi köken olarak eski Yunanlılardan gelmekte ve akıl, ruh anlamındaki psycho ve bilim anlamındaki logy kelimelerinin birleşiminden oluşmaktadır. Psikoloji ayrı bir bilim dalı olduğundan beri insan davranışlarını farklı açılardan incelemeye ve açıklamaya çalışmıştır. Psikoloji davranış ve zihinsel süreçleri konu edinen bir bilimdir. Bu tanım içindeki kavramlara odaklanacak olursak; davranış, eylemler, duygular ve biyolojik durumları içerirken zihinsel süreçler ise zeka, problem çözme ve hafıza gibi süreçleri içermektedir.\n\nPsikoloji insan ve hayvan davranışlarını inceleyen bir bilim dalıdır. Psikolojinin asıl konusu insan davranışlarını açıklamaya çalışmaktır. Bunu yaparken etik olarak insanlarla doğrudan yapılamayan çalışmalarda, insanlara en yakın hayvanlarla deney yaparak insan davranışları ile karşılaştırma yapmak için hayvan davranışlarını da incelemektedir. Psikolojinin konusu davranış olduğuna göre davranış ne demektir? Davranış, insanın zihinsel, bedensel tavır ve hareketleridir. Davranışların bilişsel, duyuşsal ve psikomotor boyutları vardır. Bilişsel davranış, zihindeki bilgilerle ilgili olan davranıştır. Duyuşsal davranış, duygularla ilgilidir. Psikomotor davranışlar ise insanın bedensel hareketlerini ifade eder. Genellikle bu üç boyut birlikte davranışı oluşturur. Psikoloji, bireylerin dikkat, öğrenme, bellek, zeka gibi bilişsel, tutumlar, ilgiler gibi duyuşsal ve psikomotor davranışlarını konu edinir.\n\nPsikolojinin esas konusu, insanların neyi nasıl yaptıklarını açıklamaktır. Bu amacına ulaşmak için psikoloji, insan davranışlarını tanımlamak, anlamak, tahmin etmek ve kontrol etmek için çalışır. Peki psikologlar insan davranışlarını neden açıklamak istemektedirler? Bu sorunun cevabı, dünya üzerindeki problemlerin pek çoğunun nedeni insanlardır. Başka deyişle pek çok problem insan davranışlarından kaynaklanmaktadır. Yoksulluk, cinayetler, kirlilik, savaşlar, hastalıklar, asit yağmurları, kıtlık gibi pek çok problem insan davranışlarından kaynaklanmaktadır. Bu nedenle insan davranışlarının nedenleri anlaşıldığında problemlerin nedenleri de anlaşılmış olacaktır. Kısacası psikoloji, insanların neden olduğu sorunları çözmek için insan davranışlarını anlamaya çalışmaktadır.\n\nPsikoloji biliminin nihai amacı insanlığa yararlı olmaktır. Bu amaçla psikoloji, insan davranışlarını tanımlayarak, nedenlerini açıklayarak, geleceğe yönelik tahminlerde bulunarak ve kontrol ederek sorunlara çözüm bulmaya çalışmaktadır. Psikolojik sorunları yanıtlamak genellikle davranışların dikkatli bir şekilde tanımlanmasıyla başlamaktadır. Psikolojinin amaçları şu şekilde verilebilir.\n\n- Psikolojik araştırmaların ilk adımı sorunu tanımlamakla başlar. Tanımlama, davranışlara ilişkin bilimsel gözlemlere dayalı kayıtları isimlendirmek ve sınıflandırmaktır. Bilimsel bilgi davranışların dikkatli bir şekilde tanımlanmasıyla başlasa da tanımlamak davranışların neden yapıldığını açıklamamaktadır. Neden daha fazla kadın intihar girişiminde bulunurken neden daha fazla erkek intiharı tamamlamaktadır? Neden rahatsız oldukları halde insanlar saldırgan davranışlara seyirci kalmaktadır? gibi sorular tanımlamakla cevaplandırılamaz.\n\n- Psikolojinin ikinci amacı, insan davranışlarının nedenlerini açıklamaktır. Örneğin insanların eş çatışmalarında ve öldüresiye kavgalarında üçüncü kişilerin seyirci kalmalarının nedeni özellikle geleneksel kültürlerde aile içi çatışmalara karışmanın uygun olmadığı düşüncesi ağır bastığındandır.\n\n- Psikolojinin üçüncü hedefi ise tahmin etmek, geleceğe yönelik kesin tahminlerde bulunmaktır. İnsanların bugünkü davranışlarından yola çıkarak gelecekte olabilecek davranışları tahmin etmektir.\n\n- Psikolojinin son amacı ise kontrol etmektir. Davranışların kontrolü kişisel özgürlükler açısından kısıtlayıcı görünmektedir. Psikologlar açısından kontrol, davranışları etkileyen koşulları değiştirmek anlamına gelmektedir. Örneğin, çocukları yetiştirirken saldırgan davranış modellerinden uzak daha yapıcı davranış modelleriyle iç içe bir ortamda yetiştirmek gelecekte oluşabilecek olumsuz davranışları önlemek için gereklidir.\n\nÖzetle, psikoloji araştırma yaparken tanımlama, açıklama, geleceğe yönelik tahminlerde bulunma ve kontrol etme adımlarını uygulayarak sorunlara çözüm bulmaya çalışmaktadır. Psikoloji, sorunlara çözüm bulurken farklı bilim dallarının yardımına da ihtiyaç duymaktadır.",
+          "level": 1,
+          "start": 79.787,
+          "end": 344.324,
+          "duration": 264.536,
+          "tts_parts": 1,
+          "chars": 4765
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "PSİKOLOJİNİN DİĞER BİLİM DALLARI İLE İLİŞKİSİ",
+      "start": 345.924,
+      "end": 613.83,
+      "chunks": [
+        {
+          "id": "c003",
+          "title": "PSİKOLOJİNİN DİĞER BİLİM DALLARI İLE İLİŞKİSİ",
+          "text": "İnsanoğlu bio-psiko-sosyal bir varlıktır. İnsanın yaşamını sağlıklı bir şekilde sürdürebilmesi, fiziksel, sosyal ve toplumsal çevresi ile etkileşim içinde olmasına bağlıdır. Öncelikle bireyin davranışları, beynindeki yapıların etkinliklerinden, vücudundaki biyokimyasal ve hormonal değişikliklerden, kas ve iskelet sisteminin hareketlerinden etkilenmektedir. Aynı zamanda birey, aile, arkadaş, iş, okul, toplum gibi pek çok grup içinde yaşamakta ve çevresindeki insanlardan etkilenmektedir. Psikoloji, insanı anlamaya çalışırken sadece bireyi değil, etkileşim halinde olduğu çevresi içindeki bireyin davranışlarını inceleyerek açıklamaya çalışmak zorundadır. Bu nedenle insan davranışları sadece psikolojinin değil, sosyal, toplumsal, fiziksel ve tıp kökenli disiplinlerin konusu olmaktadır. Bir bütün olarak insan davranışlarını ve çevreye uyumunu inceleyen psikoloji, insanı araştıran diğer bilimlerin araştırmalarından ve bulgularından yararlanır. İnsan davranışlarını açıklamaya çalışırken psikoloji pek çok bilimden yaralanmak durumundadır. Burada tüm bilim dallarına odaklanamayacağımızdan, psikolojinin yakından ilişkili olduğu tıp bilimleri, sosyal bilimler ve doğa bilimleri gibi temel bilimlerle ilişkisine değinilecektir.",
+          "level": 1,
+          "start": 345.924,
+          "end": 414.977,
+          "duration": 69.054,
+          "tts_parts": 1,
+          "chars": 1295
+        },
+        {
+          "id": "c004",
+          "title": "Tıp Bilimleri ile İlişkisi",
+          "text": "Psikoloji, insanın iç yapısında meydana gelen işleyişi ve tepkileri anlamak için biyoloji, fizyoloji, anatomi, mikrobiyoloji, patoloji gibi bilim dallarının oluşturduğu tıp bilimlerinden yararlanır. Psikolojinin ana konusu olan insan temelde hücrelerden, organlardan ve sistemlerden oluşmaktadır. Birbiriyle son derece uyum içinde olan bu sistemin işleyişi, yapısı, organize halinde çalışması, bu bilimlerin bulgularıyla mümkündür. Psikoloji insan davranışlarını anlamaya çalışırken önce iç yapısı, organların işleyişi, fizyolojisi ve kimyası hakkında bilgi veren tıp bilimlerinden yararlanmak zorundadır. İnsan davranışlarını anlamak için onun bedeni ve iç organlarının yapısı hakkında bilgi veren anatomi, insan bedeni ve işleyişi hakkında bilgi veren fizyoloji, hücrelerde ve dokularda oluşan anormallikleri tespit etmek için patoloji ve mikrobiyoloji, hormonlarda oluşan değişimin davranışları nasıl etkilediğini öğrenmek için biyoloji bilimlerinin bulgularına ihtiyaç duymaktadır. Örneğin çevresel olaylarla başlatılan stresin, vücutta stres hormonlarının salgılanmasına neden olarak bilişsel, fiziksel ve psikolojik dengemizi nasıl etkilediğini anlamak için tıp biliminin bulgularına ihtiyaç duyulmaktadır. Aşırı öfkeli, aşırı hareketli ya da hareketsiz olan kişinin davranışlarının nedenlerini anlamak ve tedavi etmek için öncelikle tıp biliminin bulgularına ihtiyaç duyulmaktadır.",
+          "level": 2,
+          "start": 415.877,
+          "end": 492.923,
+          "duration": 77.045,
+          "tts_parts": 1,
+          "chars": 1432
+        },
+        {
+          "id": "c005",
+          "title": "Sosyal Bilimlerle İlişkisi",
+          "text": "Psikoloji, insanoğlunun davranışlarına, geçmişinden bugüne kadar etki eden, içinde yaşadığı toplumların, kültürlerin, coğrafi bölgelerin etkilerini araştırmak için antropoloji, eğitim, ekonomi, çevre bilimleri, tarih, politika ve sosyoloji gibi bilim dallarının yer aldığı sosyal bilimlerden yararlanır. İnsanın gelişimi ve davranışları üzerinde içinde yaşanılan kültürün, gelenek ve göreneklerin etkisi kaçınılmazdır. Kültürel özellikler bireylerin duygulanım biçimlerini ve ifade şekillerini de etkileyebilmektedir. Bu nedenle psikoloji insan davranışlarını açıklamak için toplumların genel niteliklerini, çeşitli kuruluşlarını, fonksiyonlarını, gelişimini inceleyen sosyolojiden, coğrafi ve kültürel özelliklerin insan davranışlarını nasıl etkilediğini ele alan çevre bilimleri ve antropolojiden, bölge zenginliklerinin ve yönetim biçiminin insanın refahına katkılarını inceleyen politika ve ekonomiden faydalanır. Örneğin bizim gibi geleneksel toplumlarda misafirperverlik gibi kültürel değerlerin o toplumda yaşayan insanların ısrarcı davranışlarını açıklamak için sosyal bilimlerin verilerinden yararlanılır.",
+          "level": 2,
+          "start": 493.823,
+          "end": 554.216,
+          "duration": 60.394,
+          "tts_parts": 1,
+          "chars": 1158
+        },
+        {
+          "id": "c006",
+          "title": "Doğa Bilimleri ile İlişkisi",
+          "text": "Psikoloji, doğa olaylarının insan davranışlarını nasıl etkilediğini ve insanın nasıl tepki verdiğini incelemek için genetik, fizik, kimya, biyoloji, yer bilimleri gibi bilim dallarının bulunduğu doğa bilimlerinden yararlanır. İnsanın öfke, kızgınlık, mutluluk gibi duyguları yaşarken vücudunda oluşan biyo-kimyasal değişiklikler biyoloji ve kimya biliminin, hareket ederken vücudunu doğru kullanabilmesi ve çevresini düzenleyebilmesi fizik biliminin, doğadaki oluşumların insan sağlığına etkileri astronomi ve yerbiliminin bulgularıyla araştırılmaktadır. Bu nedenle psikoloji, biyokimyasal değişikliklerin insan davranışlarına etkilerini araştırırken doğa bilimlerinden faydalanır. Ayrıca davranışların ölçülmesi, araştırmalarda formülasyonların yapılması boyutunda matematik, istatistik gibi formal bilimlerdende faydalanır.\n\nKısacası psikoloji, yapıtaşını oluşturan insanın özelliklerini açıklarken bireysel düzeyde tıp bilimlerinden, topluluk olarak sosyal bilimlerden, doğayla ilişkileri boyutunda doğa bilimlerinden yararlanmaktadır.",
+          "level": 2,
+          "start": 555.116,
+          "end": 613.83,
+          "duration": 58.713,
+          "tts_parts": 1,
+          "chars": 1083
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "PSİKOLOJİNİN TARİHÇESİ",
+      "start": 615.43,
+      "end": 733.893,
+      "chunks": [
+        {
+          "id": "c007",
+          "title": "PSİKOLOJİNİN TARİHÇESİ",
+          "text": "İnsanlığın varlığı ile birlikte ortaya çıkan ve bireyin kendisi ve yaşadığı dünya hakkındaki merak duyguları ile başlayan psikoloji bilimi, halen bu duygulara cevap bularak gelişimini sürdürmektedir. On dokuzuncu yüzyıla kadar felsefe ve biyoloji gibi köklü bilimlerin etkisiyle gelişen psikoloji, 1879 yılında Wundt’un basit ve hızlı bir şekilde “zihnin atomlarını” ölçmek amacıyla deneysel bir laboratuar açması ile ayrı bir bilim dalı olma yolunda ilk adımlarını atmıştır. İçsel duyum, imajinasyon ve duygulara odaklanan içe bakış yöntemini kullanan Wundt, tek tek zihinsel süreçleri incelemiştir. Wundt’un görüşlerini bilişin sürekliliğini ölçmediği için eleştiren James, zihnin işlevselliğine odaklanarak psikolojinin zihinsel süreçleri inceleyen bilim olma yolunda ilerlemesini sağlamıştır. Freud, 1900’ lü yılların ilk yarısında erken çocukluk yaşantılarının ve bilinçdışı yaşantıların bireyin duygusal tepki ve davranışlarını etkilediğini vurgulamıştır. 1920’lere kadar psikoloji “zihinsel yaşamın bilinci” olarak tanımlanmıştır. 1920’den 1960’a kadar Watson ve Skinner, psikolojinin içsel süreçlere odaklanmasının bilimsel olmadığını eleştirerek psikolojiyi “gözlemlenebilen davranışların bilimi” olarak yeniden tanımlamışlardır. Bin dokuzyüz elli’lerden sonra Humanist Psikoloji, davranışçılığa ve psikanalist görüşlere karşı çıkmış, davranışçıların öğretilerini mekanik bularak eleştirmiştir. Geçmiş yaşantılara, çocukluk yaşantılarına odaklanmaktansa günümüz çevresel koşulların ve yaşantıların bireyin potansiyel gelişimini etkilediğini vurgulamıştır. 1960’ larda psikolojide ilk dönemlerde olduğu gibi bilişsel süreçlere olan ilgi tekrar ortaya çıkmış ve beynin nasıl çalıştığı, bilginin nasıl depolandığına yönelik ilgi başlamıştır. Günümüzde ise bilişsel psikoloji ve beyin aktivitelerini ve zihinsel aktiviteleri birleştiren bilişsel nörobilim, hastalıkların nedenleri ve tedavi edilmesinde beyin fonksiyonlarının işlevini araştırmaktadır. Bu gün ise psikoloji gözlemlenebilen davranışlar ve içsel düşünce ve duyguları kapsayacak şekilde davranış ve zihinsel süreçlerin bilimi olmuştur.",
+          "level": 1,
+          "start": 615.43,
+          "end": 733.893,
+          "duration": 118.464,
+          "tts_parts": 1,
+          "chars": 2233
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "PSİKOLOJİDE YAKLAŞIMLAR",
+      "start": 735.493,
+      "end": 1561.269,
+      "chunks": [
+        {
+          "id": "c008",
+          "title": "PSİKOLOJİDE YAKLAŞIMLAR",
+          "text": "Çok eski tarihlerden beri insanoğlunun davranışları, nedenleri ve sonuçları sürekli zihinleri meşgul etmiş ve merak konusu olmuştur. Psikolojinin felsefeden ayrı bir bilim dalı olmasından günümüze kadar insanın davranışlarını açıklayan pek çok yaklaşım geliştirilmiştir. Bu bölümde psikolojinin ilk yıllarından günümüze kadar etkin olan yaklaşımlar hakkında bilgi verilecektir.",
+          "level": 1,
+          "start": 735.493,
+          "end": 757.267,
+          "duration": 21.774,
+          "tts_parts": 1,
+          "chars": 418
+        },
+        {
+          "id": "c009",
+          "title": "Yapısalcılık: Wilhelm Wundt (1832–1920)",
+          "text": "Psikolojinin başlangıcı genç bir filozof olan Wilhelm Wundt’un Almanya Leipzig’de 1879 yılında ilk psikoloji laboratuarını açmasıyla başlamaktadır. Wundt’un ilgi alanı davranışların fizyolojisinden kültürel farklılıklara kadar genişti. Çalışmaları yaparken Wundt’un temel sorusu “yaşantıların ve zihnin bileşenlerinin neler” olduğu üzerinedir. Wundt, yaşamın ve zihnin elementlerinin duyumlar ve duygular olduğunu iddia etmiştir. Yaşamın herhangi bir anında güzel bir tat, hoş bir müzik, yumuşak bir duyum alınabileceğini, tüm bu yaşantıların ortak noktasının alınan duyumlar olduğunu belirtmiştir. Bu yaklaşımda yaşantının bileşenlerini araştırmak için içe bakış yöntemini kullanmıştır. Wundt’un öğretilerini öğrencisi Titchner geliştirmiştir. Titchner’e göre psikoloji bilincin bilimidir; yani, fizik bilimine bu bilimi yapan gözlemcinin katılmış halidir. Örneğin bir muzu gördüklerinde bu nesnenin rengi, ağırlığı, tadı, konusunda hangi duyumları algıladıkları insanlara sorularak nesneyi oluşturan ögelerle ilgili bilgiler elde edilmiştir. Titchner’e göre en karmaşık düşünceler ve duygular bile bu basit ögelere indirgenebilir. Psikologların rolü bu ögeleri belirlemek ve nasıl bir araya geldiklerini göstermektir. Yaşantıların temel birimlerini ve nasıl bir araya geldiklerini öne çıkardığı için bu yaklaşıma yapısalcılık denir.\n\nResim 5.1\n\nWilhelm Wundt\n\nWilhelm Wundt’un siyah beyaz portresi yer alır.\n\nSistem olarak yapısalcılık oldukça yetersizdir. Bununla birlikte yapısalcılık, içe bakış yöntemini test ederek, uygun bilimsel yöntemin kullanılmasını ve bilimsel bir çaba olarak psikolojinin oluşmasını sağlayarak ve sonraki psikolojik sistemlerin araştırılması için başlangıç noktası oluşturduğu için psikolojinin bu günlere gelmesinde oldukça önemli katkıları vardır.",
+          "level": 2,
+          "start": 758.167,
+          "end": 860.995,
+          "duration": 102.828,
+          "tts_parts": 1,
+          "chars": 1906
+        },
+        {
+          "id": "c010",
+          "title": "İşlevselcilik: William James (1842–1910)",
+          "text": "James, Wundt’un, “yaşantının atomları” dediği ilişkilerden arınmış, saf duyumlar diye bir şeyin olmadığını savunmuştur. James, bilincin algılar ve bağlar, duyumlar ve duyguların birbirinden ayrılmadığı, sürekli bir akış içinde olduğunu öne sürmüştür. Bilincin durağan değil sürekli ve değişken olduğunu belirterek elementlerine ayırmanın çok işlevsel olamayacağını ifade etmiş ve yapısalcıların görüşlerine karşı çıkmıştır. James, zihinsel yapının bileşenlerinden daha çok zihinsel aktivitelerin fonksiyonları üzerinde odaklanmıştır.\n\nBu kurama göre bir muza baktığımızda sarı uzun bir nesneden çok bir muz gördüğümüzü ve o nesneyi her gördüğümüzde onu yeniden keşfetmemize gerek kalmayacağını ileri sürmektedir. Bu görüşleri ile James, aklın ve davranışın işlevselci bir açıklamasına ulaşmıştır. Bu kuram, öğrenme, duyum ve algının ötesine geçerek bir organizmanın öğrenme veya algı yeteneklerini, bulunduğu çevrede işlev görebilecek şekilde nasıl kullandığını inceler.\n\nResim 5.2\n\nWilliam James\n\nWilliam James’in siyah beyaz portresi yer alır.\n\nPsikolojide her konuya değişik açılardan yaklaşılabilir. Psikolojik olgu ve olayların biyolojik, davranışsal, fenomenolojik, psikanalitik ve bilişsel açılardan analizini yapmak o konu hakkında daha ayrıntılı bilgi elde etmemizi sağlamaktadır. Örneğin son zamanlarda dünya genelinde oldukça fazla dikkat çeken şiddet ve saldırgan içerikli olayları biyolojik, davranışsal, fenomenolojik, psikanalitik ve bilişsel açılardan ele aldığımızda bu olayları anlamamız daha kolay olacaktır.",
+          "level": 2,
+          "start": 861.895,
+          "end": 950.168,
+          "duration": 88.273,
+          "tts_parts": 1,
+          "chars": 1629
+        },
+        {
+          "id": "c011",
+          "title": "Davranışsal yaklaşım: John B. Watson (1878–1958)",
+          "text": "Davranışsal yaklaşım, insan davranışlarının nedenlerini onların gözlenebilen eylemlerine bakarak açıklamaya çalışır. Psikolojide davranışçı yaklaşım 20. yy. başlarında Watson tarafından savunulmuştur. Watson, bilinci tanımlamanın zor ve ölçülemez olduğu için bilimsel araştırmaların konusu olamayacağını öne sürmüştür. Watson’dan sonra Pavlow’un klasik koşullama konusunda çalışmaları davranışçı akıma yeni boyut kazandırmıştır. Klasik koşullama araştırmaları, Pavlov’un hayvanların sindirimlerini incelediği sırada bir köpeğin yiyeceği gördüğü anda salya salgılamaya başladığını fark etmesi üzerine başlamıştır. Klasik koşullama yaklaşımında öğrenme, bir uyarıcı tarafından doğal olarak uyandırılan bir tepkinin, farklı ve nötr olan bir diğer uyarıcı tarafından da uyandırılabilir hale gelmesi olarak tanımlanmıştır. Sonraki çalışmalarda ise farklı uyarıcıların bilinen uyarıcı-tepki bağı ile eşleştirilerek yeni uyarıcıya da aynı tepkilerin verilmesi ile devam etmiştir. Klasik koşullama konusunda yapılan çalışmalar herhangi bir uyarıcıya karşı geliştirilmiş korkuların söndürülmesinde de kullanılmıştır. Davranışların uyarıcılara bağlı olarak ortaya çıktığını savunan klasik koşullama çalışmalarından elde edilen bulgular duygusal davranışların öğrenilmesinde hala kullanılmaktadır. Restoran dizaynlarında iştah açıcı renklerin kullanılması, alış veriş merkezlerinde müzik yayını yapılması, yükseklik, kapalı alan gibi özel korku ve kaygıların açıklanmasında hala klasik koşullama bulgularından yararlanılmaktadır.\n\nResim 5.3\n\nJohn B. Watson\n\nJohn B. Watson’un siyah beyaz portresi görülür.\n\nKlasik koşullamadan sonra B. F. Skinner tarafından geliştirilen diğer bir davranışçı yaklaşım edimsel koşullamadır. Skinner de gözlenebilen davranışlara odaklanmış ve klasik koşullamada oduğu gibi çevremizde her zaman davranışı başlatan uyarıcıların olamayacağına değinerek öğrenmede davranış ve sonuçları üzerinde durmuştur. Skinner’e göre, davranış sonrası olumlu kazanımlar o davranışın devamını, olumsuz kazanımlar ise o davranışın tekrar etme sıklığını azaltmaktadır. Edimsel koşullama yaklaşımının öğretileri eğitim sisteminde, istenilen davranışların kazandırılması, istenilmeyen davranışların söndürülmesinde hala kullanılmaktadır. Bununla birlikte Skinner, olumlu pekiştirmeye dayalı tasarlanmış kültürlerin bireylerin davranışlarını şekillendirmede etkili olduğunu, ödüllendirilen istenmeyen davranışların hava kirliliği, savaşlar, nüfus patlaması gibi sonuçlara yol açabileceğini vurgulamaktadır.",
+          "level": 2,
+          "start": 951.068,
+          "end": 1096.354,
+          "duration": 145.286,
+          "tts_parts": 1,
+          "chars": 2632
+        },
+        {
+          "id": "c012",
+          "title": "Psikanalitik Yaklaşım: Sigmund Freud (1856-1939)",
+          "text": "Psikanalitik yaklaşım, insan davranışlarının kökeninin bastırılmış yaşantılar ve çatışmalar olduğunu savunmaktadır. Freud’un önderliğinde 1900’lü yılların baslarında gelişen psikanalitik yaklaşım, insan davranışlarının ve düşüncelerinin çoğunun bilinç dışı süreçler tarafından yönlendirildiğini iddia etmiştir. Güdüleri, davranışları ve arzuları içeren ve zihnin bir parçası olan bilinç dışı, insanlar farkında olmadan davranışlarını etkilemektedir. Şimdiye kadar ortaya çıkan psikoloji yaklaşımları bilinçli zihinsel süreçlere odaklanırken ilk defa Freud, bilinç dışı zihinsel süreçlere odaklanan psikoanalitik yaklaşımın gelişmesinde öncülük etmiştir.\n\nBu kurama göre, insanların hayvanlara benzediği ve sahip oldukları cinsellik ve saldırganlık dürtülerinin onların davranışlarını etkilediği vurgulanmaktadır. Bununla birlikte insanlar geliştikçe düşünebilme yetilerinden dolayı hayvanlardan ayrılmaktadırlar. Freud’a göre insanlar, çocukluklarından itibaren başkalarının onayını almak için cinsellik ve saldırganlık dürtülerini bastırmayı öğrenmektedirler. Freud’a göre zihnin bilinçli yanı ile bilinç dışı yanı arasındaki çatışmalar insan davranışlarını anlamak için ipucu olmuştur. Ruhsal hastalıkların tedavisinde hipnoz, serbest çağrışım, rüyaların yorumu gibi yöntemler uygulayan Freud, pek çok hastalığın bu yöntemlerle iyileştiğini fark etmiştir.\n\nResim 5.4\n\nSigmund Freud\n\nSigmund Freud gözlük ve takım elbiseyle gösterilir.",
+          "level": 2,
+          "start": 1097.254,
+          "end": 1181.829,
+          "duration": 84.575,
+          "tts_parts": 1,
+          "chars": 1564
+        },
+        {
+          "id": "c013",
+          "title": "Humanistik (İnsancı) Yaklaşım: Carl Rogers (1902-1987)",
+          "text": "Davranışçılığa karşı ortaya çıkan hoşnutsuzluk, Vietnam savaşlarını protesto, insan hakları konusundaki hareketlilik sosyal değerleri hızlıca değiştirmiş ve 1960’lı yıllarda humanistik görüşün ortaya çıkmasına neden olmuştur. Bu yaklaşım, davranışçı ve psikanalitik yaklaşımlara karşı gelişmiş olup insanın değerliliğine inanmaktadır. Doğuştan itibaren insanın kendini gerçekleştirme güdüsü ile doğduğunu savunur.\n\nHumanistik terapinin amacı ise insanın içindeki içsel kaynakları ortaya çıkarmaktır. Bu yaklaşımın temsilcileri Rogers, Maslow, Sartre, Charolette Bühler ve Frankl’dır. Bu yaklaşıma göre insan kendine göre bir değerdir. İnsan, kendisinden, davranışlarından, oluşturacağı kimliğinden kendisi sorumludur. Hayatı kendisi için yaşamaya değer, anlamlı bir hale getirmek kişinin kendisine düşer. Geçmiş ya da gelecek değil, içinde yaşanılan an önemlidir. İnsanı anlamak için onun iç yapısını bilmek gerekir. Bunun için iç gözleme baş vurmak zorunludur. İnsan cansız bir nesne olmadığından, dıştan bakılarak davranışları yordanamaz. Bu akım insanı inceleme yöntemini getirmiştir.\n\nResim 5.5\n\nCarl Rogers\n\nCarl Rogers’ın siyah beyaz fotoğrafı yer alır.",
+          "level": 2,
+          "start": 1182.729,
+          "end": 1257.294,
+          "duration": 74.565,
+          "tts_parts": 1,
+          "chars": 1294
+        },
+        {
+          "id": "c014",
+          "title": "Bilişsel Yaklaşım: Jean Piaget (1896-1980)",
+          "text": "Humanist yaklaşımcıların danışanlara karşı bakış açıları değişince, psikolojik araştırmalarda da ilgiler değişmeye başlamıştır. Davranışçı kuramcıların öne sürdüğü ve laboratuar ortamlarında çalışılan uyarıcı, tepki, pekiştireç gibi konulara olan ilgi tekrar hafıza, problem çözme, muhakeme etme gibi zihinsel süreçlere doğru yön değiştirmeye başlamıştır. Araştırmacılar gözle izlenemeyen zihinsel süreçler konusunda araştırma yöntemleri geliştirmeye başladılar. Yaklaşık 1980 li yıllarda psikolojide bilişsel yaklaşım egemen olmaya başlamıştır. Bilişsel yaklaşımın temsilcileri gelişim bilişsel, dil ve ahlak gelişimi alanında önemli kuramlar geliştirmiş olan Piaget, Kohlberg, Chomsky, Gregory gibi kuramcılardır. Bu kuramcılara göre bireylerin davranışları, içinde bulundukları bilişsel düzeylerine gore farklılık göstermektedir. Bireylerin olayları algılamaları, ifade etmeleri, doğru ve yanlış olarak değerlendirmeleri bilişsel düzeylerine göre farklılık göstermektedir. Örneğin, 5 yaşındaki bir çocuğun, bir ergenin ve bir yetişkinin TV. de izlediği bir haberi algılaması ve yorumlaması farklı olabilmektedir. Bilişsel gelişim, birey doğduğundan ölümüne kadar devam etmektedir.\n\nResim 5.6\n\nJean Piaget\n\nJean Piaget otururken ve elini kaldırmış hâlde gösterilir.\n\nBilişsel bakış açısı, davranışların, hafıza, problem çözme, karar verme, beklentiler ve inançlara bağlı olan düşünce ve yorumlamaların ürünü olduğunu savunmaktadır. Bilişsel yaklaşım, insanların bilgiyi kullanma süreçlerine ve bu sürecin davranışlarına nasıl etki ettiğine odaklanmaktadır. Örneğin bilişsel yaklaşım, depresyonda olan bir kişinin düşünme süreçlerine ve dünyayı ve kendisini nasıl algıladığına odaklanmaktadır\n\nBilişsel yaklaşımla öğrenme sürecinde, bilgiyi işleme yaklaşımı ve Piaget’in çalışmalarına dayanan yaklaşım göze çarpmaktadır. Bilgiyi işleme yaklaşımı, insan zihninin bilgi edinme, bilgiyi işleme, kullanma, depolama ve gerektiğinde tekrar hatırlama süreçlerine göre işleyen yapıda olduğunu öne sürmektedir. Gelişim psikolojisi alanındaki çalışmaları ile tanınan Piaget, çocuğun yetişkinliğe değin bir dizi zihinsel gelişim evrelerinden geçtiğini ileri sürmüştür.",
+          "level": 2,
+          "start": 1258.194,
+          "end": 1385.287,
+          "duration": 127.093,
+          "tts_parts": 1,
+          "chars": 2291
+        },
+        {
+          "id": "c015",
+          "title": "Biyolojik Yaklaşım: Adolp Meyer (1866-1950)",
+          "text": "Biyolojik yaklaşıma psikobiyolojik ya da biyopsikolojik yaklaşım da denilmektedir. Bu yaklaşım A.B.D. li psikiyatrist Adolp Meyer’in öncülüğünde gelişmiştir. Biyolojik yaklaşım, insan davranışların nedenlerini, beyindeki yapılar, beyin ve sinir sisteminin içinde oluşan elektirksel ve kimyasal olaylar ve genetik faktörlerle açıklamaya çalışır. Bu yaklaşım “bütün psikolojik olaylar beynin ve sinir sisteminin eylemlerine bir şekilde yanıt verir” ilkesini benimsemiştir. Günümüzde pek çok psikolojik hastalığın nedeni biyolojik yaklaşımla açıklanmaktadır. Depresyon, anksiyete, fobi gibi pek çok rahatsızlığın nedeni beyin hücreleri olan nöronlar arasındaki iletişimi sağlayan kimyasal maddelerin azlığı ya da çokluğu ile açıklanmaktadır.\n\nResim 5.7\n\nAdolp Meyer\n\nAdolf Meyer’in siyah beyaz portresi görülür.",
+          "level": 2,
+          "start": 1386.187,
+          "end": 1436.564,
+          "duration": 50.377,
+          "tts_parts": 1,
+          "chars": 916
+        },
+        {
+          "id": "c016",
+          "title": "Eklektik Yaklaşım",
+          "text": "Psikolojide yeni yaklaşım, tek bir bakış açısıyla değil farklı pek çok bakış açısı ile konuyu ele almaktır. Eklektik bakış açısı davranışın farklı açılardan görünümünü sağlayan birden fazla yaklaşımın birleşiminden oluşmaktadır. Günümüzde insanın bio-psiko-sosyal bir varlık olduğu görüşünün benimsenmesinden dolayı insan davranışlarının açıklanmasında eklektik yaklaşım kullanılmaya başlanmıştır. Şimdiye kadar insan davranışları tek bir açıdan ele alınarak incelenmiştir. Ancak insanı tanımada tek yönlü bakışın yeterli olmadığı saptanarak bütüncül olarak ele almayı gerektiren eklektik yaklaşım benimsenmiştir. Eklektik yaklaşıma göre bireyin davranışları, biyolojik, psikolojik ve soysa-kültürel süreçler göz önüne alınarak değerlendirilmektedir.\n\nTablo 5.1 Psikolojiye Yön Veren Farklı Yaklaşımların Anksiyete Davranışına Bakışı\n\nBiyolojik yaklaşım, BAKIŞ AÇILARI için Anksiyete vücuttaki kimyasal değişikliklerl, e ya da kalıtım, la ilgilidir. Bilişsel yaklaşım, BAKIŞ AÇILARI için Anksiyete insanların düşünce şeklinin bir yansımasıdır. Kaygılı insanlar her şeyin daha kötü gideceğini düşünerek kötümser düşüncelere odaklanırlar., ansımasıdır. K. Psikoanalitik yaklaşım, BAKIŞ AÇILARI için Anksiyete çocukluk döneminde yaşanan düşmanlık, öfke, suçluluk, cinsellik gibi çözülememiş duyguların bir ürünüdür. Davranışçı yaklaşım, BAKIŞ AÇILARI için Anksiyete öğrenişmiş bir davranıştır. Anksiyete yaratan uyarıcılarla kaygı öğrenme sonucu eşleşmiştir. Sosyokültürel yaklaşım, BAKIŞ AÇILARI için Anksiyete kültürün bir ürünüdür. Genellikle kültürlerde kadınlar erkeklere göre daha kaygılıdır ve bu kaygıları ile baş etmede de farklı yollara başvururlar. Humanistik yaklaşım, BAKIŞ AÇILARI için Anksiyete bireyin kendi gerçek benliği ile olmak istediği ideal benliği arasındaki farkın büyük olması sonucu memnuniyetsizlikten kaynaklanmaktadır. Eklekik yaklaşım, BAKIŞ AÇILARI için Anksiyete bireye bağlı çeşitli faktörlerden kaynaklanmaktadır. Bazı insanların ailelerinde anksiyeteye yatkınlık olduğundan ve aile içi yaşantılarında da bu tür davranış örneklerini gördüklerinden kaygılı olurlar. Bazı insanlar kendilerinden hoşlanmadıkları ve hayatta her şeyin kötüye gideceğine inandıklarından kaygılı olabilirler.",
+          "level": 2,
+          "start": 1437.464,
+          "end": 1561.269,
+          "duration": 123.806,
+          "tts_parts": 1,
+          "chars": 2262
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "PSİKOLOJİNİN ÇALIŞMA ALANLARI",
+      "start": 1562.869,
+      "end": 1751.8,
+      "chunks": [
+        {
+          "id": "c017",
+          "title": "PSİKOLOJİNİN ÇALIŞMA ALANLARI",
+          "text": "Araştırmacılar psikolojinin ayrı bir bilim olması ile birlikte pek çok çalışma konusuyla çalışmışlar ve araştırma yapmışlardır. Genellikle insanı ve davranışlarını anlamak için insan ve hayvanlar, kalıtım ve çevre, bilinç ve bilinçdışı yaşantılar, normal ve anormal kavramı, yaşam dönemleri alanlarında kuramsal ve uygulamaya dönük bilgiler üretmişlerdir. Bu temel alanların yanında bir çok alt alanlarda da çalışmalar yapmışlardır. Ama burada daha genel olarak ele alınan çalışma alanlarından bahsedilecektir.",
+          "level": 1,
+          "start": 1562.869,
+          "end": 1592.133,
+          "duration": 29.264,
+          "tts_parts": 1,
+          "chars": 557
+        },
+        {
+          "id": "c018",
+          "title": "İnsanlar ve Hayvanlar",
+          "text": "Psikolojide davranış insanlar ve hayvanların gözlenebilir ve ölçülebilir tepkileri olarak tanımlanır. Dolayısıyla psikolojinin esas konusunu oluşturan davranışlar insanlara ya da hayvanlara ait olabilir. Psikolojide özellikle deneysel araştırmalarda etik sorunlardan dolayı insanların yerine çoğu zaman hayvanlar kullanılmaktadır. Bilişsel psikoloji çalışmalarında, içgörüsel öğrenme deneylerinde zeka açısından insanlara en yakın zeka kapasitesinde olan maymunlar kullanılmıştır. Bazı çalışmalarda kalıtımın davranışlar üzerindeki etkisi incelenirken, türün birkaç neslini incelemeyi kolaylaştıran hızlı üreyen hayvanlar tercih edilmektedir. Davranışçı yaklaşımda da öğrenmede çevrenin etkisi vurgulandığından insanlarla hayvanların aynı düzeyde öğrenebilecekleri düşünüldüğünden araştırmalarda sıklıkla köpek, kedi, fare, güvercin gibi hayvanlar kullanılmıştır. Sonuçta farklı nedenlerden dolayı psikolojide hayvanlarla yapılan çalışmalardan elde edilen bilgiler insanlara genellenmiştir.",
+          "level": 2,
+          "start": 1593.033,
+          "end": 1647.881,
+          "duration": 54.847,
+          "tts_parts": 1,
+          "chars": 1029
+        },
+        {
+          "id": "c019",
+          "title": "Kalıtım ve Çevre",
+          "text": "Psikolojide cevabı aranan sorulardan biri de davranışlarda kalıtımın mı yoksa çevrenin mi daha etkili olduğudur. Bu soru uzun zamandır araştırılmış hala net bir cevap bulunamamıştır. En son kabul edilen görüş, kalıtım ve çevrenin etkileşimli olarak davranışları etkilediğidir.",
+          "level": 2,
+          "start": 1648.781,
+          "end": 1665.483,
+          "duration": 16.703,
+          "tts_parts": 1,
+          "chars": 310
+        },
+        {
+          "id": "c020",
+          "title": "Bilinç ve Bilinç Dışı",
+          "text": "Psikolojide ele alınan konulardan biri de bilinçli ve bilinç dışı yapılan davranışlardır. Çoğu davranış bilinçli yapılmasına rağmen bazen farkında olmadan bilinç dışı süreçlerin etkisiyle davranışlarımız da ortaya çıkabilmektedir. Özellikle psikanalistler bilinç dışı süreçlerin davranışları etkilediğini vurgulamışlardır.",
+          "level": 2,
+          "start": 1666.383,
+          "end": 1684.976,
+          "duration": 18.593,
+          "tts_parts": 1,
+          "chars": 361
+        },
+        {
+          "id": "c021",
+          "title": "Normal ve Anormal",
+          "text": "Psikolojinin çalışma alanlarından biri de normal davranış ve normal olmayan davranışları tanılamak ve tedavi etmektir. Ancak normal ve anormal sınıflaması yapılırken kullanılan davranış ve düşünce kalıplarına karar vermek oldukça zordur. Bu tanılamada kullanılan ölçütler, bozukluğun kişiye ya da topluma ne kadar zarar verdiği kriter alınarak karar verilmektedir.",
+          "level": 2,
+          "start": 1685.876,
+          "end": 1707.035,
+          "duration": 21.159,
+          "tts_parts": 1,
+          "chars": 399
+        },
+        {
+          "id": "c022",
+          "title": "Yaşam Dönemleri",
+          "text": "Psikoloji doğumdan ölüme kadar tüm yaşamı boyunca insan davranışlarını anlamaya çalışmaktadır. Davranışlar kalıtım ve öğrenmenin ürünü olduğundan tüm yaşam boyunca çalışma yapmak oldukça zahmetlidir. Bu nedenle belirli yaş aralıkları kullanılarak insan yaşamı yaşam dönemlerine ayrılmıştır. Bu dönemler, bebeklik, ilk çocukluk, son çocukluk, ergenlik, genç yetişkinlik, ileri yetişkinlik, yaşlılık olmak üzere yedi dönemden oluşmaktadır.",
+          "level": 2,
+          "start": 1707.935,
+          "end": 1733.232,
+          "duration": 25.297,
+          "tts_parts": 1,
+          "chars": 470
+        },
+        {
+          "id": "c023",
+          "title": "Kuramsal ve Uygulama",
+          "text": "Psikolojik çalışmalar kuramsal ve uygulamalı olarak yapılmaktadır. Kuramsal alanda geliştirilen bilgiler genellikle uygulama alanlarında kullanılmaktadır. Bilişsel gelişim, dil gelişimi ve ahlak gelişimi alanlarında geliştirilen kuramsal bilgiler, öğrenme ortamlarında uygulamaya temel oluşturmaktadır.",
+          "level": 2,
+          "start": 1734.132,
+          "end": 1751.8,
+          "duration": 17.668,
+          "tts_parts": 1,
+          "chars": 340
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "PSİKOLOJİNİN ALT DALLARI",
+      "start": 1753.4,
+      "end": 2251.603,
+      "chunks": [
+        {
+          "id": "c024",
+          "title": "PSİKOLOJİNİN ALT DALLARI",
+          "text": "Psikolojinin felsefeden ayrılıp ayrı bir bilim dalı haline gelmesi Wundt’un deneysel çalışmaları ile başladığı için ilk çalışmalar deneysel araştırmalar ile başlamıştır. Deneysel çalışmalardan toplanan bilgilerin farklı yaşam alanlarında kullanılmaya başlaması ile uygulamalı psikoloji alanları oluşmaya başlamıştır. Bu uygulama alanları insanın olduğu her yer olan sosyal, endüstri, gelişim, çevre, adalet, spor gibi pek çok alanı kapsamaktadır. İnsan davranışlarını açıklamak ve gereksinimlerini karşılamak amacıyla pek çok farklı alanlarda psikolojinin alt dalları gelişmeye başlamıştır. Bu alt dallar farklı kaynaklarda farklı gruplandırıldığı görülmektedir. Genellikle psikolojinin alt dalları deneysel psikoloji ve uygulamalı psikoloji olarak sınıflandırılmaktadır.",
+          "level": 1,
+          "start": 1753.4,
+          "end": 1796.555,
+          "duration": 43.155,
+          "tts_parts": 1,
+          "chars": 813
+        },
+        {
+          "id": "c025",
+          "title": "Deneysel Psikoloji",
+          "text": "Deneysel yaklaşımı benimsemiş psikologlar, doğal olarak davranışçı ve bilişsel yaklaşımı benimseyen psikologlardır. Bunlar, organizmanın duyumsal uyaranlara nasıl yanıt verdiklerini, dünyayı nasıl algıladıklarını, nasıl öğrendiklerini, hatırladıklarını, akıl yürüttüklerini ve duygusal tepki gösterdiklerini araştırmak için deneysel yöntem kullanırlar. Deneysel psikologlar çalışmalarını gerçek dünyadan çok laboratuar ortamında gerçekleştirirler. Genellikle deneysel psikolojinin elde ettiği veriler diğer uygulama alanlarının kullanımına sunulur. Deneysel psikoloji, fizyolojik psikoloji, psikofizyoloji, karşılaştırmalı psikoloji gibi laboratuar ortamlarında çalışan psikoloji alanlarını kapsamaktadır.",
+          "level": 2,
+          "start": 1797.455,
+          "end": 1837.961,
+          "duration": 40.506,
+          "tts_parts": 1,
+          "chars": 741
+        },
+        {
+          "id": "c026",
+          "title": "Fizyolojik Psikoloji",
+          "text": "Organizmanın davranışlarının fizyolojisini inceler. Özellikle sinir sistemi ve hormonların etkileşimi ile ortaya çıkan davranış değişiklikleri üzerinde araştırma yaparlar. Öğrenme, hafıza, beynin çalışması, duygulanım gibi fizyolojik psikoloji araştırmalarının hemen hemen büyük bir bölümü deneysel ortamda hayvanlarla yapılır.",
+          "level": 2,
+          "start": 1838.861,
+          "end": 1858.088,
+          "duration": 19.227,
+          "tts_parts": 1,
+          "chars": 365
+        },
+        {
+          "id": "c027",
+          "title": "Psikofizyoloji",
+          "text": "Fizyolojik psikoloji ile benzerlik göstermelerine rağmen psikolojinin bu dalı, kalp ritim hızı, kan basıncı, derideki elektrik direnci, kas gerginliği, beynin elektriksel aktivitesi gibi insanların fizyolojik tepkilerini ölçmeye çalışırlar. Çoğu psikofizyologlar insanların stres altında iken gösterdikleri belirtileri saptamaya çalışırlar.",
+          "level": 2,
+          "start": 1858.988,
+          "end": 1879.302,
+          "duration": 20.314,
+          "tts_parts": 1,
+          "chars": 372
+        },
+        {
+          "id": "c028",
+          "title": "Karşılaştırmalı Psikoloji",
+          "text": "Farklı türlerdeki canlıların evrimsel olarak çevreye uyum sağlamaları ile ilgili davranışlarını incelemektedirler. Genellikle farklı canlılarda görülen saldırganlık, savunma davranışları gibi kalıtımsal davranış örüntülerini karşılaştırmalı olarak incelemektedirler.",
+          "level": 2,
+          "start": 1880.202,
+          "end": 1895.538,
+          "duration": 15.336,
+          "tts_parts": 1,
+          "chars": 309
+        },
+        {
+          "id": "c029",
+          "title": "Uygulamalı Psikoloji",
+          "text": "Uygulamalı psikoloji alanını insanın olduğu çok geniş bir alan belirlemektedir. Deneysel psikolojiden elde edilen bulguların insanın olduğu uygulama alanlarında kullanılmasını içermektedir. Endüstri, iletişim, sağlık, çevre, spor gibi toplumsal yaşamın çeşitli alanlarında insanların karşılaştığı problemlerin çözümü için çalışmaktadır.",
+          "level": 2,
+          "start": 1896.438,
+          "end": 1916.21,
+          "duration": 19.772,
+          "tts_parts": 1,
+          "chars": 374
+        },
+        {
+          "id": "c030",
+          "title": "Gelişim Psikolojisi",
+          "text": "Yaşla birlikte insan özelliklerinin değişimini incelemektedirler. “Rahimden mezara kadar” insan davranışlarının gelişimsel değişimini incelemektedirler. Bireylerin yaşamları boyunca fiziksel, bilişsel, duygusal ve sosyal gelişim alanlarında meydana gelen sistematik değişimleri tanımlamaya ve açıklamaya çalışmaktadır. Örneğin yeni doğduğu andan itibaren çocukların dil gelişimini, bilişsel gelişimini incelemek, insanların gelişiminde kalıtımsal ve çevresel etkilerin rolünü incelemek gelişim psikolojisinin konu alanına girmektedir. Gelişimsel psikoloji bulguları, ikinci bir dil öğrenmenin ergenlik öncesinde daha başarılı olduğunu belirttiğinden bu nedenle pek çok ülkede okullarda ergenlik öncesi ikinci dil öğretimine başlanmaktadır.",
+          "level": 2,
+          "start": 1917.11,
+          "end": 1957.6,
+          "duration": 40.491,
+          "tts_parts": 1,
+          "chars": 776
+        },
+        {
+          "id": "c031",
+          "title": "Bilişsel Psikoloji",
+          "text": "Bilişsel psikologlar, düşünme, muhakeme, karar verme gibi üst düzey zihinsel süreçlere odaklanırlar. Bilişsel süreçlerin gözlemlenebilir ve ölçülebilir davranışları nasıl etkilediğini incelerler. Bilişsel süreçlerin öğrenme ve motivasyon üzerindeki etkilerini araştırmak bilişsel psikolojinin görevlerindendir.",
+          "level": 2,
+          "start": 1958.5,
+          "end": 1976.88,
+          "duration": 18.38,
+          "tts_parts": 1,
+          "chars": 346
+        },
+        {
+          "id": "c032",
+          "title": "Sosyal Psikoloji",
+          "text": "İnsanoğlu sosyal bir varlıktır, yaşamı boynca diğer insanlara ihtiyaç duymaktadır. Sosyal psikologlar, bireylerin insanları nasıl etkilediğini ve insanların bireyleri nasıl etkilediğini incelemektedirler. Sosyal psikoloji, sosyal ilişkileri, kalıplaşmış davranışları, ön yargıları, tutumları, uyum sağlamayı, grup davranışlarını ve saldırganlık konularını inceler.",
+          "level": 2,
+          "start": 1977.78,
+          "end": 1999.747,
+          "duration": 21.966,
+          "tts_parts": 1,
+          "chars": 398
+        },
+        {
+          "id": "c033",
+          "title": "Kültürler Arası Psikoloji",
+          "text": "Farklı kültürlerde yaşayan insanların davranışlarını karşılaştırılar. Sosyal psikolojiye benzemekle birlikte karşılaştırmalı psikolojide farklı kültürlerin özellikleri karşılaştırılır. Doğu kültüründe ve batı kültüründe yetişmiş insanların özellikleri pek çok bakımdan farklılık göstermektedir. Doğu kültüründe yetişmiş bireyler daha çok davranışlarını aile gibi ait olduğu gruba göre belirlemekteyken batı kültürlerinde ise daha bireysel karar verebilmektedirler. Yine doğu ve batı kültürlerinde cinsiyet ayrımcılığı yaşanması, cinsiyet rollerinin farklılaşması kültürler arası psikolojinin inceleme alanına girmektedir.",
+          "level": 2,
+          "start": 2000.647,
+          "end": 2035.861,
+          "duration": 35.214,
+          "tts_parts": 1,
+          "chars": 664
+        },
+        {
+          "id": "c034",
+          "title": "Klinik Psikoloji",
+          "text": "Klinik psikologlar ileri derecede psikolojik sorunu olan bireylerin sorunlarını tedavi etmeye ve farklı terapi türlerinin davranış bozukluklarını tedavideki etkililiğini sınamaya çalışırlar. Klinik psikolog olabilmek için lisans eğitiminden sonra bu alanda uzmanlık eğitimi de almak ve hastanalerde staj yapmak gereklidir.",
+          "level": 2,
+          "start": 2036.761,
+          "end": 2054.434,
+          "duration": 17.673,
+          "tts_parts": 1,
+          "chars": 356
+        },
+        {
+          "id": "c035",
+          "title": "Danışma Psikolojisi",
+          "text": "Klinik psikologlar gibi danışma psikologları da psikolojik sorunları olan kişilere sorunlarının üstesinden gelmeye yardımcı olmaya çalışırlar. Ancak klinik psikologlar daha ağır davranış bozukluğu olanları tedavi etmeye çalışırken danışma psikologları ise iş ve okulla ilgili daha hafif düzeyde sorun yaşayanların sorunlarını tedavi etmeye çalışırlar.",
+          "level": 2,
+          "start": 2055.334,
+          "end": 2076.039,
+          "duration": 20.705,
+          "tts_parts": 1,
+          "chars": 388
+        },
+        {
+          "id": "c036",
+          "title": "Eğitim Psikolojisi ve Okul Psikolojisi",
+          "text": "Eğitim psikolojisi ya da okul psikolojisi, psikoloji ilkelerini etkili öğrenme yaşantılarını artırmak için uygulamakla sorumludur. Genellikle çalışma alanları, öğrenme olanaklarını, programı, öğretim tekniklerini öğrencilerin gelişim özelliklerine uygun hale getirmek ve öğrenci sorunlarını çözmek gibi çalışma konularını kapsar. Eğitim psikoloğu ya da okul psikoloğu, öğrencilere akademik, kişisel ve mesleki konularda rehberlik ve danışma yapabilmektedir. Örneğin son zamanlarda teknolojik gelişmeler sınıflara da yansımış artık bilgisayarlı öğretim başlamıştır. Sınıfların bu gelişmelere göre düzenlenmesi, teknoloji kullanımı ile sorunu olan öğrencilerin belirlenip eğitilmesi eğitim psikologlarının ve okul psikologlarının konu alanlarına girmektedir.\n\nResim 5.8\n\nÇizimde iki kişi sandalyelerde karşılıklı oturur. Biri elini öne uzatarak konuşur.",
+          "level": 2,
+          "start": 2076.939,
+          "end": 2127.302,
+          "duration": 50.363,
+          "tts_parts": 1,
+          "chars": 919
+        },
+        {
+          "id": "c037",
+          "title": "Tüketici Psikolojisi",
+          "text": "Tüketicilerin tüketim alışkanlıklarını anlamak için satın alma motivasyonlarını açıklamaya çalışan psikolojinin bir dalıdır. Genellikle tüketici psikologlarının çalışma alanları marketler ve pazarlardır. Bir ürünün daha iyi pazarlanabilmesi, hedef hitle tarafından daha çok tercih edilmesi için gerekli bilgiler tüketici psikolojisinin araştırma konularıdır.",
+          "level": 2,
+          "start": 2128.202,
+          "end": 2148.702,
+          "duration": 20.499,
+          "tts_parts": 1,
+          "chars": 396
+        },
+        {
+          "id": "c038",
+          "title": "Çevre Psikolojisi",
+          "text": "Çevre psikolojisi insanlar ve fiziksel çevreleri arasındaki ilişkileri incelemektedirler. Çevrede oluşan değişikliğin insan davranışlarını, zihinsel süreçlerini nasıl etkilediği konusunda önemli bilgiler elde etmektedir. Hava kirliliği, çevre kirliliği, geri dönüşüm hareketleri çevre psikolojisinin konuları arasındadır. Örneğin çevre kirliliğinin insanların davranışlarını nasıl etkilediği, küresel ısınmanın insan davranışlarını kısa vadede ve uzun vadede nasıl etkileyeceği gibi konular çevre psikologlarının araştırma konularıdır.",
+          "level": 2,
+          "start": 2149.602,
+          "end": 2179.4,
+          "duration": 29.798,
+          "tts_parts": 1,
+          "chars": 570
+        },
+        {
+          "id": "c039",
+          "title": "Endüstri ve Örgüt Psikolojisi",
+          "text": "Endüstri psikolojisi, işyerinde ortaya çıkan problemleri değerlendirme ve mümkün olan çözüm yollarını geliştirmede yardımcıdır. Endüstri psikologları, örgütün verimini artırmak ve çalışanların ve işverenlerin iş doyumunu artırmak için gerekli çalışmalardan sorumludur. İş yerinde insan kaynaklarının doğru seçimi ve yerleştirilmesi, işyerinde verim elde edebilmek için çalışanların özellikleri, işyerinin fiziki şartlarının düzenlenmesi, çalışanların ödemelerinin emeklerine uygun yapılması gibi konular endüstri psikologlarının görevleri arasınadır.",
+          "level": 2,
+          "start": 2180.3,
+          "end": 2211.61,
+          "duration": 31.311,
+          "tts_parts": 1,
+          "chars": 597
+        },
+        {
+          "id": "c040",
+          "title": "Psikometrik Psikoloji",
+          "text": "Psikometri, insanların yetenek, beceri, zeka, kişilik ve anormal davranışlarının ölçülmesiyle ilgilenir. Bu alandaki psikologlar, hedeflerine ulaşmak için düzenli olark güncellenen, yararlılığı ve kültürel ön yargılardan arınmışlığı kontrol edilen çeşitli psikoloji testlerinin geliştirilmesi ile ilgilenirler. Bu testlerin bazıları insanların beceri ve yeteneklerini ölçüp belli durum ve kariyerlerdeki performanslarını önceden tahmin eder.\n\nİnsanların çalışma alanlarının artmasıyla psikolojinin alt alanlarıda artmaktadır. ayrışmaktadır. Psikolojinin alt alanlarının konuları farklı olmakla birlikte ortak noktaları, farklı yaşam alanlarında insanın uyumunu güçlendirmeye çalışmaktır.",
+          "level": 2,
+          "start": 2212.51,
+          "end": 2251.603,
+          "duration": 39.093,
+          "tts_parts": 1,
+          "chars": 726
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "PSİKOLOJİK ARAŞTIRMA YÖNTEMLERİ",
+      "start": 2253.203,
+      "end": 2618.939,
+      "chunks": [
+        {
+          "id": "c041",
+          "title": "PSİKOLOJİK ARAŞTIRMA YÖNTEMLERİ",
+          "text": "Psikoloji, insan davranışlarını açıklamaya çalışan bir bilimdir. Davranışları açıklayan kuramların test edilmesi araştırmalar aracılığıyla yapılmaktadır. Kuram bilgilerinin sınanması için oluşturulan hipotezler araştırmalar aracılığı ile test edilir. Kabul edilen hipotezler kuram bilgilerini doğrularken red edilen bulgular ise kuramı doğrulamamaktadır. Örneğin psikolojide depresyonla ilgili kuramlar, düşük kendilik değerinin depresyona yol açtığını belirtmektedir. Bu kuramsal bilgiyi test etmek için hipotezler geliştirilir. “Düşük kendilik değerine sahip insanların depresyon puanları da yüksek midir? şeklinde araştırma soruları oluşturulur. Bu araştırma sorularını araştırmak için gözlem yapılır ya da ölçekler uygulanır. Araştırmalar sonucu elde edilen bulgular kuramı destekler ya da desteklemez.\n\nPsikolojide, araştırılacak soruna uygun araştırma yönteminin seçimi de önemlidir. Genellikle hangi araştırma yönteminin kullanılacağız, araştırmanın amacına ve konusuna bağlı olarak seçilir. Konu açısından sosyal bilimlere yakın olan dallarda betimsel veya ilişkisel yöntemler kullanılır. Konu açısından biyoloji bilimine yakın olan dallarda deneysel türden araştırmalar yapılır.\n\nAraştırmacıların, davranışların doğasını ve nedenlerini objektif olarak açıklayabilmeleri bilimsel yöntemler aracılığıyla gerçekleşmektedir. Psikolojide objektif bilgilere ulaşmak için üç bilimsel araştırma yöntemi kullanılır. Bunlar; gözlem, ilişkisel çalışmalar ve deneylerdir.",
+          "level": 1,
+          "start": 2253.203,
+          "end": 2335.921,
+          "duration": 82.717,
+          "tts_parts": 1,
+          "chars": 1517
+        },
+        {
+          "id": "c042",
+          "title": "Davranışların Tanımlanması",
+          "text": "Psikolojide bilimsel çalışmalarda ilk aşama davranışın tanımlanması ile başlar. Araştırmacılar davranışları tanımlamak için vaka çalışması, anket ve gözlem tekniklerini kullanırlar.",
+          "level": 2,
+          "start": 2336.821,
+          "end": 2348.814,
+          "duration": 11.993,
+          "tts_parts": 1,
+          "chars": 225
+        },
+        {
+          "id": "c043",
+          "title": "Olay İncelemesi",
+          "text": "Vaka incelemesi de denilen bu yöntem, bir kişinin derinliğine incelenmesi anlamında kullanılır. Örneğin beyninin belli bölgesinde hasar olan kişilerin davranışlarının izlenmesi olay incelemesine örnektir. Okulda riskli davranışlarda bulunan öğrencilerin uzun süreli izlenmesi bu yönteme örnektir. Bu yöntemle derinlemesine bilgiler elde edilmesi avantajlı yönüdür. Ancak uzun zaman boyunca tek bir kişinin incelenmesi ve elde edilen bilgilerin genellenememesi yöntemin dezavantajlı yönlerindendir.",
+          "level": 2,
+          "start": 2349.714,
+          "end": 2377.922,
+          "duration": 28.209,
+          "tts_parts": 1,
+          "chars": 530
+        },
+        {
+          "id": "c044",
+          "title": "Survey",
+          "text": "İnsanların o konuda hazırlanmış sorulara verdikleri yanıtlara dayalı olarak belirli inanç, tutum ve davranışların yaygınlığını ölçmek için kullanılan araştırma yöntemidir. Bu yöntemde, kişilere kendi davranışları ve görüşleri hakkında bilgiler sorularak ve onların verdikleri tepkilere dayanarak bilgiler elde edilir. Bu yöntemle, gözlem ve olay incelemesi yöntemlerine göre daha yüzeysel bilgiler elde edilir. Bu tür çalışmalarda araştırma yapılacak grubun seçimi ve sayısı da önemlidir. Genellikle hedef kitlesinin tümüne ulaşılması beklenemese de araştırma yapılacak kişilerin hedef kitleyi temsil etmesi beklenir. Bu nedenle araştırma yapılacak örneklemin random yani tesadüfü seçilmesi önemlidir. Örneğin bir ildeki insanların sosyal hizmet kuruluşları hakkındaki algıları öğrenilmek isteniyor. Araştırma yapılacak grubun cinsiyet, sosyo-ekonomik düzey, eğitim, yaş gibi değişkenler açısından tüm ili temsil edebilecek düzeyde seçilmesi gerekir.",
+          "level": 2,
+          "start": 2378.822,
+          "end": 2429.831,
+          "duration": 51.009,
+          "tts_parts": 1,
+          "chars": 974
+        },
+        {
+          "id": "c045",
+          "title": "Gözlem",
+          "text": "Davranışları tanımlamak için kullanılan yöntemlerden biri de gözlemdir. Gözlem, insan ve hayvanları araştırılacak özellik açısından gözlemleyerek kayıt tutmaktır. Gözlem yoluyla objektif bilgiler elde etmek için araştırma canlıların doğal ortamı içinde yapılmalıdır. Hayvan ve insan davranışlarının dikkatle gözlemlenmesi, bir çok psikolojik araştırmanın başlangıç noktasıdır. İncelenecek sorun kısmen biyolojik ise, gözlemsel yöntemler laboratuar kullanımını gerektirebilir.\n\nGözlem yoluyla elde edilen bilgiler davranışları açıklamaz sadece tanımlar. Örneğin farklı ülkelerde insanların yaşam hızını ölçmek amacıyla yapılan gözlemlerde, Japonya ve Batı Avrupa ülkelerinde insanların daha hızlı hareket ettikleri, daha az gelişmiş ülkelerde ise daha yavaş hareket ettikleri gözlemlenmiştir. Bu gözlemler sonucu insanların neden yavaş tempolu oldukları bilgisine ulaşılamaz. Sadece kimin hızlı kimin yavaş olduğu sonucuna ulaşılabilir.",
+          "level": 2,
+          "start": 2430.731,
+          "end": 2483.088,
+          "duration": 52.357,
+          "tts_parts": 1,
+          "chars": 959
+        },
+        {
+          "id": "c046",
+          "title": "İlişkisel Araştırmalar",
+          "text": "Survey ve gözlem araştırmaları, bir değişkenin diğeri ile ilişkisine yönelik bilgi verir. Değişkenler arasındaki ilişkinin yönü ve derecesi hakkında daha ayrıntılı bilgi ilişkisel araştırmalarla elde edilir. Bu tür araştırmalarda iki değişken arasında pozitif ya da negatif ilişki olduğu ya da hiç ilişki olmadığı sonucuna ulaşılır. Pozitif ilişki, bir değişken arttığında diğeri de bu değişkene bağlı artıyorsa iki değişken arasında pozitif ilişki olduğunu söyleyebiliriz. Örneğin, normal koşullarda yaş arttıkça kelime hazinesi de artıyorsa dil ile yaş değişkenleri arasında pozitif ilişki olduğu anlamına gelir. Negatif ilişkide ise, bir değişken arttığında buna bağlı olarak diğer değişken azalıyorsa negatif ilişkiden bahsedebiliriz. Örneğin, kendilik değeri azaldığında depresyon düzeyi artıyorsa bu iki değişken arasında negatif ilişkiden bahsedebiliriz. Eğer iki değişken arasında hiçbir bağlantı yoksa ilişkiden bahsedemeyiz.\n\nİlişkisel araştırmalarda ilişkinin yönü kadar derecesi de önemlidir. İlişkinin derecesi -1-+1 arasında değişmektedir. Uç değerlere gittikçe yüksek düzeyde ilişkiden, sıfıra yaklaştıkça düşük düzeyde ilişkiden bahsedilir.",
+          "level": 2,
+          "start": 2483.988,
+          "end": 2548.37,
+          "duration": 64.382,
+          "tts_parts": 1,
+          "chars": 1200
+        },
+        {
+          "id": "c047",
+          "title": "Deneysel Yöntem",
+          "text": "Deneysel yöntem, psikolojide olaylar veya değişkenler arasındaki sebep-sonuç ilişkisini en geçerli bir biçimde ortaya koyabilmeyi sağlayan yöntemdir. Bu yöntem koşulları özel hazırlanmış deney ortamlarında yapılır. Deney ortamı hazırlanırken araştırılacak değişkenlerden başka diğer değişkenler kontrol altına alınmaya çalışılır. Psikolojide deneysel araştırmalar, tiroid hormonunun insan davranışları üzerindeki etkilerinin incelendiği biyolojik araştırmalarda kullanıldığı gibi tv programlarının çocuklar üzerindeki etkileri, öfke kontrol programının öfke davranışları üzerindeki etkisi gibi sosyal araştırmalarda da kullanılabilir. Psikolojide, biyolojik araştırmaların dışında deneysel araştırmalar özel laboratuar ortamlarında gerçekleştirilmez. Koşulları düzenlenmiş odalarda gerçekleştirilir. Deneysel araştırmalarda deneyin etkililiğinin incelenmesi için deney grubu ve kontrol grubu oluşturulur. Deney grubu işlemin gerçekleştirildiği gruptur. Öfke kontrol eğitiminin verildiği gruba deney grubu denir. Kontrol grubu ise özellikleri açısından deney grubuna benzer ama hiçbir işlem yapılmayan gruptur. Deneysel işlem sonucunda deney grubunda kontrol grubuna göre öfke kontrol düzeylerinde bir değişim gözlenmişse bu deneyin etkililiğini göstermektedir.",
+          "level": 2,
+          "start": 2549.27,
+          "end": 2618.939,
+          "duration": 69.669,
+          "tts_parts": 1,
+          "chars": 1293
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "PSİKOLOJİK ARAŞTIRMALARDA ETİK ANLAYIŞ",
+      "start": 2620.539,
+      "end": 2709.772,
+      "chunks": [
+        {
+          "id": "c048",
+          "title": "PSİKOLOJİK ARAŞTIRMALARDA ETİK ANLAYIŞ",
+          "text": "Psikoloji alanında yapılan araştırmalarda araştırmacı bilimsel bir tutuma sahip olmalıdır. Araştırmacı öncelikle araştırma yapacağı kişilere karşı sorumluluğa sahiptir. Özellikle deneysel araştırmalarda deney yapılacak kişilerden onlara ne yapılacağı, kendilerini neyin beklediği, ne kadar süreceği gibi konularda aydınlatıcı kısa bilgilendirmeler yapılarak işlemin yapılmasına dair izin alınmalıdır. Bazı özel durumlarda sadece kişinin kendisinden izin almak yeterli olmayabilir. Bu durumlarda kişinin en yakınından da izin alınmalıdır. Örneğin çocuklarla, kendisi hakkında bilinçli karar veremediğine inanılan ağır davranış bozukluğu olan kişilerle çalışılırken yakınlarından izin alınmalıdır.\n\nPsikolojide araştırmaların çoğu hayvanlarla yapılmaktadır. Genellikle sağlığı bozucu risk taşıyan, insanların yaşamlarını kontrol etmenin zor olduğu araştırmalar gibi insanlarla yapılması uygun olmayan araştırmalarda hayvanlar kullanılmaktadır. Özellikle bir türün bir çok neslinin bir özellik açısından incelendiği yıllar boyu süren araştırmalarda deney ortamlarında hayvanlarla çalışılmaktadır. Şismanlık, stres, öğrenme gibi konularda hayvanlarla yapılan çalışma sonucunda elde edilen bulgular olumlu ise insanlarla da çalışmalara devam edilmektedir. Araştırmacılar arasında hayvanlarla deney yapılması konusunda uzlaşmazlıklar olsa da insanlık yararına hayvanlarla çalışmalar yapılması uygun görülmektedir. Bununla birlikte hayvanlara acı çektirerek yapılan sonuçsuz araştırmalar da uygun görülmemektedir. Amerikan psikologlarlar birliği gibi kuruluşlarda hayvanların araştırmalarda kullanılmasına yönelik etik kurallar oluşturulmuştur.",
+          "level": 1,
+          "start": 2620.539,
+          "end": 2709.772,
+          "duration": 89.233,
+          "tts_parts": 1,
+          "chars": 1693
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Kendimizi Sınayalım",
+      "start": 2711.372,
+      "end": 2887.256,
+      "chunks": [
+        {
+          "id": "c049",
+          "title": "Kendimizi Sınayalım",
+          "text": "1. Psikolojinin asıl amacını belirten ifade hangisidir?\n\nA) Gözlenebilen davranışları incelemek\n\nB) Bilinçli davranışları incelemek\n\nC) İnsanın neden ve nasıl davrandığını araştırmak\n\nD) Hayvan davranışlarını incelemek\n\nE) Bilinçdışı süreçlerin insan davranışlarına etkisini incelemek\n\nSorunun Yanıtı: C\n\n2. Freud’un geliştirdiği Psikanalitik yaklaşımda insan davranışlarını etkileyen temel etken nedir?\n\nA) Bilinçli yaşantılar\n\nB) Bilinç dışı yaşantılar\n\nC) Gözlenebilen davranışlar\n\nD) İhtiyaçlar\n\nE) Zihnin işleyişi\n\nSorunun Yanıtı: B\n\n3. Psikolojideki kuramlar psikolojinin hangi amacı için kullanılır?\n\nA) Davranışları açıklama\n\nB) Davranışları tanımlama\n\nC) Davranışları tahmin etme\n\nD) Davranışları araştırma\n\nE) Davranışları öğrenme\n\nSorunun Yanıtı: A\n\n4. Örgütlerin verimliliğini artırmaya çalışan psikolojik uzmanın adı nedir?\n\nA) Endüstri psikoloğu\n\nB) Danışma psikoloğu\n\nC) Tüketici psikoloğu\n\nD) Sosyal psikolog\n\nE) Antropolog\n\nSorunun Yanıtı: A\n\n5. Kültürel değerlerin insan davranışlarını nasıl etkilediğini araştıran psikolojinin alt dalı hangisidir?\n\nA) Klinik psikoloji\n\nB) Endüstri psikolojisi\n\nC) Kültürler arası psikoloji\n\nD) Tüketici psikolojisi\n\nE) Gelişim psikolojisi\n\nSorunun Yanıtı: C\n\n6. Gelişim özelliklerine gore bireyin öğrenme davranışlarını inceleyen psikolojinin alt dalı hangisidir?\n\nA) Klinik psikoloji\n\nB) Endüstri psikolojisi\n\nC) Kültürler arası psikoloji\n\nD) Tüketici psikolojisi\n\nE) Gelişim psikolojisi\n\nSorunun Yanıtı: E\n\n7. Amacı, reklamlarda gösterilen ürünlerin hedef kitlenin beğenisini kazanması için çalışan psikolojinin alt dalı hangisidir?\n\nA) Klinik psikoloji\n\nB) Endüstri psikolojisi\n\nC) Kültürler arası psikoloji\n\nD) Tüketici psikolojisi\n\nE) Gelişim psikolojisi\n\nSorunun Yanıtı: D\n\n8. Çocukların izledikleri saldırgan içerikli çizgi filmlerin davranışlarına olan etkisini araştırmak için en uygun araştırma yöntemi hangisidir?\n\nA) Survey\n\nB) Gözlem\n\nC) Deneysel\n\nD) İlişkisel\n\nE) Tarama\n\nSorunun Yanıtı: B\n\n9. Öğrencilerin çalışma saatlerinin artmasıyla başarı seviyeleri düşerse bu değişkenler arasında ne tür bir ilişkiden bahsedilebilir?\n\nA) Pozitif ilişki\n\nB) Negatif ilişki\n\nC) İlişkisiz\n\nD) Deneysel\n\nE) Betimsel\n\nSorunun Yanıtı: B\n\n10. Aşağıdakilerden hangisi psikolojik araştırmalarda uyulması gereken etik değerlerden biri değildir?\n\nA) Deneğin iznini almak\n\nB) Deneği araştırma hakkında bilgilendirmek\n\nC) İstediği zaman araştırmadan ayrılabileceğini bildirmek\n\nD) Sağlığı bozucu risk taşıyan araştırmaları insanlarla yapmamak\n\nE) Hayvanlarla yapılan araştırmalarda etik kurallara uymamak\n\nSorunun Yanıtı: E",
+          "level": 1,
+          "start": 2711.372,
+          "end": 2887.256,
+          "duration": 175.884,
+          "tts_parts": 1,
+          "chars": 2630
+        }
+      ]
+    }
+  ]
+}
