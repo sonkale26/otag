@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="generator" content="haluku 0.6.13" />
+    <meta name="generator" content="haluku 0.6.14" />
     <title>ETKİLİ İLETİŞİM TEKNİKLERİ - Ünite 1 Konu Anlatımı 1</title>
     <style>
 :root {
@@ -482,20 +482,32 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .stage.is-fullscreen.has-side-seek:has(.video-frame.has-overlay) .controls :is(.progress, .time-display, .rate) { visibility: hidden; }
 .stage.is-fullscreen.has-side-seek .controls :is(.play-toggle, .volume-button, .cc-button, .fullscreen-button) { display: inline-flex; align-items: center; justify-content: center; width: 3.4rem; height: 3.4rem; padding: 0; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 50%; background: rgba(255, 255, 255, 0.1); color: #fff; font-size: 1.1rem; }
 .stage.is-fullscreen.has-side-seek .controls .cc-button[aria-pressed="true"] { background: #fff; color: var(--text); }
-.stage.is-fullscreen.has-side-seek .controls :is(.play-toggle, .volume) { position: absolute; z-index: 2; right: calc(100% + 0.75rem + (var(--yan, 72px) - 3.4rem) / 2); }
-.stage.is-fullscreen.has-side-seek .controls :is(.cc-button, .fullscreen-button) { position: absolute; z-index: 2; left: calc(100% + 0.75rem + (var(--yan, 72px) - 3.4rem) / 2); }
+.stage.is-fullscreen.has-side-seek .controls :is(.play-toggle, .volume) { position: absolute; z-index: 2; right: calc(100% + (var(--bos, 80px) - 3.4rem) / 2); }
+.stage.is-fullscreen.has-side-seek .controls :is(.cc-button, .fullscreen-button) { position: absolute; z-index: 2; left: calc(100% + (var(--bos, 80px) - 3.4rem) / 2); }
+.stage.is-fullscreen.has-side-seek .side-seek { width: var(--bos, 80px); }
+.stage.is-fullscreen.has-side-seek .side-seek.is-back { right: 100%; }
+.stage.is-fullscreen.has-side-seek .side-seek.is-forward { left: 100%; }
 .stage.is-fullscreen.has-side-seek .controls :is(.play-toggle, .cc-button) { top: 7%; }
 .stage.is-fullscreen.has-side-seek .controls :is(.volume, .fullscreen-button) { bottom: 7%; }
 .stage.is-fullscreen.has-side-seek :is(.video-toast, .tap-hint, .unmute-button) { bottom: 3.4rem; }
+
+/* 0.6.14 · Altyazı açıkken alt şerit videonun hemen altında (altyazının üstüne binmesin); video o kadar kısalır. */
+.stage.is-fullscreen.has-side-seek.has-stacked-controls.cc-on .stage-main {
+  width: min(calc(100% - 2 * (4.4rem + 0.75rem)), calc((100vh - 3.6rem) * 16 / 9));
+  width: min(calc(100% - 2 * (4.4rem + 0.75rem)), calc((100dvh - 3.6rem) * 16 / 9));
+  padding-bottom: 2.4rem;
+}
+.stage.is-fullscreen.has-side-seek.cc-on .video-frame::after { display: none; }
+.stage.is-fullscreen.has-side-seek.cc-on .controls :is(.time-display, .rate) { text-shadow: none; }
 
     </style>
   </head>
   <body>
     <div id="app"><p class="boot">Yükleniyor…</p></div>
     <noscript>Bu içerik için JavaScript gerekli.</noscript>
-    <script>window.HALUKU_PROJE = {"id":"etkili-iletisim-teknikleri-unite-1-konu-anlatimi-1","title":"ETKİLİ İLETİŞİM TEKNİKLERİ - Ünite 1 Konu Anlatımı 1","video":{"videoId":"nA7HXI36Yk4","duration":582},"settings":{"preventSkippingRequired":true},"items":[{"id":"y_lhswgm","type":"bookmark","at":52,"title":"İletişim Nedir?"},{"id":"s_rgity5","type":"question","at":79,"kind":"truefalse","prompt":"İletişim yalnızca bireylere özgü bir olgudur; kurumlar için geçerli değildir.","options":[{"id":"a","text":"Doğru","correct":false},{"id":"b","text":"Yanlış","correct":true}],"feedbackCorrect":"Doğru! İletişim hem bireylere hem kurumlara özgüdür.","feedbackWrong":"Yanlış cevap. İletişim hem gerçek kişiler olan insanlara hem de tüzel kişiler olan kurumlara özgü bir olgudur.","required":false,"retryFrom":52},{"id":"p_wm4xiu","type":"popup","at":101,"duration":8,"pause":false,"title":"İleti","body":"Kaynaktan alıcıya aktarılan mesajdır. Mağara duvarlarındaki yazılar da binlerce yıl önceki topluluklar hakkında ileti taşır.","link":null},{"id":"y_807bt4","type":"bookmark","at":164,"title":"İletişimin Temel Özellikleri"},{"id":"y_jf776f","type":"bookmark","at":195,"title":"İletişim Bir Bütündür"},{"id":"p_swtqbu","type":"popup","at":201,"duration":8,"pause":false,"title":"Ne ve Nasıl","body":"Kelimeler ne söylediğimizi, ses tonu ve beden dili ise nasıl söylediğimizi belirler.","link":null},{"id":"s_pcxd5r","type":"question","at":216,"kind":"single","prompt":"Kelimeler aynı kaldığında, iletişimi yapılandırmada beden dilinin payı yüzde kaçtır?","options":[{"id":"a","text":"%60","correct":true},{"id":"b","text":"%30","correct":false},{"id":"c","text":"%10","correct":false},{"id":"d","text":"%50","correct":false}],"feedbackCorrect":"Doğru! Beden dili %60 oranında rol oynar.","feedbackWrong":"Doğru cevap %60. Kelimeler %10, ses %30, beden dili %60 oranında rol oynar.","required":false,"retryFrom":195},{"id":"y_i0qqxl","type":"bookmark","at":217,"title":"Beden Dili"},{"id":"y_8y8fbx","type":"bookmark","at":240,"title":"Ses Tonu ve Konuşmanın Akıcılığı"},{"id":"y_0baj6t","type":"bookmark","at":261,"title":"Beden Duruşu"},{"id":"y_74c5ig","type":"bookmark","at":275,"title":"Mimikler"},{"id":"p_aeodaf","type":"popup","at":277,"duration":8,"pause":false,"title":"Mimik","body":"Yüz ifadeleriyle yapılan anlatımdır. Kişi duygu ve düşüncelerini beden dili içinde en çok mimikleriyle dışa vurur.","link":null},{"id":"y_5dwjcf","type":"bookmark","at":294,"title":"Mesafe ve Bedensel Temas"},{"id":"y_u2pzij","type":"bookmark","at":315,"title":"İletişimde Algının Rolü"},{"id":"p_0k3djd","type":"popup","at":320,"duration":8,"pause":false,"title":"Algı","body":"Algı toplumdan topluma, kişiden kişiye ve aynı kişide zaman içinde değişebilir.","link":null},{"id":"s_w4o9ot","type":"question","at":345,"kind":"single","prompt":"Videoya göre anlamak hangi üç unsurun bir arada tutulmasına bağlıdır?","options":[{"id":"a","text":"Niyet, bilgi ve gayret","correct":true},{"id":"b","text":"Algı, dikkat ve bellek","correct":false},{"id":"c","text":"Ses, söz ve beden dili","correct":false},{"id":"d","text":"Niyet, empati ve sabır","correct":false}],"feedbackCorrect":"Doğru! Niyet, bilgi ve gayret.","feedbackWrong":"Doğru cevap: niyet, bilgi ve gayret. Anlamak bu üç unsurun başarıyla bir arada tutulmasına bağlıdır.","required":false,"retryFrom":330},{"id":"y_jwuns1","type":"bookmark","at":346,"title":"Etkin Dinleme"},{"id":"s_lghj4y","type":"question","at":415,"kind":"single","prompt":"Etkin dinleme için hangi mekân iletişimin kalitesini artırır?","options":[{"id":"a","text":"Gürültünün az olduğu, aydınlık ve dış müdahaleye kapalı mekân","correct":true},{"id":"b","text":"Kalabalık, hareketli ve herkesin rahatça girip çıktığı mekân","correct":false},{"id":"c","text":"Loş, sessiz ama sık sık kesintiye uğrayan bir mekân","correct":false},{"id":"d","text":"Aydınlık ama arka planda sürekli müzik çalan bir mekân","correct":false}],"feedbackCorrect":"Doğru! Uygun mekân etkin dinlemeyi destekler.","feedbackWrong":"Doğru cevap: gürültünün azaldığı, yeterince aydınlık ve dışarıdan müdahalenin engellendiği mekânlar iletişimin kalitesini artırır.","required":false,"retryFrom":388},{"id":"y_9ae96v","type":"bookmark","at":420,"title":"Empati"},{"id":"p_0s512b","type":"popup","at":487,"duration":8,"pause":false,"title":"Sempati","body":"Karşımızdakinin acısını da sevgisini de paylaşarak ona hak vermek ve duygu ortaklığı kurmaktır.","link":null},{"id":"s_xz3n12","type":"question","at":513,"kind":"single","prompt":"Videoya göre empati ile sempati arasındaki temel fark nedir?","options":[{"id":"a","text":"Empatide hak vermesek de anlamaya çalışırız; sempatide hak veririz.","correct":true},{"id":"b","text":"Empatide hak veririz; sempatide yalnızca anlamaya çalışırız.","correct":false},{"id":"c","text":"Empati bir iletişim etkinliğidir; sempati ise değildir.","correct":false},{"id":"d","text":"Empatide duygu paylaşılır; sempatide yalnızca düşünceler anlaşılır.","correct":false}],"feedbackCorrect":"Doğru! Empati anlamak, sempati hak vermektir.","feedbackWrong":"Doğru cevap: empatide hak vermesek de anlamaya çalışırız; sempatide ise hak vererek duygu ortaklığı kurarız. İkisi de iletişim etkinliğidir.","required":false,"retryFrom":470},{"id":"y_ilse44","type":"bookmark","at":514,"title":"Özet"},{"id":"y_mrxtzs","type":"bookmark","at":558,"title":"Kapanış"}],"surum":"0.6.13"};</script>
+    <script>window.HALUKU_PROJE = {"id":"etkili-iletisim-teknikleri-unite-1-konu-anlatimi-1","title":"ETKİLİ İLETİŞİM TEKNİKLERİ - Ünite 1 Konu Anlatımı 1","video":{"videoId":"nA7HXI36Yk4","duration":582},"settings":{"preventSkippingRequired":true},"items":[{"id":"y_lhswgm","type":"bookmark","at":52,"title":"İletişim Nedir?"},{"id":"s_rgity5","type":"question","at":79,"kind":"truefalse","prompt":"İletişim yalnızca bireylere özgü bir olgudur; kurumlar için geçerli değildir.","options":[{"id":"a","text":"Doğru","correct":false},{"id":"b","text":"Yanlış","correct":true}],"feedbackCorrect":"Doğru! İletişim hem bireylere hem kurumlara özgüdür.","feedbackWrong":"Yanlış cevap. İletişim hem gerçek kişiler olan insanlara hem de tüzel kişiler olan kurumlara özgü bir olgudur.","required":false,"retryFrom":52},{"id":"p_wm4xiu","type":"popup","at":101,"duration":8,"pause":false,"title":"İleti","body":"Kaynaktan alıcıya aktarılan mesajdır. Mağara duvarlarındaki yazılar da binlerce yıl önceki topluluklar hakkında ileti taşır.","link":null},{"id":"y_807bt4","type":"bookmark","at":164,"title":"İletişimin Temel Özellikleri"},{"id":"y_jf776f","type":"bookmark","at":195,"title":"İletişim Bir Bütündür"},{"id":"p_swtqbu","type":"popup","at":201,"duration":8,"pause":false,"title":"Ne ve Nasıl","body":"Kelimeler ne söylediğimizi, ses tonu ve beden dili ise nasıl söylediğimizi belirler.","link":null},{"id":"s_pcxd5r","type":"question","at":216,"kind":"single","prompt":"Kelimeler aynı kaldığında, iletişimi yapılandırmada beden dilinin payı yüzde kaçtır?","options":[{"id":"a","text":"%60","correct":true},{"id":"b","text":"%30","correct":false},{"id":"c","text":"%10","correct":false},{"id":"d","text":"%50","correct":false}],"feedbackCorrect":"Doğru! Beden dili %60 oranında rol oynar.","feedbackWrong":"Doğru cevap %60. Kelimeler %10, ses %30, beden dili %60 oranında rol oynar.","required":false,"retryFrom":195},{"id":"y_i0qqxl","type":"bookmark","at":217,"title":"Beden Dili"},{"id":"y_8y8fbx","type":"bookmark","at":240,"title":"Ses Tonu ve Konuşmanın Akıcılığı"},{"id":"y_0baj6t","type":"bookmark","at":261,"title":"Beden Duruşu"},{"id":"y_74c5ig","type":"bookmark","at":275,"title":"Mimikler"},{"id":"p_aeodaf","type":"popup","at":277,"duration":8,"pause":false,"title":"Mimik","body":"Yüz ifadeleriyle yapılan anlatımdır. Kişi duygu ve düşüncelerini beden dili içinde en çok mimikleriyle dışa vurur.","link":null},{"id":"y_5dwjcf","type":"bookmark","at":294,"title":"Mesafe ve Bedensel Temas"},{"id":"y_u2pzij","type":"bookmark","at":315,"title":"İletişimde Algının Rolü"},{"id":"p_0k3djd","type":"popup","at":320,"duration":8,"pause":false,"title":"Algı","body":"Algı toplumdan topluma, kişiden kişiye ve aynı kişide zaman içinde değişebilir.","link":null},{"id":"s_w4o9ot","type":"question","at":345,"kind":"single","prompt":"Videoya göre anlamak hangi üç unsurun bir arada tutulmasına bağlıdır?","options":[{"id":"a","text":"Niyet, bilgi ve gayret","correct":true},{"id":"b","text":"Algı, dikkat ve bellek","correct":false},{"id":"c","text":"Ses, söz ve beden dili","correct":false},{"id":"d","text":"Niyet, empati ve sabır","correct":false}],"feedbackCorrect":"Doğru! Niyet, bilgi ve gayret.","feedbackWrong":"Doğru cevap: niyet, bilgi ve gayret. Anlamak bu üç unsurun başarıyla bir arada tutulmasına bağlıdır.","required":false,"retryFrom":330},{"id":"y_jwuns1","type":"bookmark","at":346,"title":"Etkin Dinleme"},{"id":"s_lghj4y","type":"question","at":415,"kind":"single","prompt":"Etkin dinleme için hangi mekân iletişimin kalitesini artırır?","options":[{"id":"a","text":"Gürültünün az olduğu, aydınlık ve dış müdahaleye kapalı mekân","correct":true},{"id":"b","text":"Kalabalık, hareketli ve herkesin rahatça girip çıktığı mekân","correct":false},{"id":"c","text":"Loş, sessiz ama sık sık kesintiye uğrayan bir mekân","correct":false},{"id":"d","text":"Aydınlık ama arka planda sürekli müzik çalan bir mekân","correct":false}],"feedbackCorrect":"Doğru! Uygun mekân etkin dinlemeyi destekler.","feedbackWrong":"Doğru cevap: gürültünün azaldığı, yeterince aydınlık ve dışarıdan müdahalenin engellendiği mekânlar iletişimin kalitesini artırır.","required":false,"retryFrom":388},{"id":"y_9ae96v","type":"bookmark","at":420,"title":"Empati"},{"id":"p_0s512b","type":"popup","at":487,"duration":8,"pause":false,"title":"Sempati","body":"Karşımızdakinin acısını da sevgisini de paylaşarak ona hak vermek ve duygu ortaklığı kurmaktır.","link":null},{"id":"s_xz3n12","type":"question","at":513,"kind":"single","prompt":"Videoya göre empati ile sempati arasındaki temel fark nedir?","options":[{"id":"a","text":"Empatide hak vermesek de anlamaya çalışırız; sempatide hak veririz.","correct":true},{"id":"b","text":"Empatide hak veririz; sempatide yalnızca anlamaya çalışırız.","correct":false},{"id":"c","text":"Empati bir iletişim etkinliğidir; sempati ise değildir.","correct":false},{"id":"d","text":"Empatide duygu paylaşılır; sempatide yalnızca düşünceler anlaşılır.","correct":false}],"feedbackCorrect":"Doğru! Empati anlamak, sempati hak vermektir.","feedbackWrong":"Doğru cevap: empatide hak vermesek de anlamaya çalışırız; sempatide ise hak vererek duygu ortaklığı kurarız. İkisi de iletişim etkinliğidir.","required":false,"retryFrom":470},{"id":"y_ilse44","type":"bookmark","at":514,"title":"Özet"},{"id":"y_mrxtzs","type":"bookmark","at":558,"title":"Kapanış"}],"surum":"0.6.14"};</script>
     <script>
-/* haluku oynatıcısı 0.6.13
+/* haluku oynatıcısı 0.6.14
  * Derleme gerektirmeyen tek dosya. Yerel önizlemede (/oynat/<id>) projeyi haluku sunucusundan
  * okur; SCORM/web paketinde window.HALUKU_PROJE verisini kullanır ve bir LMS bulursa
  * SCORM 1.2 ile ilerleme, puan ve tamamlanma bilgisini gönderir. */
@@ -900,7 +912,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     let buttonsKey = "";
     let markersFor = 0;
     let tapTimer = 0;
-    let playStartedAt = 0;  // YouTube oynatma başlayınca birkaç saniye kendi çubuklarını gösterir
+    let ytBarsAt = 0;  // YouTube oynatma başlayınca ve konum değişince birkaç saniye kendi çubuklarını gösterir
     let toastTimer = 0;
     let coverage = null;
     let lastTracked = null;
@@ -1032,8 +1044,14 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
         sections.length ? null : h("p", { class: "muted contents-empty" }, "Sorular ve bilgi kartları, video oynarken videonun üzerinde düğme olarak görünecek.")));
     const stage = h("div", { class: "stage" }, h("div", { class: "stage-main" }, videoArea, errorBox, controls, transport, panel));
     if (sections.length) toggleSection(sections[0].key);
+    stage.classList.toggle("cc-on", ccOn);
     const onStageResize = () => { updateSeekLayout(); layoutOptions(); };
-    if (typeof ResizeObserver === "function") new ResizeObserver(onStageResize).observe(stage);
+    if (typeof ResizeObserver === "function") {
+      // Tam ekran / döndürmeden sonra video, sahne boyu değişmeden de büyüyebilir (dvh geç güncellenir).
+      const observer = new ResizeObserver(onStageResize);
+      observer.observe(stage);
+      observer.observe(videoArea);
+    }
     else window.addEventListener("resize", onStageResize);
     document.fonts?.ready.then(layoutOptions);
 
@@ -1258,7 +1276,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
       playing = state === YT_STATE.PLAYING;
       if (playing) {
         if (!wasPlaying && !ccOn) keepCaptionsOff();
-        if (!wasPlaying) playStartedAt = Date.now();
+        if (!wasPlaying) ytBarsAt = Date.now();
         if (seekOnStart !== null) {
           if (Math.abs(player.time() - seekOnStart) > 1.5) seekPlayer(seekOnStart);
           seekOnStart = null;
@@ -1278,7 +1296,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     function onApiChange() {
       if (!player || !player.hasCaptionModule()) return;
       if (!ccOn) player.captionsOff();
-      else if (!captionsApplied) {
+      else {
+        // Telefonda modül geç yüklenebilir; yüklendiği anda dil seçilmezse altyazı ikinci dokunuşa kalıyordu.
         captionsApplied = true;
         player.chooseCaptionTrack();
       }
@@ -1342,6 +1361,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     }
 
     function seekPlayer(t) {
+      ytBarsAt = Date.now();
       player.seek(t);
       current = t;
       pendingSeek = { t, at: Date.now() };
@@ -1409,6 +1429,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
       // Video yeterince genişse alt kısım videoyla hizalı; dar videoda düğmeler yan sarma düğmelerinin altına taşar.
       stage.classList.toggle("has-wide-video", videoArea.offsetWidth >= 480);
       if (side) stage.style.setProperty("--yan", `${Math.round(Math.min(free - 16, 120))}px`);
+      // Videoyla ekran kenarı arasındaki boşluk: tam ekranda yan düğmeler bunun ortasına yerleşir.
+      stage.style.setProperty("--bos", `${Math.max(0, Math.round(free))}px`);
     }
 
     // Kısa şıklar iki sütuna dizilir: her şık yarım genişliğe tek satırda sığıyorsa. Biri bile sığmazsa hepsi
@@ -1452,6 +1474,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
       ccOn = on;
       prefs.set("haluku-altyazi", on ? "1" : "0");
       ccButton.setAttribute("aria-pressed", String(on));
+      stage.classList.toggle("cc-on", on);
       if (player) {
         if (on) {
           captionsApplied = true;
@@ -1584,7 +1607,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     // alt kenar gerekir; yine de durunca ve oynatma başladıktan sonraki ilk saniyelerde (çubukların göründüğü
     // anlar) kırpılır. Video ortada kaldığı için kırpmanın açılıp kapanması görüntüyü kaydırmaz.
     function updateCrop() {
-      const crop = !ccOn || !playing || Date.now() - playStartedAt < 3500;
+      const crop = !ccOn || !playing || Date.now() - ytBarsAt < 4000;
       if (frame.classList.contains("is-cropped") !== crop) frame.classList.toggle("is-cropped", crop);
     }
 
