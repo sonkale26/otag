@@ -1,0 +1,330 @@
+{
+  "course_title": "Bölüm 2: Memurluk Statüsü",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.928440281139204,
+    "inRmsDb": -21.31000478894984,
+    "gainDb": 0.012,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.072,
+    "gainMaxDb": 0.177,
+    "targetRmsDb": -10
+  },
+  "total_duration": 782.06,
+  "tts_engine": "Yerel klon (VoxCPM2)",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel-voxcpm2",
+    "app_version": "V5_1_1-ElevenV4-D5-Yerel",
+    "generated_at": "2026-12-22T12:00:25.121Z",
+    "max_chars_per_request": 9500,
+    "model": "yerel_klon",
+    "voice": {
+      "id": "yerel:veri_okuryazarligi_sunucu",
+      "name": "Veri Okuryazarlığı sunucusu",
+      "gender": null,
+      "category": "yerel klon"
+    },
+    "voice_settings": {
+      "whisper_cer_threshold": 0.05,
+      "max_attempts": 3,
+      "local_text_layer": true
+    },
+    "local_engine": {
+      "name": "VoxCPM2 (openbmb/VoxCPM2)",
+      "server": "http://127.0.0.1:8770",
+      "server_version": "0.3",
+      "profile": "veri_okuryazarligi_sunucu"
+    },
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 3,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": "KHK = ka-he-ka\nEKPSS = e-ka-pe-se-se\nKPSS = ka-pe-se-se"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": 0.012,
+      "gain_min_db": -0.072,
+      "gain_max_db": 0.177,
+      "input_peak_dbfs": -0.928,
+      "input_rms_dbfs": -21.31,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-22T12:00:25.126Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Bölüm 2: Memurluk Statüsü",
+      "start": 0.4,
+      "end": 781.46,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "Giriş",
+          "text": "Memurluğa ilk atanma, kamu hizmet ve görevlerine ilk defa atanmayı ifade etmektedir. Memurluğa girişte serbestlik, eşitlik ve görevin gerekleri şeklinde üç temel ilke bulunmaktadır. Serbestlik ilkesi, memuriyete girişin kişinin serbest iradesine ve isteğine dayanmasıdır. Eşitlik ilkesi, memur alımında ırk, renk ve cinsiyet ayrımı gözetilmemesini ifade eder. Görevin gerekleri ilkesi ise görevin gerektirdiği niteliklerden başkasının aranmaması anlamına gelir.\n\nKamu hizmetleri ağırlıklı olarak memurlar ve diğer personel eliyle yürütülmektedir. Memurlar kamu personeli sistemi içerisinde son derece önemli bir yer tutar. Bu nedenle memuriyete giriş şartlarının ve atanma usulünün bilinmesi gerekmektedir.",
+          "level": 2,
+          "start": 0.4,
+          "end": 52.85,
+          "duration": 52.45,
+          "tts_parts": 1,
+          "chars": 774
+        },
+        {
+          "id": "c002",
+          "title": "Memurluğa İlk(Açıktan) Atanma",
+          "text": "Memurluğa açıktan atanma, ilk defa kamu hizmeti ve görevlerine atanmayı anlatır. Anayasa’nın 70. maddesine göre her Türk kamu hizmetlerine girme hakkına sahiptir. Hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemez.\n\nİdarenin kişiyi rızası olmaksızın memur ataması zorla çalıştırma yasağına aykırıdır. Anayasa’nın 10. maddesi kanun önünde eşitlik ilkesini temel kural yapmıştır. Toplumda korunmaya muhtaç bazı kesimler için pozitif ayrımcılık hükümleri getirilmiştir. Kadınlar, çocuklar, yaşlılar ve engelliler için koruyucu özel tedbirler alınabilir. Harp ve vazife şehitlerinin dul ve yetimlerine özel imkânlar sağlanabilir. Malul ve gaziler için getirilen tedbirler eşitlik ilkesine aykırı sayılmaz.\n\nMemuriyete girişte hiçbir aileye, zümreye veya sınıfa imtiyaz tanınamaz. İdare makamları bütün işlemlerinde kanun önünde eşitlik ilkesine uymak zorundadır. Hizmet gerektirmedikçe personelden yabancı dil istenmesi anayasaya aykırılık teşkil eder. Memurların nitelikleri, atanmaları ve özlük işleri Anayasa gereği kanunla düzenlenir. Bu temel düzenleme 657 sayılı Devlet Memurları Kanunu ile yapılmıştır.",
+          "level": 2,
+          "start": 53.75,
+          "end": 134.51,
+          "duration": 80.76,
+          "tts_parts": 1,
+          "chars": 1209
+        },
+        {
+          "id": "c003",
+          "title": "Memurluk Statüsü",
+          "text": "Devlet memurluğu statüsüne giriş belirli usul ve şartlara bağlanmıştır.",
+          "level": 2,
+          "start": 135.41,
+          "end": 142.77,
+          "duration": 7.36,
+          "tts_parts": 1,
+          "chars": 105
+        },
+        {
+          "id": "c004",
+          "title": "Atama Usulü",
+          "text": "Kamuda hiçbir şekilde kadrosuz devlet memuru çalıştırılması mümkün değildir. Atamanın ilk aşaması boş kadroların tespiti ve kadro talebinde bulunulmasıdır.",
+          "level": 2,
+          "start": 143.67,
+          "end": 156.04,
+          "duration": 12.37,
+          "tts_parts": 1,
+          "chars": 184
+        },
+        {
+          "id": "c005",
+          "title": "Kamu Kurum ve Kuruluşlarının Kadro Talebi",
+          "text": "Kadroların düzenlenmesi 2 sayılı Genel Kadro ve Usulü Hakkında Kararnameye dayanır. Kararname kamu kurumlarına ait kadro ve pozisyonların ihdasını ve iptalini düzenler. Kapsamdaki memur kadroları Kararnameye ekli (I) sayılı cetvelde düzenlenmektedir. Hâkimlik ve savcılık kadroları ekli (II) sayılı cetvelde yer almaktadır. Öğretim elemanı kadroları (III) sayılı cetvelde gösterilmiştir. Sözleşmeli personel pozisyonları (IV) sayılı cetvelde toplanmıştır. İşçi kadroları ise (V) sayılı cetvelde düzenlenir.\n\nKurumlar boş kadro sayılarını, sınıf ve derecelerini belirler. Kadro talepleri Cumhurbaşkanlığı merkezli olarak yürütülür. Devlet Personel Başkanlığı 703 sayılı KHK ile kapatılmıştır. Bu Başkanlığın görevleri Çalışma ve Sosyal Güvenlik Bakanlığına devredilmiştir. Boş kadro bildirimleri Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığına yapılmaktadır.",
+          "level": 2,
+          "start": 156.94,
+          "end": 221.16,
+          "duration": 64.22,
+          "tts_parts": 1,
+          "chars": 931
+        },
+        {
+          "id": "c006",
+          "title": "İlan Safhası",
+          "text": "Kadro taleplerinin tamamlanmasının ardından personel alımı için ilan aşamasına geçilir. Kamu görevlisi alım ilanları Cumhurbaşkanlığı Kariyer Kapısı üzerinden yayımlanmaktadır. İlanlar ayrıca Strateji ve Bütçe Başkanlığı Kamu Personeli Alım İlanlarında duyurulur. İlgili kamu kurumları da alım ilanlarını kendi resmi sayfalarından yayımlarlar.\n\nAdaylar ilan edilen boş kadrolara süresi içinde başvuruda bulunurlar. İdare, başvuru sahiplerinin ilan edilen şartları taşıyıp taşımadığını titizlikle inceler. Şartları taşımayan adaylar sınavlara katılamaz ve durum kendilerine yazıyla bildirilir.",
+          "level": 2,
+          "start": 222.06,
+          "end": 263.39,
+          "duration": 41.33,
+          "tts_parts": 1,
+          "chars": 622
+        },
+        {
+          "id": "c007",
+          "title": "Sınav Safhası",
+          "text": "Sınav, devlet memurluğuna atanmanın hem usulü hem de temel şartıdır. Kural olarak açılacak memurluk sınavlarına girmek ve başarılı olmak zorunludur. B grubu kadrolara atanmak için doğrudan Kamu Personel Seçme Sınavı gerekir. A grubu kadrolara atanmak için KPSS puanı yanında Giriş Sınavı şarttır. Giriş sınavları kurumlarınca yazılı ve sözlü bölümlerden oluşturulabilir. Sınavsız girilebilecek görevler Cumhurbaşkanınca çıkarılacak genel yönetmelikle düzenlenir.",
+          "level": 2,
+          "start": 264.29,
+          "end": 298.05,
+          "duration": 33.76,
+          "tts_parts": 1,
+          "chars": 500
+        },
+        {
+          "id": "c008",
+          "title": "Atanma Şartları",
+          "text": "Devlet Memurları Kanunu atanma şartlarını genel ve özel şartlar olarak ayırır.",
+          "level": 2,
+          "start": 298.95,
+          "end": 306.54,
+          "duration": 7.59,
+          "tts_parts": 1,
+          "chars": 111
+        },
+        {
+          "id": "c009",
+          "title": "Genel Şartlar",
+          "text": "Genel şartlar, sınıfına bakılmaksızın tüm devlet memurları hakkında uygulanır.",
+          "level": 2,
+          "start": 307.44,
+          "end": 314.55,
+          "duration": 7.11,
+          "tts_parts": 1,
+          "chars": 109
+        },
+        {
+          "id": "c010",
+          "title": "Vatandaşlık Şartı",
+          "text": "Devlet memuru olabilmek için kural olarak Türk vatandaşı olmak şarttır. Bulgaristan’dan mecburi göç eden Türk soylularda vatandaşlık şartı aranmaz. Vatandaşlık bağı kişiyi devlete bağlayan temel hukuki bağdır. Türk vatandaşlığı doğumla veya yetkili makam kararıyla sonradan kazanılabilir. Kanun sınırlama getirmediği için sonradan vatandaş olanlar da memur olabilir. Aynı şekilde Türk hukukuna göre çifte vatandaşlar da memurluğa atanabilirler.",
+          "level": 2,
+          "start": 315.45,
+          "end": 346.51,
+          "duration": 31.06,
+          "tts_parts": 1,
+          "chars": 479
+        },
+        {
+          "id": "c011",
+          "title": "Yaş Şartı",
+          "text": "Devlet memurluğuna atanabilmek için genel kural 18 yaşını doldurmuş olmaktır. Bir meslek veya sanat okulunu bitirenler 15 yaşını doldurunca atanabilir. Bu kişilerin mahkemeden kazai rüşt kararı almış bulunmaları şarttır. Kazai rüşt için küçüğün istemi ve velinin rızası aranmaktadır. Kazai rüşt kararları yetkili Asliye Hukuk Mahkemesi tarafından verilmektedir. Özel kanunlarda bazı meslekler için farklı yaş sınırları belirlenebilmektedir.",
+          "level": 2,
+          "start": 347.41,
+          "end": 378.19,
+          "duration": 30.78,
+          "tts_parts": 1,
+          "chars": 477
+        },
+        {
+          "id": "c012",
+          "title": "Öğrenim Şartı",
+          "text": "Devlet memuru olabilmek için genel şart ortaokulu bitirmiş olmaktır. Ortaokul mezunu bulunmadığı takdirde ilkokul mezunlarının da alınması caizdir. Hizmetin ve görevin gereklerine göre daha yüksek öğrenim şartı konulabilir.",
+          "level": 2,
+          "start": 379.09,
+          "end": 395.42,
+          "duration": 16.33,
+          "tts_parts": 1,
+          "chars": 254
+        },
+        {
+          "id": "c013",
+          "title": "Kamu Haklarından Mahrum Bulunmamak Şartı",
+          "text": "Kasten işlenen suçtan dolayı hapis cezasına mahkûmiyet hak yoksunluğu doğurur. Bu kişiler ceza süresince sürekli veya süreli kamu görevinden yasaklanırlar. Hak yoksunluğu hapis cezasının infazı tamamlanıncaya kadar devam eder. Kısa süreli hapis cezası ertelenenler hakkında bu hak yoksunlukları uygulanmaz. Fiili işlediği sırada 18 yaşını doldurmayanlar hak yoksunluğuna tabi tutulmazlar. Türk Ceza Kanunu ömür boyu süren hak yoksunluğu düzenlememiştir.",
+          "level": 2,
+          "start": 396.32,
+          "end": 429.67,
+          "duration": 33.35,
+          "tts_parts": 1,
+          "chars": 517
+        },
+        {
+          "id": "c014",
+          "title": "Belirli Suçları İşlememiş Olmak Şartı",
+          "text": "Kasten işlenen suçtan bir yıl veya üzeri hapis cezası memurluğa engeldir. Devletin güvenliğine ve Anayasal düzene karşı suçlar memuriyete kesin engeldir. Bu suçlardan mahkûmiyet, affa uğramış olsa dahi memuriyete engel sayılmıştır. Zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık ve sahtecilik suçları memurluğa engeldir. Güveni kötüye kullanma, hileli iflas ve ihaleye fesat karıştırma engeldir. Kaçakçılık ile suçtan kaynaklanan malvarlığını aklama suçları da memuriyeti engeller.\n\nHükmün açıklanmasının geri bırakılması kararı memuriyete girişe engel teşkil etmez. Genel af mahkûmiyeti bütün hukuki sonuçlarıyla tamamen ortadan kaldırmaktadır. Özel af ise mahkûmiyeti kaldırmayıp sadece cezanın infazını değiştirmektedir. Dava zamanaşımının dolması ortada bir mahkûmiyet bırakmadığından memuriyete engel oluşturmaz. İlk defa veya yeniden atanacak memurlar hakkında arşiv araştırması yapılır. Gizlilik dereceli birimlerde çalışacaklara güvenlik soruşturması ve arşiv araştırması birlikte uygulanır.",
+          "level": 2,
+          "start": 430.57,
+          "end": 503.07,
+          "duration": 72.5,
+          "tts_parts": 1,
+          "chars": 1058
+        },
+        {
+          "id": "c015",
+          "title": "Askerlik Şartı",
+          "text": "Memur adayının askerlik durumu itibarıyla askerlikle ilgisinin bulunmaması gerekir. Askerlik çağına gelmemiş olmak memuriyete girişe engel bir durum değildir. Askerlik çağına gelenlerin hizmeti yapmış veya erteletmiş olması şarttır. Kişinin yedek sınıfa geçirilmiş bulunması da kanunen yeterli sayılmaktadır. Askerliğe elverişli olmayan kişiler zaten hiçbir şekilde silahaltına alınmazlar.",
+          "level": 2,
+          "start": 503.97,
+          "end": 530.59,
+          "duration": 26.62,
+          "tts_parts": 1,
+          "chars": 421
+        },
+        {
+          "id": "c016",
+          "title": "Sağlık Şartı",
+          "text": "Memurluk için görevini devamlı yapmasına engel akıl hastalığı bulunmamalıdır. Vücut sakatlıkları ve özürlülük memuriyete engel olmaktan kanunla çıkarılmıştır. Kurumlar dolu kadro sayılarının yüzde üçü oranında engelli çalıştırmak zorundadır. Engellilerin memur kadrolarına yerleştirilmeleri merkezi EKPSS sınavı ile yürütülmektedir.",
+          "level": 2,
+          "start": 531.49,
+          "end": 555.48,
+          "duration": 23.99,
+          "tts_parts": 1,
+          "chars": 370
+        },
+        {
+          "id": "c017",
+          "title": "Özel Şartlar",
+          "text": "Özel şartlar, hizmetin niteliğine göre genel şartlara eklenen tamamlayıcı şartlardır.",
+          "level": 2,
+          "start": 556.38,
+          "end": 564.4,
+          "duration": 8.02,
+          "tts_parts": 1,
+          "chars": 115
+        },
+        {
+          "id": "c018",
+          "title": "Diploma Şartı",
+          "text": "Hizmet göreceği sınıf için kanunda belirlenen eğitim kurumlarından diploma alınmalıdır. Teknik Hizmetler Sınıfı için en az orta derecede mesleki tahsil aranır. Avukatlık hizmetleri sınıfına atanabilmek için hukuk fakültesi mezuniyeti zorunlu şarttır.",
+          "level": 2,
+          "start": 565.3,
+          "end": 582.84,
+          "duration": 17.54,
+          "tts_parts": 1,
+          "chars": 281
+        },
+        {
+          "id": "c019",
+          "title": "Diğer Özel Şartlar",
+          "text": "Kurumlar işin gereğine göre yabancı dil bilme şartı getirebilirler. Avukatlık sınıfı için avukatlık ruhsatına sahip ve baroya kayıtlı olunmalıdır. Kurumunu yargı mercilerinde temsil yetkisine sahip olmak da özel şarttır. Askeri pilotaj için pilot lisansı veya mühendislik eğitimi şart koşulabilir.",
+          "level": 2,
+          "start": 583.74,
+          "end": 605.61,
+          "duration": 21.87,
+          "tts_parts": 1,
+          "chars": 333
+        },
+        {
+          "id": "c020",
+          "title": "Aday Memurluk ve Asaleten Atanma",
+          "text": "Sınavı kazananlar başarı sırasına ve kadro sayısına göre aday atanırlar. Adaylık süresi kanunen bir yıldan az ve iki yıldan çok olamaz. Bu yasal adaylık süresi içinde memurun başka kurumlara nakli yapılamaz.\n\nAday memurlar önce ortak vasıflarla ilgili genel temel eğitime alınırlar. Ardından hizmet sınıflarına ilişkin özel hazırlayıcı eğitime ve staja tabi tutulurlar. Temel eğitim ve hazırlayıcı eğitimin mutlaka aynı kurumda verilmesi gerekir. Eğitimler Memurların Yetiştirilmeleri ve Eğitimleri Hakkında Genel Yönetmelik hükümlerince yürütülür. Aday memurluk eğitimlerini başarı ile tamamlamak asli memurluğun zorunlu koşuludur. İlk üç yıl deneyimli bir memurun refakatinde işbaşında uygulamalı eğitim verilir. Engelli aday memurların eğitimleri için destekleyici gerekli tüm araçlar temin edilir. Eğitimlerde Cumhurbaşkanlığı bünyesindeki Uzaktan Eğitim Kapısı platformundan yararlanılabilir.\n\nDönemlerin herhangi birinde başarısız olan aday memurların görevlerine derhal son verilir. Görevine son verilen adaylar üç yıl süreyle devlet memurluğuna alınmazlar. Sağlık sebebiyle ilişiği kesilenler hakkında bu üç yıllık yasak uygulanmaz. Eğitim devresini başarıyla tamamlayanlar yetkili amirin onayıyla asli memurluğa atanırlar. Asli memurluğa geçiş tarihi hiçbir şekilde adaylık süresinin sonunu geçemez. Asaleti onanan memurun görevine daha sonra sınav şartı gerekçesiyle son verilemez.",
+          "level": 2,
+          "start": 606.51,
+          "end": 702.54,
+          "duration": 96.03,
+          "tts_parts": 1,
+          "chars": 1441
+        },
+        {
+          "id": "c021",
+          "title": "Göreve Başlama",
+          "text": "Memurlar kanunda açıkça belirtilen zorunlu yasal süreler içerisinde göreve başlamalıdır. Aynı yerdeki göreve atananlar tebliğ gününü izleyen iş günü işe başlarlar. Başka yerdeki göreve atananlar tebliğden itibaren on beş gün içinde hareket etmelidir. Bu kişiler yol süresini izleyen iş günü içinde fiilen işe başlarlar. Taşınma ve yerleşme için tanınan bu süreye mehil müddeti denilmektedir. Savaş ve olağanüstü hâl durumlarında bu süreler Cumhurbaşkanı kararıyla kısaltılabilir.\n\nKanuni izin kullanan memurların mehil müddeti iznin fiilen bitimiyle işlemeye başlar. Hesap devretmek zorunda olan saymanlarda mehil müddeti devrin bitimiyle başlar. Zorlayıcı sebep olmaksızın süresinde işe başlamayanların memurluk atama işlemleri iptal edilir. Bu şahıslar bir yıl süreyle hiçbir şekilde devlet memuru olarak istihdam edilemezler. Zorlayıcı sebeplerle işe başlamama süresi iki ayı aşarsa atama işlemi iptal edilir. Başka yere atananlara mazeretleri halinde aylıksız on günlük ek süre verilebilir. Bu ek sürenin sonunda da işe başlamayanlar memuriyetten çekilmiş sayılırlar. Memurların yemin ve mal bildirimi yükümlülükleri göreve fiilen başlamayla birlikte doğar.",
+          "level": 2,
+          "start": 703.44,
+          "end": 781.46,
+          "duration": 78.02,
+          "tts_parts": 1,
+          "chars": 1193
+        }
+      ]
+    }
+  ]
+}

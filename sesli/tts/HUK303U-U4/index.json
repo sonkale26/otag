@@ -1,0 +1,147 @@
+{
+  "course_title": "Bölüm 4: Devlet Memurlarının İdareye ve Kişilere Vermiş Olduklarından Dolayı Mali Sorumluluğu",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.6720052441771585,
+    "inRmsDb": -20.856297681542518,
+    "gainDb": -0.058,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.328,
+    "gainMaxDb": 0.247,
+    "targetRmsDb": -10
+  },
+  "total_duration": 619.09,
+  "tts_engine": "Yerel klon (VoxCPM2)",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel-voxcpm2",
+    "generated_at": "2026-12-23T11:31:48.088Z",
+    "max_chars_per_request": 9500,
+    "model": "yerel_klon",
+    "models_used": {
+      "yerel_klon": 4
+    },
+    "speak_chapter_titles": false,
+    "speak_course_title": true,
+    "voice": {
+      "id": "yerel:sosyal_politika_temiz",
+      "name": "Sosyal Politika sunucusu (temiz kayıt)",
+      "gender": null,
+      "category": "yerel klon"
+    },
+    "voice_settings": {
+      "whisper_cer_threshold": 0.05,
+      "max_attempts": 1,
+      "local_text_layer": true
+    },
+    "language_code": "tr",
+    "local_engine": {
+      "name": "VoxCPM2 (openbmb/VoxCPM2)",
+      "server": "http://127.0.0.1:8770",
+      "server_version": "1.2",
+      "profile": "sosyal_politika_temiz"
+    },
+    "pauses": {
+      "after_title": "[short pause]",
+      "between_paragraphs": null,
+      "after_chapter_title": null,
+      "after_course_title": "[long pause]",
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "choice_letters": "letter",
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": true,
+      "builtin_rule_count": 94,
+      "user_lexicon_rule_count": 13,
+      "user_lexicon": "I.=Bir\nII.=İki\nIII.=Üç\nIV.=Dört\nI=Bir\nII=İki\nIII=Üç\nIV=Dört\nSQL = EsKüyEl\nVE = VE\nVEYA = VEYA\nTL = Türk lirası\nAİHM = A-İ-HeMe"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.058,
+      "gain_min_db": -0.328,
+      "gain_max_db": 0.247,
+      "input_peak_dbfs": -0.672,
+      "input_rms_dbfs": -20.856,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-23T11:31:48.088Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Bölüm 4: Devlet Memurlarının İdareye ve Kişilere Vermiş Olduklarından Dolayı Mali Sorumluluğu",
+      "start": 0.4,
+      "end": 618.49,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "Giriş",
+          "text": "Sorumluluk, kişinin kendi davranışlarının sonuçlarına katlanması durumudur. Hukuk düzeninde her hak bir ödeve karşılık gelmektedir. Hak sahibi bir yerde varsa karşısında mutlaka ödevliler bulunur. Ödev olumlu bir yapma veya olumsuz yapmama edimi içerebilir. Hukukun kurallarına aykırı davrananlar birtakım hukuki yaptırımlarla karşılaşırlar. Bu yaptırımlar sorumluluk kavramının temel sonucunu oluşturmaktadır.\n\nHukukta sorumluluk siyasi, cezai ve mali sorumluluk olarak üçe ayrılır. Siyasi sorumluluk devlet idarecilerinin halka ve parlamentoya karşı sorumluluğudur. Bu sorumluluk türü anayasa hukukunun inceleme alanına girmektedir. Cezai sorumluluk, kanunda suç sayılan fiillerin işlenmesiyle ortaya çıkar. Cezai sorumluluğun yaptırımı hapis cezası veya adli para cezasıdır. Mali sorumluluk ise verilen zararların mal varlığından tazmin edilmesidir. Mali sorumluluk hukuki sorumluluk ve idari sorumluluk olarak ikiye ayrılır. Normal bir kişinin verdiği zararlarda hukuki sorumluluk doğar. Kamu görevlisinin hizmet nedeniyle verdiği zararlarda idari sorumluluk oluşur. Bu ünitede memurların görevleri sebebiyle verdikleri zararlar incelenmektedir.",
+          "start": 0.4,
+          "end": 84.75,
+          "duration": 84.35,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 1285
+        },
+        {
+          "id": "c002",
+          "title": "Hukukta Sorumluluk Kavramı",
+          "text": "Sorumluluk, kişinin yetki alanına giren olayların sonuçlarını üstlenmesidir. Sorumluluk kavramı hem kusurlu fiili hem de yaptırımı kapsar. Yani sorumluluğun hem sebep hem de sonuç boyutu bulunmaktadır. Hukuki anlamda sorumluluk, hukuka aykırı davrananın mesul tutulması hâlidir.\n\nSiyasi sorumluluk, yöneticilerin halka ve parlamentoya hesap vermesini sağlar. Temsil prensibine bağlı olarak seçmenler ile temsilciler arasında bağ kurar. Siyasi sorumluluk nedeniyle yöneticilerin görevlerinin sonlandırılması mümkündür.\n\nCezai sorumlulukta kanunsuz suç ve ceza olmaz ilkesi geçerlidir. Suç ve cezaların mutlaka kanunla düzenlenmiş olması şarttır. Ayrıca suç ve cezaların şahsiliği ilkesi de uygulanmaktadır. Kimse bir başkasının işlediği suç sebebiyle cezalandırılamaz.\n\nMali sorumluluk en kısa ifadeyle bir tazminat sorumluluğudur. Kusurlu davranışla başkasına verilen zararın giderilmesi amaçlanır. Mali sorumluluk hem özel hukukta hem de idare hukukunda geçerlidir.\n\nSorumluluk kişi ile sorumluluk ve mal ile sorumluluk olarak ayrılır. Kişi ile sorumluluk borçlunun bizzat şahsına el atılabilmesidir. Modern hukuk düzenlerinde kişi ile sorumluluk anlayışı tamamen terk edilmiştir. Günümüzde mal varlığı ile sorumluluk ilkesi kabul edilmektedir. Alacaklı, devlet organları yardımıyla borçlunun mallarından alacağını tahsil eder. Borçlu kural olarak borcuna karşı tüm malvarlığı ile sınırsız sorumludur. Zaruri geçim mallarının haczedilememesi sınırsız sorumluluğun istisnasını oluşturur.",
+          "start": 85.65,
+          "end": 186.96,
+          "duration": 101.31,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 1531
+        },
+        {
+          "id": "c003",
+          "title": "Devlet Memurlarının İdareye Vermiş Oldukları Zararlardan Dolayı Mali Sorumlulukları",
+          "text": "İdari sorumluluk, idarenin verdiği zararın mal varlığından karşılanmasıdır. İdarenin siyasi veya cezai değil, yalnızca mali sorumluluğu bulunmaktadır. Memurlar görevlerini gereken dikkat ve özenle yerine getirmek zorundadırlar. Kendilerine teslim edilen devlet mallarını korumak ve muhafaza etmekle yükümlüdürler. Kast, kusur veya ihmalle idareyi zarara uğratan memur zararı tazmin eder.\n\n5018 sayılı Kanun kamu zararı kavramını ayrıntılı olarak düzenlemiştir. Kamu zararı, mevzuata aykırı eylemlerle kamu kaynağında eksilmeye yol açılmasıdır. Hizmetten fazla ödeme yapılması veya rayiçten yüksek mal alınması kamu zararıdır. Gerçek dışı belge düzenleyerek kamu zararına yol açanlara para cezası verilir. Kamu zararı kontrol, denetim, inceleme veya yargılama sonucunda tespit edilir. Sayıştay denetçileri tarafından tespit edilen zararlar yargılamaya esas rapora bağlanır. Sayıştay daireleri hesap yargılaması sonucunda kamu zararının tazminine karar verir. Kamu zararları rızaen, sulhen veya icra yoluyla tahsil edilmektedir. Aylıktan kesintiler net ödemenin dörtte birinden az, üçte birinden çok olamaz.\n\nDevlet Memurları Kanunu 12. maddesi memurun mali sorumluluğunu düzenler. Memurun kusuru sonucu idare zarara uğrarsa zarar rayiç bedelden ödenir. Zararların ödettirilmesinde genel hükümler yani borçlar hukuku kuralları uygulanır. En alt derecenin brüt aylığının yarısını geçmeyen zararlar disiplin amirince kararlaştırılır. Memur kabul ederse bu miktar aylığından kesintiyle doğrudan tahsil edilir. Memur ödemeyi kabul etmezse zarar hükmen tahsil edilmektedir. Belirtilen tutarı aşan zararlar ise sulh yoluyla veya hükmen alınır. İlgili kurum amirleri bu işlemlerin zamanında yürütülmesinden müteselsilen sorumludur.\n\nZarara uğrayan taşınır malın rayiç değeri üç kişilik heyetçe belirlenir. Zarar gören mal amortismana tabi ise bedelden amortisman payı düşülür. Tarihi ve bedii değeri olan eserlerde değerleme uzman bilirkişilerce yapılır. Taşınan mallarda ise taşıma masrafları malın rayiç fiyatına ilave edilir.\n\nMemurların idareye verdikleri zararlardan doğan sorumluluk haksız fiile dayanır. Haksız fiil sorumluluğunun şartları fiil, kusur, zarar ve illiyet bağıdır. Zarara yol açan fiil aktif olabileceği gibi ihmali de olabilir. Fiilin hukuka aykırı olması ve hukuka uygunluk sebebinin bulunmaması gerekir. Kusur, kişinin iradi ve kusurlu hareket etmesini ifade eden manevi unsurdur. Zarar maddi bir kayıp veya manevi bir elem şeklinde gerçekleşebilir. Uygun illiyet bağı, zararın doğrudan doğruya o fiilden doğmasını ifade eder. Zarar başka bir sebeple ortaya çıkmışsa illiyet bağı kesilmiş olur. Haksız fiil davalarında ispat yükü kural olarak zarar gören idareye aittir. Memurların idareye verdikleri zararlardan doğan davalar adli yargıda görülür. Hâkim, zarar görenin de kusuru varsa tazminat miktarında indirim yapabilir.",
+          "start": 187.86,
+          "end": 384.79,
+          "duration": 196.93,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 2958
+        },
+        {
+          "id": "c004",
+          "title": "Devlet Memurlarının Kişilere Vermiş Oldukları Zararlardan Dolayı Mali Sorumlulukları",
+          "text": "Memurların görevlerini yaparken kişilere verdikleri zararlardan idare sorumlu tutulur. Kişiler kamu hukukuna tabi görevlerle ilgili zararlarda doğrudan idareye dava açarlar. Zarar veren memur aleyhine doğrudan doğruya dava açılamaz. Bu kural Anayasa'nın 129. maddesi ile açık biçimde güvenceye bağlanmıştır. İdare ödediği tazminatı kusurlu memura rücu etmekle yükümlüdür. Devlete tevdi edilen paraların memurca zimmete geçirilmesi hâlinde Hazine doğrudan öder. Zimmet miktarını ödeyen Hazine, sorumlu memura genel hükümlere göre rücu eder. AİHM tarafından hükmedilen işkence tazminatları da sorumlu kamu görevlisine rücu edilir.\n\nKişilerin idare aleyhine idari yargıda açtıkları tazminat davasına tam yargı davası denir. Tam yargı davaları idari eylem veya işlemlerden hakkı ihlal edilenlerce açılır. İlgililer iptal ve tam yargı davalarını birlikte veya ayrı açabilirler. İdari işlem aleyhine dava açmadan önce üst makama başvuru yapılabilir. Üst makama yapılan bu başvuru işlemeye başlayan dava süresini durdurur. İdare otuz gün içinde cevap vermezse talep reddedilmiş sayılır.\n\nİdari eylemlerden kaynaklanan zararlarda doğrudan tam yargı davası açılması usulü geçerlidir. Eylem öğrenildikten sonra bir yıl ve her hâlde beş yılda başvurulmalıdır. İdarenin ret cevabı üzerine veya otuz gün sessiz kalmasıyla dava açılabilir. Dava açma süresi Danıştay ve idare mahkemelerinde altmış gündür. Vergi mahkemelerinde genel dava açma süresi otuz gün olarak belirlenmiştir. Konusu elli beş bin lirayı aşmayan kararlar kesin olup istinafa götürülemez. İstinaf ve temyiz başvuruları için otuz günlük yasal süreler geçerlidir. Temyiz için dava konusunun belirlenen yasal parasal sınırı aşması şarttır. Temyiz başvuruları kararın tebliğinden itibaren otuz gün içinde Danıştaya yapılır.\n\nKamu görevlilerinin verdikleri zararlardan dolayı idarenin sorumluluğu kusurlu sorumluluktur. İdarenin sorumluluğunu doğuran idari kusura hizmet kusuru adı verilmektedir. Hizmet kusuru hizmetin kötü işlemesi, geç işlemesi veya hiç işlememesidir. Hizmetin hiç işlememesi gerekli personel veya aracın hizmete tahsis edilmemesidir. Hizmetin geç işlemesi kamu hizmetinin olağan sayılmayacak gecikmeyle yürütülmesidir. Hizmetin kötü işlemesi ise hizmetten yararlananların zarara uğratılması durumunu anlatır.\n\nHizmet kusuru anonim ve hizmetten ayrılamayan nesnel bir kusurdur. Kişisel kusur ise kamu görevlisinin hizmetten tamamen ayrılabilen kusurlu davranışıdır. Memurun göreviyle hiçbir ilgisi bulunmayan kişisel eylemlerinden doğrudan kendisi sorumludur. Görevin yapılması ve yetkinin kullanılması sırasında ortaya çıkan zararlar idareye yüklenir. Kasti suç veya ağır kusur olsa dahi dava idare aleyhine açılmalıdır. İdare zararı ödedikten sonra adli yargıda memura rücu davası açar. Rücu davalarında Türk Borçlar Kanunu'nun haksız fiil hükümleri uygulanır. Haksız fiil tazminatı öğrenmeden itibaren iki ve fiilden itibaren on yılda zamanaşımına uğrar. Rücuda zamanaşımı tazminatın ödendiği tarihten itibaren iki ve her hâlde on yıldır.\n\nSağlık meslek mensuplarının tıbbi müdahaleleri için Mesleki Sorumluluk Kurulu kurulmuştur. Soruşturma izni verme ve rücu etme yetkisi bu Kurula aittir. Kurul rücu edilip edilmeyeceğine bir yıl içinde karar verir. Sağlık personelinin rücu zararları öncelikle zorunlu mesleki mali sorumluluk sigortasından karşılanır.",
+          "start": 385.69,
+          "end": 618.49,
+          "duration": 232.8,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 3449
+        }
+      ]
+    }
+  ]
+}
