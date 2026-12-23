@@ -1,0 +1,444 @@
+{
+  "course_title": "Bölüm 3: Devlet Memurlarının Hak ve Ödevleri ile Tabi Oldukları Yasaklar",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.33275144105598176,
+    "inRmsDb": -18.802177519543672,
+    "gainDb": 0.25,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.667,
+    "gainMaxDb": 1.3,
+    "targetRmsDb": -10
+  },
+  "total_duration": 677.779,
+  "tts_engine": "Yerel klon (VoxCPM2)",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel-voxcpm2",
+    "generated_at": "2026-12-23T11:08:46.392Z",
+    "max_chars_per_request": 9500,
+    "model": "yerel_klon",
+    "models_used": {
+      "yerel_klon": 31
+    },
+    "speak_chapter_titles": true,
+    "speak_course_title": false,
+    "voice": {
+      "id": "yerel:sosyal_politika_temiz",
+      "name": "Sosyal Politika sunucusu (temiz kayıt)",
+      "gender": null,
+      "category": "yerel klon"
+    },
+    "voice_settings": {
+      "whisper_cer_threshold": 0.05,
+      "max_attempts": 1,
+      "local_text_layer": true
+    },
+    "language_code": "tr",
+    "local_engine": {
+      "name": "VoxCPM2 (openbmb/VoxCPM2)",
+      "server": "http://127.0.0.1:8770",
+      "server_version": "1.2",
+      "profile": "sosyal_politika_temiz"
+    },
+    "pauses": {
+      "after_title": "[short pause]",
+      "between_paragraphs": null,
+      "after_chapter_title": "[long pause]",
+      "after_course_title": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "choice_letters": "letter",
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": true,
+      "builtin_rule_count": 94,
+      "user_lexicon_rule_count": 12,
+      "user_lexicon": "I.=Bir\nII.=İki\nIII.=Üç\nIV.=Dört\nI=Bir\nII=İki\nIII=Üç\nIV=Dört\nSQL = EsKüyEl\nVE = VE\nVEYA = VEYA\nTL = Türk lirası"
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": 0.25,
+      "gain_min_db": -0.667,
+      "gain_max_db": 1.3,
+      "input_peak_dbfs": -0.333,
+      "input_rms_dbfs": -18.802,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-23T11:08:46.393Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Bölüm 3: Devlet Memurlarının Hak ve Ödevleri ile Tabi Oldukları Yasaklar",
+      "start": 0.4,
+      "end": 677.179,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "Giriş",
+          "text": "Devlet memurlarının kişisel hakları dışında memuriyetleri gereği sahip oldukları hakları vardır. Bu haklar kanunlarda açıkça düzenlenmiş ve güvence altına alınmıştır. Haklar bünyesinde bazı görev ve ödevleri de barındırır. Memurların memuriyet kaynaklı birtakım temel ödevleri de bulunmaktadır. Ayrıca kendilerine yasaklanmış olan çeşitli davranış kuralları mevcuttur.",
+          "start": 0.4,
+          "end": 24.9,
+          "duration": 24.5,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 391
+        },
+        {
+          "id": "c002",
+          "title": "Devlet Memurlarının Hakları",
+          "text": "Devlet memurlarının hakları Devlet Memurları Kanunu'nun birinci kısmında düzenlenmiştir.",
+          "start": 25.8,
+          "end": 33.97,
+          "duration": 8.17,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 133
+        },
+        {
+          "id": "c003",
+          "title": "Uygulamayı İsteme Hakkı",
+          "text": "Devlet Memurları Kanunu memurların özlük işlerini düzenleyen genel kanundur. Bazı kamu görevlileri hakkında ise özel nitelikte kanunlar bulunmaktadır. Memurlar kanun hükümlerinin kendileri hakkında aynen uygulanmasını isteyebilirler. Bu durum uygulamayı isteme hakkı olarak tanımlanmaktadır. Bu hak idarenin kanuniliği ilkesinin doğal bir sonucudur. İdarenin kanuna uygun hareket etmesi anayasal bir zorunluluktur.",
+          "start": 34.87,
+          "end": 64.53,
+          "duration": 29.66,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 455
+        },
+        {
+          "id": "c004",
+          "title": "Güvenlik Hakkı",
+          "text": "Güvenlik hakkı memurların kanuna aykırı şekilde görevden çıkarılmasını önler. Ayrıca memurların aylık ve diğer haklarının ellerinden alınmasını engeller. Bu hak Kamu Personel Hukukunda hukuki güvenlik ilkesinin yansımasıdır. Hukuk devleti ilkesi idarenin keyfi işlemler yapmasını yasaklar. Memurların mali ve özlük hakları kanunla düzenlenir. Hukuk devletinin karşıtı ise kurallara bağlı olmayan polis devletidir.",
+          "start": 65.43,
+          "end": 94.46,
+          "duration": 29.03,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 445
+        },
+        {
+          "id": "c005",
+          "title": "Emeklilik Hakkı",
+          "text": "Devlet memurlarının kanunlarda yazılı şartlarla emeklilik hakları bulunmaktadır. Memurların sigortalılık durumları 5510 sayılı Kanun'un 4/1-c maddesinde düzenlenmiştir. Bu sebeple memurların sigortalılık türü 4/c olarak anılmaktadır. Yaşlılık sigortasından yaşlılık aylığı bağlanması veya toptan ödeme sağlanır. Emeklilik için belirli yaş ve prim gün şartları aranır. EYT düzenlemesiyle 8 Eylül 1999 öncesi başlayanlara kolaylık getirilmiştir.",
+          "start": 95.36,
+          "end": 128.96,
+          "duration": 33.6,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 528
+        },
+        {
+          "id": "c006",
+          "title": "Çekilme Hakkı",
+          "text": "Memurluktan çekilme memurlar için kanunla tanınmış bir haktır. Çekilme memurun bağlı olduğu kuruma yazılı müracaatıyla gerçekleşir. Mazeretsiz kesintisiz on gün göreve gelmeyen çekilmiş sayılır. Çekilen memur yerine atanan gelene kadar görevine devam eder. Olağanüstü durumlarda çekilme isteği kabul edilmeden görev bırakılamaz.",
+          "start": 129.86,
+          "end": 153.41,
+          "duration": 23.55,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 359
+        },
+        {
+          "id": "c007",
+          "title": "Müracaat, Şikâyet ve Dava Açma Hakkı",
+          "text": "Memurlar resmi ve şahsi işlerinden dolayı müracaat hakkına sahiptir. Amirlerin idari eylem ve işlemlerine karşı şikâyet edebilirler. Müracaat ve şikâyetler silsile yolu ile amirler atlanarak yapılır. Memurların bu işlemler aleyhine idari yargıda dava açma hakkı vardır. Bu düzenleme anayasal hak arama hürriyetinin bir görünümüdür.",
+          "start": 154.31,
+          "end": 180.96,
+          "duration": 26.65,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 385
+        },
+        {
+          "id": "c008",
+          "title": "Sendika Kurma Hakkı",
+          "text": "Kamu görevlileri ekonomik ve sosyal haklarını korumak için sendika kurabilirler. Sendika kurma ve üye olma hakkı Anayasa'da düzenlenmiştir. Kamu görevlileri sendikaları 4688 sayılı Kanun hükümlerine tabidir. Birden çok sendikaya üye olunması kanunen yasaklanmıştır. Yüksek yargı mensupları, mülki amirler ve güvenlik personeli sendika kuramaz. Memurlara toplu sözleşme yapma hakkı anayasal olarak tanınmıştır. Uyuşmazlık durumunda Kamu Görevlileri Hakem Kuruluna başvurulur. Kurulun verdiği kararlar kesindir ve toplu sözleşme hükmündedir.",
+          "start": 181.86,
+          "end": 221.27,
+          "duration": 39.41,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 602
+        },
+        {
+          "id": "c009",
+          "title": "İzin Hakkı",
+          "text": "İzin hakkı anayasal dinlenme hakkı ve çalışma hakkı kapsamındadır. Memurların yıllık izin süresi hizmet yılına göre belirlenir. Hizmeti on yıla kadar olanlara yirmi gün izin verilir. Hizmeti on yıldan fazla olanlar için otuz gün uygulanır. Radyoaktif ışınlarla çalışanlara ilave bir aylık sağlık izni verilir. Mazeret izinleri analık, babalık, evlilik ve ölüm hallerini kapsar. Kadın memura doğum öncesi ve sonrası analık izni verilir. Memurlara kanser gibi hastalıklarda on sekiz aya kadar izin tanınır. Şartları taşıyan memurlara talepleri halinde aylıksız izin verilebilir.",
+          "start": 222.17,
+          "end": 261.43,
+          "duration": 39.26,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 604
+        },
+        {
+          "id": "c010",
+          "title": "Kovuşturulma ve Yargılanmaya İlişkin Haklar",
+          "text": "Memurların görevleri sebebiyle yargılanmaları ve kovuşturulmaları özel hükümlere tabidir. Bu haklar personelin disiplin ve ceza sorumluluğu kapsamında korunur.",
+          "start": 262.33,
+          "end": 276.09,
+          "duration": 13.76,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 220
+        },
+        {
+          "id": "c011",
+          "title": "İsnat ve İftiralara Karşı Korunma Hakkı",
+          "text": "Memurlar garaz ve mücerret hakaret içeren asılsız isnatlara karşı korunurlar. İsnadın asılsız olduğu anlaşıldığında yetkili amirler savcılıktan dava isterler. İllerde valiler, merkezde en büyük amir bu başvuruyu yapar.",
+          "start": 276.99,
+          "end": 295.56,
+          "duration": 18.57,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 275
+        },
+        {
+          "id": "c012",
+          "title": "Devlet Memurlarının Ödevleri",
+          "text": "Her hak karşılığında bir ödev ve sorumluluk barındırmaktadır. Devlet memurlarının ödevleri Devlet Memurları Kanunu'nda sıralanmıştır.",
+          "start": 296.46,
+          "end": 308.38,
+          "duration": 11.92,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 179
+        },
+        {
+          "id": "c013",
+          "title": "Sadakat Ödevi",
+          "text": "Memurlar Türkiye Cumhuriyeti Anayasası'na ve kanunlarına sadakatle bağlı kalmalıdır. Asli devlet memurluğuna atananlar bir ay içinde yemin ederler. İmzalanan yemin belgesi memurun özlük dosyasına konulur.",
+          "start": 309.28,
+          "end": 324.9,
+          "duration": 15.62,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 235
+        },
+        {
+          "id": "c014",
+          "title": "Tarafsızlık ve Devlete Bağlılık Ödevi",
+          "text": "Devlet memurları hiçbir siyasi partiye üye olamazlar. Görevlerini yaparken siyasi veya ideolojik ayrımcılık uygulayamazlar. Dil, ırk, cinsiyet ve din ayrımı yapılması yasaktır. Memurlar her durumda devletin menfaatlerini korumakla yükümlüdürler.",
+          "start": 325.8,
+          "end": 346.2,
+          "duration": 20.4,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 300
+        },
+        {
+          "id": "c015",
+          "title": "Davranış ve İş Birliği Ödevi",
+          "text": "Memurlar resmi sıfatlarının gerektirdiği saygınlık ve güvene layık davranmalıdır. Hizmet içinde ve dışında vakur hareket etmek zorundadırlar. Devlet memurlarının birbirleriyle iş birliği içinde çalışması esastır. Yurt dışında bulunan memurlar da devlet itibarını korumalıdır.",
+          "start": 347.1,
+          "end": 367.86,
+          "duration": 20.76,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 321
+        },
+        {
+          "id": "c016",
+          "title": "Amir Olmaktan Kaynaklanan Ödevler",
+          "text": "Amirler mevzuatla belirlenen görevleri zamanında ve eksiksiz yaptırmakla sorumludurlar. Maiyetindeki memurları eğitmek ve denetlemek amirin temel görevidir. Amir maiyetine hakkaniyet ve eşitlik içinde davranmak zorundadır. Kanuna aykırı emir veremez ve astından menfaat sağlayamaz.",
+          "start": 368.76,
+          "end": 389.91,
+          "duration": 21.15,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 332
+        },
+        {
+          "id": "c017",
+          "title": "Amirin Emrine Uyma Ödevi",
+          "text": "Memurlar amirlerin mevzuata uygun olarak verdikleri görevleri yerine getirirler. Anayasaya ve kanuna aykırı emirler kanunsuz emir sayılır. Memur aykırı gördüğü emri yerine getirmeyip durumu amirine bildirir. Amir emrinde ısrar edip yazıyla yenilerse emir yapılır. Bu durumda doğacak sorumluluk emri veren amire aittir. Konusu suç teşkil eden emir hiçbir suretle yerine getirilemez. Suç teşkil eden emri yerine getiren sorumluluktan kurtulamaz.",
+          "start": 390.81,
+          "end": 422.76,
+          "duration": 31.95,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 485
+        },
+        {
+          "id": "c018",
+          "title": "Görevlerini Dikkat ve İtina ile Yerine Getirme ve Kendilerine Teslim Edilen Devlet Malını Koruma Görevi",
+          "text": "Memurlar kamu görevlerini gereken dikkat ve itina ile yürütmelidirler. Kendilerine teslim edilen devlet mallarını korumak zorundadırlar. Malları her an hizmete hazır halde bulundurmalıdırlar.",
+          "start": 423.66,
+          "end": 443.04,
+          "duration": 19.38,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 312
+        },
+        {
+          "id": "c019",
+          "title": "Devleti ve Kişileri Zarara Uğratmama Ödevi",
+          "text": "Memurun kusuru sonucu idare zarara uğrarsa zarar memurdan tahsil edilir. Zarar rayiç bedel üzerinden ilgili memura ödettirilir. Kişiler uğradıkları zararlar için memura değil kuruma dava açarlar. Kurumun kusurlu personele genel hükümlere göre rücu hakkı saklıdır.",
+          "start": 443.94,
+          "end": 465.69,
+          "duration": 21.75,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 323
+        },
+        {
+          "id": "c020",
+          "title": "Mal Bildiriminde Bulunma Ödevi",
+          "text": "Memurlar kendilerine, eşlerine ve velayet altındaki çocuklarına ait malları bildirirler. Mal bildirimi taşınır, taşınmaz malları, alacak ve borçları kapsar. Bu bildirimler özel kanununda belirlenen usullere göre yapılır.",
+          "start": 466.59,
+          "end": 484.55,
+          "duration": 17.96,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 268
+        },
+        {
+          "id": "c021",
+          "title": "Resmî Belge, Araç ve Gereçlerin Yetki Verilen Mahaller Dışına Çıkarılmama ve İade Ödevi",
+          "text": "Memurlar resmi belge ve araçları yetki verilen yer dışına çıkaramazlar. Bu resmi araç ve gereçler özel işlerde kullanılamaz. Görev sona erdiğinde belgeler ve araçlar derhal iade edilir. Bu iade zorunluluğu memurun yasal mirasçılarını da kapsamaktadır.",
+          "start": 485.45,
+          "end": 509.34,
+          "duration": 23.89,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 356
+        },
+        {
+          "id": "c022",
+          "title": "Devlet Memurlarının Tabi Olduğu Yasaklar",
+          "text": "Yasaklar devlet memurlarının yapmaması gereken olumsuz ödevleri niteliğindedir.",
+          "start": 510.24,
+          "end": 518.44,
+          "duration": 8.2,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 137
+        },
+        {
+          "id": "c023",
+          "title": "İkinci Görev Yasağı",
+          "text": "Devlet memurlarına kural olarak ikinci bir görev verilemez. Sermayesi devlete ait kurumlardan ikinci görevle ücret alınamaz. Kanunda sayılan kurul, komisyon ve hakemlik görevleri istisnadır.",
+          "start": 519.34,
+          "end": 534.01,
+          "duration": 14.67,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 227
+        },
+        {
+          "id": "c024",
+          "title": "Toplu Eylem ve Hareketlerde Bulunma Yasağı",
+          "text": "Memurların kamu hizmetlerini aksatacak toplu eylemlerde bulunması yasaktır. Birlikte görevden çekilmek veya işe gelmemek yasaklanmıştır. Hizmetleri yavaşlatacak veya aksatacak hareketler yasak kapsamındadır.",
+          "start": 534.91,
+          "end": 551.92,
+          "duration": 17.01,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 267
+        },
+        {
+          "id": "c025",
+          "title": "Basına Bilgi ve Demeç Verme Yasağı",
+          "text": "Memurların kamu görevleri hakkında basına bilgi veya demeç vermesi yasaktır. Bilgi ve demeç ancak bakanın yetkili kılacağı görevlilerce verilebilir. İllerde valiler veya yetkilendirdiği kişiler basına açıklama yapabilir.",
+          "start": 552.82,
+          "end": 570.29,
+          "duration": 17.47,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 272
+        },
+        {
+          "id": "c026",
+          "title": "Siyasi Partilere Üye Olma Yasağı",
+          "text": "Devlet memurlarının siyasi partilere üye olmaları anayasal olarak yasaklanmıştır. Memurlar hiçbir siyasi partinin lehine veya aleyhine faaliyette bulunamazlar.",
+          "start": 571.19,
+          "end": 584.88,
+          "duration": 13.69,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 209
+        },
+        {
+          "id": "c027",
+          "title": "Grev Yasağı",
+          "text": "Devlet memurlarının greve karar vermeleri veya grev tertiplemeleri yasaktır. Memurlar hiçbir greve katılamaz, grevi destekleyemez ve teşvik edemezler. Anayasa'da grev hakkı sadece işçiler için kabul edilmiştir.",
+          "start": 585.78,
+          "end": 601.56,
+          "duration": 15.78,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 239
+        },
+        {
+          "id": "c028",
+          "title": "Ticaret ve Diğer Kazanç Getirici Faaliyetlerde Bulunma Yasağı",
+          "text": "Memurlar tacir veya esnaf sayılmayı gerektirecek ticari faaliyetlerde bulunamazlar. Serbest meslek icrası için özel ofis veya büro açamazlar. Kooperatif ve yardım sandığı kurullarındaki görevler bu yasaktan muaftır. Eşi yasak faaliyette bulunan memur durumu kurumuna bildirir.",
+          "start": 602.46,
+          "end": 625.17,
+          "duration": 22.71,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 355
+        },
+        {
+          "id": "c029",
+          "title": "Hediye Alma, Menfaat Sağlama Yasağı",
+          "text": "Memurların menfaat sağlama amacıyla hediye istemeleri ve almaları yasaktır. İş sahiplerinden borç para istemek ve almak da yasaklanmıştır. Hediye yasağının sınırlarını Kamu Görevlileri Etik Kurulu belirler. Kurul üst düzey görevlilerden hediye listesi talep edebilir.",
+          "start": 626.07,
+          "end": 647.44,
+          "duration": 21.37,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 320
+        },
+        {
+          "id": "c030",
+          "title": "Denetimindeki Teşebbüsten Menfaat Sağlama Yasağı",
+          "text": "Memurun denetimi altında bulunan kurumlardan menfaat sağlaması yasaktır. Görevi veya kurumu ile ilgili teşebbüslerden menfaat elde edemez.",
+          "start": 648.34,
+          "end": 661.39,
+          "duration": 13.05,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 204
+        },
+        {
+          "id": "c031",
+          "title": "Gizli Bilgileri Açıklama Yasağı",
+          "text": "Memurların kamu hizmetine ilişkin gizli bilgileri açıklamaları kanunen yasaktır. Bu yasak memur görevinden ayrılmış olsa dahi devam eder. Bilgiler ancak yetkili bakanın yazılı izniyle açıklanabilir.",
+          "start": 662.29,
+          "end": 677.179,
+          "duration": 14.89,
+          "level": 2,
+          "tts_parts": 1,
+          "chars": 247
+        }
+      ]
+    }
+  ]
+}
