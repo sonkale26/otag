@@ -1,0 +1,264 @@
+{
+  "course_title": "Bölüm 1: Kamu Görevlisi Kavramı",
+  "schema_version": 2,
+  "audio_mode": "single",
+  "audio_file": "audio/ders.mp3",
+  "audio_codec": "MP3 128 kbps",
+  "sample_rate": 44100,
+  "audio_level": {
+    "inPeakDb": -0.8586999771085555,
+    "inRmsDb": -20.715327567809197,
+    "gainDb": -0.009,
+    "clipped": 0,
+    "perPart": true,
+    "gainMinDb": -0.141,
+    "gainMaxDb": 0.089,
+    "targetRmsDb": -10
+  },
+  "total_duration": 655.49,
+  "tts_engine": "Yerel klon (VoxCPM2)",
+  "ai_disclosure": {
+    "level": "ai4",
+    "label": "Yüksek ÜYZ katkısı",
+    "text": "Yüksek ÜYZ katkısı (ai4)"
+  },
+  "tts": {
+    "engine": "yerel-voxcpm2",
+    "app_version": "V5_1_1-ElevenV4-D5-Yerel",
+    "generated_at": "2026-12-22T08:23:18.370Z",
+    "max_chars_per_request": 9500,
+    "model": "yerel_klon",
+    "voice": {
+      "id": "yerel:veri_okuryazarligi_sunucu",
+      "name": "Veri Okuryazarlığı sunucusu",
+      "gender": null,
+      "category": "yerel klon"
+    },
+    "voice_settings": {
+      "whisper_cer_threshold": 0.05,
+      "max_attempts": 3,
+      "local_text_layer": true
+    },
+    "local_engine": {
+      "name": "VoxCPM2 (openbmb/VoxCPM2)",
+      "server": "http://127.0.0.1:8770",
+      "server_version": "0.3",
+      "profile": "veri_okuryazarligi_sunucu"
+    },
+    "pauses": {
+      "course_title_spoken": true,
+      "after_course_title_tag": "[short pause]",
+      "after_title_tag": "[short pause]",
+      "between_paragraphs_tag": null,
+      "direction_tag": null,
+      "between_chunks_ms": 900,
+      "between_chapters_ms": 1600,
+      "between_parts_ms": 250,
+      "lead_in_ms": 400,
+      "tail_ms": 600
+    },
+    "text_rules": {
+      "numbers_to_words": true,
+      "fix_all_caps": true,
+      "abbreviations": true,
+      "spell_unknown_acronyms": true,
+      "builtin_list_edited": false,
+      "builtin_rule_count": 224,
+      "user_lexicon_rule_count": 0,
+      "user_lexicon_ipa_rule_count": 0,
+      "user_lexicon": null
+    },
+    "audio": {
+      "codec": "MP3 128 kbps",
+      "sample_rate": 44100,
+      "gain_mode": "auto",
+      "gain_per_part": true,
+      "target_rms_dbfs": -10,
+      "gain_applied_db": -0.009,
+      "gain_min_db": -0.141,
+      "gain_max_db": 0.089,
+      "input_peak_dbfs": -0.859,
+      "input_rms_dbfs": -20.715,
+      "limiter_hits": 0,
+      "ramp_in_ms": 20,
+      "ramp_out_ms": 50
+    },
+    "manual_edited_chunks": null
+  },
+  "generated_at": "2026-12-22T08:23:18.375Z",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "d",
+      "start": 0.4,
+      "end": 654.89,
+      "chunks": [
+        {
+          "id": "c001",
+          "title": "Giriş",
+          "text": "Kamu hizmetlerinin yerine getirilmesi için insan unsuru gereklidir. Bu insan unsuruna mevzuatta kamu personeli denilmektedir. Kamu personeli için farklı isimlendirmeler ve terimler kullanılmaktadır. Yalnızca Anayasa metninde dahi birçok farklı kavram geçmektedir. Bu kavramlar arasında en yaygın olanı kamu görevlisi kavramıdır.\n\nKamu görevlisi kavramı geniş ve dar olmak üzere ikiye ayrılır. Geniş anlam, kamuda görev yapan tüm personeli kapsamaktadır. Bu tanımda personelin hukuki statüsüne ve görevine bakılmaz. Türk Ceza Kanunu geniş anlamdaki tanımı esas almaktadır. Anayasa ve idare hukukunda ise dar anlam kabul edilmektedir. Dar anlamda sadece kamu hukuku bağıyla çalışanlar yer alır. Siyasi makamlar ile kamudaki işçiler dar anlama dahil değildir.",
+          "level": 2,
+          "start": 0.4,
+          "end": 56.28,
+          "duration": 55.88,
+          "tts_parts": 1,
+          "chars": 830
+        },
+        {
+          "id": "c002",
+          "title": "Kamu Görevlisi Teriminin Anlamı",
+          "text": "Kamu görevlisi, en yalın hâliyle kamuda istihdam edilen kişidir. Mevzuatta bu kavramın yerine farklı isimlendirmeler de tercih edilmektedir.",
+          "level": 2,
+          "start": 57.18,
+          "end": 69.21,
+          "duration": 12.03,
+          "tts_parts": 1,
+          "chars": 189
+        },
+        {
+          "id": "c003",
+          "title": "Terminoloji Meselesi",
+          "text": "Kamu görevlilerini inceleyen hukuk dalı Kamu Personel Hukuku adını taşır. Türk Dil Kurumu kamu personelini geniş bir biçimde tanımlamıştır. İdare hukukunda ise öncelikli olarak kamu görevlisi terimi kullanılır. Mevzuatta resmî personel, idari personel gibi farklı ifadeler bulunmaktadır. Anayasa metninde de çok sayıda farklı kavrama yer verilmiştir. Anayasa metninde devlet memuru ve kamu hizmeti görevlileri terimleri geçer. Ayrıca işçi niteliği taşımayan kamu görevlileri ifadesi de kullanılmıştır.",
+          "level": 2,
+          "start": 70.11,
+          "end": 105.98,
+          "duration": 35.87,
+          "tts_parts": 1,
+          "chars": 539
+        },
+        {
+          "id": "c004",
+          "title": "Geniş Anlamda Kamu Görevlisi",
+          "text": "Geniş anlamda kamu görevlisi, kamuda görev yapan tüm kişileri kapsar. Bu kavramda görevin niteliğine ve hukuki rejime bakılmaz. Cumhurbaşkanı, bakanlar, milletvekilleri ve belediye başkanları bu gruptadır. Meclis üyeleri, muhtarlar ve vatani görevini yapan askerler dahildir. Memurlar, sözleşmeliler ve kamudaki işçiler de geniş anlama girer.\n\nGeniş anlamdaki görevliler farklı ölçütlere göre çeşitli ayrımlara tabi tutulurlar. Hizmete alınma serbest bir seçim veya zorunlu olabilir. Zorunlu olarak hizmete alınan kişilere ödevli (mükellef) denilmektedir. Mükelleflik istisnai bir durum olarak kabul edilmektedir. Bu nedenle mükellefiyet durumunun kanunla getirilmesi zorunludur. Köy Kanunu kapsamındaki mecburi işleri yapan köylüler buna örnektir. Askerlik vazifesini ifa eden er ve erbaşlar da mükelleftir. Mükellefler yürüttükleri bu kamu hizmeti için genellikle ücret almazlar.\n\nMemuriyet sürekli bir statü iken mükellefiyet süreli niteliktedir. Devlet Memurları Kanunu'nda yardımcı hizmetler de memurlar eliyle yürütülür. Yardımcı hizmetler sınıfı temizlik, aydınlatma ve muhafaza görevlerini kapsar. Geniş anlamdaki kamu görevlilerine farklı hukuk kuralları uygulanır. İşçilere özel hukuk kuralları ve iş hukuku uygulanır. İşçilerle idare arasındaki uyuşmazlıklar adli yargı kolunda çözümlenmektedir.\n\nTürk Ceza Kanunu 6. maddesinde geniş tanımı benimsemiştir. Ceza Kanununa göre bilirkişiler, tanıklar ve askerler kamu görevlisidir.",
+          "level": 2,
+          "start": 106.88,
+          "end": 207.49,
+          "duration": 100.61,
+          "tts_parts": 1,
+          "chars": 1490
+        },
+        {
+          "id": "c005",
+          "title": "Dar Anlamda Kamu Görevlileri",
+          "text": "Dar anlamda kamu görevlileri, devletin siyasi yapısındaki görevliler dışındakileri kapsar. Ayrıca kamuda özel hukuk hükümlerine tabi görevliler dışta tutulur. Bu kişiler kamu tüzel kişisine kamu hukukuyla bağlıdır. Anayasa 128. maddesinde dar anlamdaki kamu görevlisini düzenlemiştir. Genel idare esaslarına göre yürütülen asli işler memurlarca görülür. Dar anlamdaki kamu görevlileri kamu gücü ve yetkilerine sahiptir. Bu görevlilere kamu hukuku ve idare hukuku uygulanır. Çıkan tüm hukuki uyuşmazlıklar idari yargı mercilerinde karara bağlanır.",
+          "level": 2,
+          "start": 208.39,
+          "end": 249.86,
+          "duration": 41.47,
+          "tts_parts": 1,
+          "chars": 607
+        },
+        {
+          "id": "c006",
+          "title": "Genel Olarak Kamu Görevlisi Olmanın Şartları",
+          "text": "Bir kimsenin kamu görevlisi sayılması için genel şartlar aranır. İlk olarak bir kamu tüzel kişisine bağlı bulunulmalıdır. Aradaki bağın mutlaka bir kamu hukuku bağı olması gerekir. İdare ile kişi arasında istihdam ilişkisinin bulunması şarttır. Hizmetin az çok uzun sürmesi ve meslek olması gerekir.",
+          "level": 2,
+          "start": 250.76,
+          "end": 274.94,
+          "duration": 24.18,
+          "tts_parts": 1,
+          "chars": 361
+        },
+        {
+          "id": "c007",
+          "title": "Kamu Tüzel Kişisine Bağlı Olma Şartı",
+          "text": "Kamu görevlisi sayılabilmek için kamu tüzel kişisine bağlılık şarttır. Kendi adına çalışanlar kamu hizmeti görseler dahi kamu görevlisi sayılmazlar. Özel hukuk tüzel kişilerinde çalışanlar kamu görevlisi statüsünde değildir. Serbest avukatlar kamu hizmeti yapmalarına rağmen kamu görevlisi değildir. Kurumlarda avukat kadrosunda görev yapan avukatlar ise kamu görevlisidir. Devlet Memurları Kanunu avukatlığı bir hizmet sınıfı saymıştır.",
+          "level": 2,
+          "start": 275.84,
+          "end": 307.21,
+          "duration": 31.37,
+          "tts_parts": 1,
+          "chars": 491
+        },
+        {
+          "id": "c008",
+          "title": "Kamu Tüzel Kişisine Kamu Hukuku Bağı ile Bağlı Olma Şartı",
+          "text": "Görevlilerin idareye kamu hukuku bağı ile bağlanması esastır. Bu hukuki bağ atama işlemi veya idari sözleşmeyle kurulur. Özel hukukta irade serbestisi ve sözleşme özgürlüğü geçerlidir. İdare hukuku ise önceden kurallarla belirlenmiş bir statüler hukukudur. Kişilerin statü koşullarını belirleme veya pazarlık yapma imkânı yoktur. Statüler bir bütün olarak kabul veya ret edilir.\n\nKamu personeli alanı kanunların son derece yoğun olduğu alandır. Kamu görevlileri faaliyetlerini yürütürken kamu gücü ayrıcalıklarından faydalanırlar. İdare karşı tarafın rızası olmadan da tek taraflı işlem tesis edebilir.",
+          "level": 2,
+          "start": 308.11,
+          "end": 353.84,
+          "duration": 45.73,
+          "tts_parts": 1,
+          "chars": 677
+        },
+        {
+          "id": "c009",
+          "title": "İstihdam Şartı",
+          "text": "İstihdam şartı, personelin kurum bünyesinde kamu hukukuyla çalışmasını ifade eder. Aralarında istihdam bağı bulunmayan kimseler dar anlamda kamu görevlisi sayılmaz. Mahkemelerde görevlendirilen tanıklar veya bilirkişiler dar anlamda kamu görevlisi değildir. İhale usulüyle kamu işini alanlar kamu görevlisi kabul edilmez. Danıştay görüşüne göre güvenlik korucuları dar anlamda kamu görevlisi değildir.\n\nDar anlamdaki kamu görevlileri bu görevi sürekli bir meslek edinir. Cumhurbaşkanlığı, milletvekilliği ve belediye başkanlığı bir meslek değildir. Memurluğun meslek sayılması memurun siyasi iktidar değişiminden etkilenmesini önler. Bu durum memurların tarafsız bir şekilde görev yapmalarını sağlamaktadır. Ayrıca memurun tabi olduğu kuralların önceden belirlenmesini zorunlu kılar.",
+          "level": 2,
+          "start": 354.74,
+          "end": 408.83,
+          "duration": 54.09,
+          "tts_parts": 1,
+          "chars": 815
+        },
+        {
+          "id": "c010",
+          "title": "Devlet Memurları Kanunu ve Devlet Memurları Kanunu’na Göre İstihdam Biçimleri",
+          "text": "Devlet Memurları Kanunu 1965 yılında kabul edilerek Resmî Gazete'de yayımlanmıştır. Kanun memurların atanma, özlük, aylık ve sorumluluklarını düzenler. Bu temel Kanun üç ana ilke üzerine inşa edilmiştir. Bu ilkeler sınıflandırma, kariyer ve liyakat ilkeleridir.",
+          "level": 2,
+          "start": 409.73,
+          "end": 434.97,
+          "duration": 25.24,
+          "tts_parts": 1,
+          "chars": 376
+        },
+        {
+          "id": "c011",
+          "title": "Sınıflandırma İlkesi",
+          "text": "Sınıflandırma, görevleri ve personeli niteliklerine göre sınıflara ayırmaktır. Devlet Memurları Kanunu bünyesinde on iki ayrı hizmet sınıfı vardır. Genel idare, teknik, sağlık ve eğitim-öğretim hizmetleri sınıfları bulunmaktadır. Avukatlık, din, emniyet, jandarma ve sahil güvenlik sınıfları yer alır. Yardımcı hizmetler, mülki idare ve millî istihbarat sınıfları mevcuttur.\n\nSınıflandırmada iki temel sistem kabul görmüştür. Kadro sınıflandırmasında yapılan görev esas alınır ve eşit ücret hedeflenir. Rütbe sınıflandırmasında ise memurun kişiliği ve kıdemi ön plandadır. Rütbe sisteminde memur sınıfı içinde yükselme imkânına sahip olur.",
+          "level": 2,
+          "start": 435.87,
+          "end": 481.85,
+          "duration": 45.98,
+          "tts_parts": 1,
+          "chars": 677
+        },
+        {
+          "id": "c012",
+          "title": "Kariyer İlkesi",
+          "text": "Kariyer ilkesi memurlara sınıfları içinde en yüksek derecelere yükselme olanağı sunar. İlerleme gerekli bilgilere ve yetişme şartlarına uygun biçimde gerçekleşir. Öğrenim durumuna göre memuriyete giriş ve yükselinebilecek dereceler saptanmıştır. İlkokul mezunları on beşinci derecenin birinci kademesinden göreve başlarlar. Dört yıllık yükseköğrenim mezunları dokuzuncu dereceden göreve atanırlar. Lisans mezunları birinci derecenin son kademesine kadar yükselebilmektedir.",
+          "level": 2,
+          "start": 482.75,
+          "end": 514.6,
+          "duration": 31.85,
+          "tts_parts": 1,
+          "chars": 505
+        },
+        {
+          "id": "c013",
+          "title": "Liyakat İlkesi",
+          "text": "Liyakat ilkesi, memurluğa girmeyi ve yükselmeyi yetenek sistemine dayandırmaktadır. Memurlara bu sistemin eşit imkânlarla uygulanmasında hukuki güvence verilir. Liyakat göreve layık olma yönündeki soyut değerleri kapsamaktadır. Ehliyet ise eğitim ve tecrübe gibi somut ve ölçülebilir niteliklerdir. Liyakat sistemi halkın devlete ve idareye olan güvenini pekiştirir. Bu sistem hakkaniyet, açıklık, dürüstlük ve eşitlik temellerine dayanmaktadır.",
+          "level": 2,
+          "start": 515.5,
+          "end": 546.31,
+          "duration": 30.81,
+          "tts_parts": 1,
+          "chars": 477
+        },
+        {
+          "id": "c014",
+          "title": "Özel Kanunlara Tabi Kamu Görevlileri",
+          "text": "Devlet Memurları Kanunu kamu görevlileri için genel kanun statüsündedir. Bazı kamu görevlileri ise kendi özel kanunlarına tabi kılınmıştır. Hâkimler, savcılar, öğretim elemanları ve askeri personel özel kanunlara tabidir. Bu personel hakkında öncelikle kendi özel kanun hükümleri tatbik edilir. Özel kanunda boşluk bulunan hâllerde genel kanun hükümleri uygulanacaktır. Bu kural hukukta \"özel kanun genel kanunu bertaraf eder\" ilkesidir.",
+          "level": 2,
+          "start": 547.21,
+          "end": 581.68,
+          "duration": 34.47,
+          "tts_parts": 1,
+          "chars": 489
+        },
+        {
+          "id": "c015",
+          "title": "Devlet Memurları Kanunu’nda Sayılan İstihdam Türleri",
+          "text": "657 sayılı Kanun'a göre kamu hizmetleri üç istihdam türüyle yürütülür. Bu türler memurlar, sözleşmeli personel ve işçiler olarak belirlenmiştir. Kamuda bu üç tür haricinde personel çalıştırılması yasaklanmıştır. Geçici personel statüsü 696 sayılı KHK ile yürürlükten kaldırılmıştır. 7079 sayılı Kanun ile bu kaldırma işlemi aynen kanunlaşmıştır. Geçici personel hakları sözleşmeli personel statüsünün içine aktarılmıştır.\n\nMemurlar, genel idare esaslarına göre asli ve sürekli görevleri yürütürler. Yönetim, denetim, planlama ve politika tespiti yapanlar da memur sayılır. Sözleşmeli personel, zaruri hâllerde ve özel uzmanlık isteyen işlerde çalıştırılır. Sözleşmeli çalışanlar mali yılla sınırlı sözleşmelerle istihdam edilmektedir. Kurumunda üç yılını dolduran sözleşmeliler memur kadrolarına atanma hakkı kazanmıştır. İşçiler sürekli veya geçici iş sözleşmeleriyle çalıştırılan iş gücüdür. İşçiler hakkında Devlet Memurları Kanunu kuralları uygulanmaz.",
+          "level": 2,
+          "start": 582.58,
+          "end": 654.89,
+          "duration": 72.31,
+          "tts_parts": 1,
+          "chars": 1080
+        }
+      ]
+    }
+  ]
+}
